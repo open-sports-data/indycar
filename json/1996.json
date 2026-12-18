@@ -1,0 +1,67 @@
+{
+  "competition": "IndyCar Series",
+  "season": "1996",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Indy 200 at Walt Disney World",
+      "circuit": "Walt Disney World Speedway",
+      "location": "Bay Lake",
+      "country": "US",
+      "official_name": "Indy 200 at Walt Disney World",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-01-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Buzz Calkins",
+        "team": "Bradley Motorsports"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Dura Lube 200",
+      "circuit": "Phoenix International Raceway",
+      "location": "Phoenix",
+      "country": "US",
+      "official_name": "Dura Lube 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-03-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Arie Luyendyk",
+        "team": "Byrd-Treadway Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "80th Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "80th Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-05-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Buddy Lazier",
+        "team": "Hemelgarn Racing"
+      }
+    }
+  ]
+}

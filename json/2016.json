@@ -1,0 +1,327 @@
+{
+  "competition": "IndyCar Series",
+  "season": "2016",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Firestone Grand Prix of St. Petersburg",
+      "circuit": "Streets of St. Petersburg",
+      "location": "",
+      "country": "US",
+      "official_name": "Firestone Grand Prix of St. Petersburg",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-03-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Pablo Montoya",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Desert Diamond West Valley Phoenix Grand Prix",
+      "circuit": "Phoenix International Raceway",
+      "location": "",
+      "country": "US",
+      "official_name": "Desert Diamond West Valley Phoenix Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-04-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Toyota Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-04-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Simon Pagenaud",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Honda Indy Grand Prix of Alabama",
+      "circuit": "Barber Motorsports Park",
+      "location": "",
+      "country": "US",
+      "official_name": "Honda Indy Grand Prix of Alabama",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-04-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Simon Pagenaud",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Angie's List Grand Prix of Indianapolis",
+      "circuit": "Indianapolis Motor Speedway Road Course",
+      "location": "",
+      "country": "US",
+      "official_name": "Angie's List Grand Prix of Indianapolis",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-05-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Simon Pagenaud",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "100th Indianapolis 500 presented by PennGrade",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "100th Indianapolis 500 presented by PennGrade",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-05-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alexander Rossi",
+        "team": "Andretti Herta Autosport"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Chevrolet Dual in Detroit presented by Quicken Loans - Race 1",
+      "circuit": "The Raceway at Belle Isle Park",
+      "location": "",
+      "country": "US",
+      "official_name": "Chevrolet Dual in Detroit presented by Quicken Loans - Race 1",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-06-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "KVSH Racing"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Chevrolet Dual in Detroit presented by Quicken Loans - Race 2",
+      "circuit": "The Raceway at Belle Isle Park",
+      "location": "",
+      "country": "US",
+      "official_name": "Chevrolet Dual in Detroit presented by Quicken Loans - Race 2",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-06-05",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Firestone 600",
+      "circuit": "Texas Motor Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Firestone 600",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-06-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Graham Rahal",
+        "team": "Rahal Letterman Lanigan Racing"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Kohler Grand Prix",
+      "circuit": "Road America",
+      "location": "",
+      "country": "US",
+      "official_name": "Kohler Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-06-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Iowa Corn 300",
+      "circuit": "Iowa Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Iowa Corn 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-07-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Josef Newgarden",
+        "team": "Ed Carpenter Racing"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Honda Indy Toronto",
+      "circuit": "Exhibition Place",
+      "location": "",
+      "country": "US",
+      "official_name": "Honda Indy Toronto",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-07-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Honda Indy 200",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "",
+      "country": "US",
+      "official_name": "Honda Indy 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-07-31",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Simon Pagenaud",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "ABC Supply 500",
+      "circuit": "Pocono Raceway",
+      "location": "",
+      "country": "US",
+      "official_name": "ABC Supply 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-08-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Grand Prix at The Glen",
+      "circuit": "Watkins Glen International",
+      "location": "",
+      "country": "US",
+      "official_name": "Grand Prix at The Glen",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-09-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "GoPro Grand Prix of Sonoma",
+      "circuit": "Sonoma Raceway",
+      "location": "",
+      "country": "US",
+      "official_name": "GoPro Grand Prix of Sonoma",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-09-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Simon Pagenaud",
+        "team": "Team Penske"
+      }
+    }
+  ]
+}

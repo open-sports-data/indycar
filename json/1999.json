@@ -1,0 +1,207 @@
+{
+  "competition": "IndyCar Series",
+  "season": "1999",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "TransWorld Diversified Services Indy 200",
+      "circuit": "Walt Disney World Speedway",
+      "location": "Bay Lake",
+      "country": "US",
+      "official_name": "TransWorld Diversified Services Indy 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-01-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Eddie Cheever",
+        "team": "Team Cheever"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "MCI WorldCom 200",
+      "circuit": "Phoenix International Raceway",
+      "location": "Avondale",
+      "country": "US",
+      "official_name": "MCI WorldCom 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-03-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Goodyear",
+        "team": "Panther Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-05-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Kenny Bräck",
+        "team": "A. J. Foyt Enterprises"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Longhorn 500",
+      "circuit": "Texas Motor Speedway",
+      "location": "Fort Worth",
+      "country": "US",
+      "official_name": "Longhorn 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-06-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Goodyear",
+        "team": "Panther Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Radisson 200",
+      "circuit": "Pikes Peak International Raceway",
+      "location": "Fountain",
+      "country": "US",
+      "official_name": "Radisson 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-06-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Greg Ray",
+        "team": "Team Menard"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Kobalt Mechanics Tools 500",
+      "circuit": "Atlanta Motor Speedway",
+      "location": "Hampton",
+      "country": "US",
+      "official_name": "Kobalt Mechanics Tools 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-07-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Sharp",
+        "team": "Kelley Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "MBNA Mid-Atlantic 200",
+      "circuit": "Dover International Speedway",
+      "location": "Dover",
+      "country": "US",
+      "official_name": "MBNA Mid-Atlantic 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-08-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Greg Ray",
+        "team": "Team Menard"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Colorado Indy 200",
+      "circuit": "Pikes Peak International Raceway",
+      "location": "Fountain",
+      "country": "US",
+      "official_name": "Colorado Indy 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-08-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Greg Ray",
+        "team": "Team Menard"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Vegas.com 500",
+      "circuit": "Las Vegas Motor Speedway",
+      "location": "Las Vegas",
+      "country": "US",
+      "official_name": "Vegas.com 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-09-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sam Schmidt",
+        "team": "Treadway Racing"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Mall.com 500",
+      "circuit": "Texas Motor Speedway",
+      "location": "Fort Worth",
+      "country": "US",
+      "official_name": "Mall.com 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-10-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mark Dismore",
+        "team": "Kelley Racing"
+      }
+    }
+  ]
+}

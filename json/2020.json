@@ -1,0 +1,287 @@
+{
+  "competition": "IndyCar Series",
+  "season": "2020",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Genesys 300",
+      "circuit": "Texas Motor Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Genesys 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2020-06-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "GMR Grand Prix",
+      "circuit": "Indianapolis Motor Speedway Road Course",
+      "location": "",
+      "country": "US",
+      "official_name": "GMR Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2020-07-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "REV Group Grand Prix presented by AMR Doubleheader - Race 1",
+      "circuit": "Road America",
+      "location": "",
+      "country": "US",
+      "official_name": "REV Group Grand Prix presented by AMR Doubleheader - Race 1",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2020-07-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "REV Group Grand Prix presented by AMR Doubleheader - Race 2",
+      "circuit": "Road America",
+      "location": "",
+      "country": "US",
+      "official_name": "REV Group Grand Prix presented by AMR Doubleheader - Race 2",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2020-07-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Felix Rosenqvist",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Iowa INDYCAR 250s - Race 1",
+      "circuit": "Iowa Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Iowa INDYCAR 250s - Race 1",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2020-07-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Simon Pagenaud",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Iowa INDYCAR 250s - Race 2",
+      "circuit": "Iowa Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Iowa INDYCAR 250s - Race 2",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2020-07-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Josef Newgarden",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "104th Running of the Indianapolis 500 presented by Gainbridge",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "104th Running of the Indianapolis 500 presented by Gainbridge",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2020-08-23",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Takuma Sato",
+        "team": "Rahal Letterman Lanigan Racing"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Bommarito Automotive Group 500 presented by Axalta and Valvoline - Race 1",
+      "circuit": "World Wide Technology Raceway",
+      "location": "",
+      "country": "US",
+      "official_name": "Bommarito Automotive Group 500 presented by Axalta and Valvoline - Race 1",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2020-08-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Bommarito Automotive Group 500 presented by Axalta and Valvoline - Race 2",
+      "circuit": "World Wide Technology Raceway",
+      "location": "",
+      "country": "US",
+      "official_name": "Bommarito Automotive Group 500 presented by Axalta and Valvoline - Race 2",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2020-08-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Josef Newgarden",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Honda Indy 200 at Mid-Ohio - Race 1",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "",
+      "country": "US",
+      "official_name": "Honda Indy 200 at Mid-Ohio - Race 1",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2020-09-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Honda Indy 200 at Mid-Ohio - Race 2",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "",
+      "country": "US",
+      "official_name": "Honda Indy 200 at Mid-Ohio - Race 2",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2020-09-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Colton Herta",
+        "team": "Andretti Harding Steinbrenner Autosport"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "INDYCAR Harvest GP - Race 1",
+      "circuit": "Indianapolis Motor Speedway Road Course",
+      "location": "",
+      "country": "US",
+      "official_name": "INDYCAR Harvest GP - Race 1",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2020-10-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Josef Newgarden",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "INDYCAR Harvest GP - Race 2",
+      "circuit": "Indianapolis Motor Speedway Road Course",
+      "location": "",
+      "country": "US",
+      "official_name": "INDYCAR Harvest GP - Race 2",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2020-10-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Firestone Grand Prix of St. Petersburg",
+      "circuit": "Streets of St. Petersburg",
+      "location": "",
+      "country": "US",
+      "official_name": "Firestone Grand Prix of St. Petersburg",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2020-10-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Josef Newgarden",
+        "team": "Team Penske"
+      }
+    }
+  ]
+}

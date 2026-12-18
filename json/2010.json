@@ -1,0 +1,347 @@
+{
+  "competition": "IndyCar Series",
+  "season": "2010",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "São Paulo Indy 300",
+      "circuit": "Streets of São Paulo",
+      "location": "São Paulo",
+      "country": "US",
+      "official_name": "São Paulo Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2010-03-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Honda Grand Prix of St. Petersburg",
+      "circuit": "Streets of St. Petersburg",
+      "location": "St. Petersburg",
+      "country": "US",
+      "official_name": "Honda Grand Prix of St. Petersburg",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2010-03-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Indy Grand Prix of Alabama",
+      "circuit": "Barber Motorsports Park",
+      "location": "Birmingham",
+      "country": "US",
+      "official_name": "Indy Grand Prix of Alabama",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2010-04-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Hélio Castroneves",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Toyota Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2010-04-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Ryan Hunter-Reay",
+        "team": "Andretti Autosport"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "RoadRunner Turbo Indy 300",
+      "circuit": "Kansas Speedway",
+      "location": "Kansas City",
+      "country": "US",
+      "official_name": "RoadRunner Turbo Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2010-05-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "94th Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "94th Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2010-05-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dario Franchitti",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Firestone 550K",
+      "circuit": "Texas Motor Speedway",
+      "location": "Fort Worth",
+      "country": "US",
+      "official_name": "Firestone 550K",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2010-06-05",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Ryan Briscoe",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Iowa Corn Indy 250",
+      "circuit": "Iowa Speedway",
+      "location": "Newton",
+      "country": "US",
+      "official_name": "Iowa Corn Indy 250",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2010-06-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tony Kanaan",
+        "team": "Andretti Autosport"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Camping World Grand Prix at The Glen",
+      "circuit": "Watkins Glen International",
+      "location": "Watkins Glen",
+      "country": "US",
+      "official_name": "Camping World Grand Prix at The Glen",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2010-07-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Honda Indy Toronto",
+      "circuit": "Exhibition Place",
+      "location": "Toronto",
+      "country": "CA",
+      "official_name": "Honda Indy Toronto",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2010-07-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Honda Indy Edmonton",
+      "circuit": "Edmonton City Centre Airport",
+      "location": "Edmonton",
+      "country": "CA",
+      "official_name": "Honda Indy Edmonton",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2010-07-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Honda Indy 200",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Honda Indy 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2010-08-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dario Franchitti",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Indy Grand Prix of Sonoma",
+      "circuit": "Infineon Raceway",
+      "location": "Sonoma",
+      "country": "US",
+      "official_name": "Indy Grand Prix of Sonoma",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2010-08-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Peak Antifreeze and Motor Oil Indy 300",
+      "circuit": "Chicagoland Speedway",
+      "location": "Joliet",
+      "country": "US",
+      "official_name": "Peak Antifreeze and Motor Oil Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2010-08-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dario Franchitti",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Kentucky Indy 300",
+      "circuit": "Kentucky Speedway",
+      "location": "Sparta",
+      "country": "US",
+      "official_name": "Kentucky Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2010-09-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Hélio Castroneves",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Indy Japan 300",
+      "circuit": "Twin Ring Motegi",
+      "location": "Motegi",
+      "country": "US",
+      "official_name": "Indy Japan 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2010-09-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Hélio Castroneves",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Cafés do Brasil Indy 300",
+      "circuit": "Homestead-Miami Speedway",
+      "location": "Homestead",
+      "country": "US",
+      "official_name": "Cafés do Brasil Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2010-10-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    }
+  ]
+}

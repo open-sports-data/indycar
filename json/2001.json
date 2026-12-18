@@ -1,0 +1,267 @@
+{
+  "competition": "IndyCar Series",
+  "season": "2001",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Pennzoil Copper World Indy 200",
+      "circuit": "Phoenix International Raceway",
+      "location": "Phoenix",
+      "country": "US",
+      "official_name": "Pennzoil Copper World Indy 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-03-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sam Hornish Jr.",
+        "team": "Panther Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Infiniti Grand Prix of Miami",
+      "circuit": "Homestead-Miami Speedway",
+      "location": "Homestead",
+      "country": "US",
+      "official_name": "Infiniti Grand Prix of Miami",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-04-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sam Hornish Jr.",
+        "team": "Panther Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "zMax 500",
+      "circuit": "Atlanta Motor Speedway",
+      "location": "Hampton",
+      "country": "US",
+      "official_name": "zMax 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-04-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Greg Ray",
+        "team": "Team Menard"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "85th Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "85th Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-05-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Hélio Castroneves",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Casino Magic 500",
+      "circuit": "Texas Motor Speedway",
+      "location": "Fort Worth",
+      "country": "US",
+      "official_name": "Casino Magic 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-06-09",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Sharp",
+        "team": "Kelley Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Radisson Indy 200",
+      "circuit": "Pikes Peak International Raceway",
+      "location": "Fountain",
+      "country": "US",
+      "official_name": "Radisson Indy 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-06-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Buddy Lazier",
+        "team": "Hemelgarn Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "SunTrust Indy Challenge",
+      "circuit": "Richmond International Raceway",
+      "location": "Richmond",
+      "country": "US",
+      "official_name": "SunTrust Indy Challenge",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-06-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Buddy Lazier",
+        "team": "Hemelgarn Racing"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Ameristar Casino Indy 200",
+      "circuit": "Kansas Speedway",
+      "location": "Kansas City",
+      "country": "US",
+      "official_name": "Ameristar Casino Indy 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-07-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Eddie Cheever",
+        "team": "Team Cheever"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Harrah's 200",
+      "circuit": "Nashville Superspeedway",
+      "location": "Lebanon",
+      "country": "US",
+      "official_name": "Harrah's 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-07-21",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Buddy Lazier",
+        "team": "Hemelgarn Racing"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Belterra Resort Indy 300",
+      "circuit": "Kentucky Speedway",
+      "location": "Sparta",
+      "country": "US",
+      "official_name": "Belterra Resort Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-08-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Buddy Lazier",
+        "team": "Hemelgarn Racing"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Gateway Indy 250",
+      "circuit": "Gateway International Raceway",
+      "location": "Madison",
+      "country": "US",
+      "official_name": "Gateway Indy 250",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-08-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Galles Racing"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Delphi Indy 300",
+      "circuit": "Chicagoland Speedway",
+      "location": "Joliet",
+      "country": "US",
+      "official_name": "Delphi Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-09-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jaques Lazier",
+        "team": "Team Menard"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Chevy 500",
+      "circuit": "Texas Motor Speedway",
+      "location": "Fort Worth",
+      "country": "US",
+      "official_name": "Chevy 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2001-10-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sam Hornish Jr.",
+        "team": "Panther Racing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "competition": "IndyCar Series",
+  "season": "1996-97",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "True Value 200",
+      "circuit": "New Hampshire International Speedway",
+      "location": "Loudon",
+      "country": "US",
+      "official_name": "True Value 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-08-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Sharp",
+        "team": "A. J. Foyt Enterprises"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "1996 Las Vegas 500K",
+      "circuit": "Las Vegas Motor Speedway",
+      "location": "Las Vegas",
+      "country": "US",
+      "official_name": "1996 Las Vegas 500K",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-09-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Richie Hearn",
+        "team": "Della Penna Motorsports"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Indy 200 at Walt Disney World",
+      "circuit": "Walt Disney World Speedway",
+      "location": "Bay Lake",
+      "country": "US",
+      "official_name": "Indy 200 at Walt Disney World",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-01-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Eddie Cheever",
+        "team": "Team Cheever"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Phoenix 200",
+      "circuit": "Phoenix International Raceway",
+      "location": "Phoenix",
+      "country": "US",
+      "official_name": "Phoenix 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-03-23",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Guthrie",
+        "team": "Blueprint Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "81st Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "81st Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-05-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Arie Luyendyk",
+        "team": "Treadway Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "True Value 500",
+      "circuit": "Texas Motor Speedway",
+      "location": "Fort Worth",
+      "country": "US",
+      "official_name": "True Value 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-06-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Arie Luyendyk",
+        "team": "Treadway Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Samsonite 200",
+      "circuit": "Pikes Peak International Raceway",
+      "location": "Fountain",
+      "country": "US",
+      "official_name": "Samsonite 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-06-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tony Stewart",
+        "team": "Team Menard"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "VisionAire 500",
+      "circuit": "Charlotte Motor Speedway",
+      "location": "Concord",
+      "country": "US",
+      "official_name": "VisionAire 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-07-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Buddy Lazier",
+        "team": "Hemelgarn Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Pennzoil 200",
+      "circuit": "New Hampshire International Speedway",
+      "location": "Loudon",
+      "country": "US",
+      "official_name": "Pennzoil 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-08-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Robbie Buhl",
+        "team": "Team Menard"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "1997 Las Vegas 500K",
+      "circuit": "Las Vegas Motor Speedway",
+      "location": "Las Vegas",
+      "country": "US",
+      "official_name": "1997 Las Vegas 500K",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-10-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Eliseo Salazar",
+        "team": "Team Scandia"
+      }
+    }
+  ]
+}

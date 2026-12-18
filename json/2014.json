@@ -1,0 +1,347 @@
+{
+  "competition": "IndyCar Series",
+  "season": "2014",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Firestone Grand Prix of St. Petersburg",
+      "circuit": "Streets of St. Petersburg",
+      "location": "St. Petersburg",
+      "country": "US",
+      "official_name": "Firestone Grand Prix of St. Petersburg",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-03-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "40th Toyota Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "40th Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-04-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mike Conway",
+        "team": "Ed Carpenter Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Honda Indy Grand Prix of Alabama",
+      "circuit": "Barber Motorsports Park",
+      "location": "Birmingham",
+      "country": "US",
+      "official_name": "Honda Indy Grand Prix of Alabama",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-04-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Ryan Hunter-Reay",
+        "team": "Andretti Autosport"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Grand Prix of Indianapolis",
+      "circuit": "Indianapolis Motor Speedway Road Course",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "Grand Prix of Indianapolis",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-05-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Simon Pagenaud",
+        "team": "Schmidt Peterson Motorsports"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "98th Indianapolis 500-Mile Race",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "98th Indianapolis 500-Mile Race",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-05-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Ryan Hunter-Reay",
+        "team": "Andretti Autosport"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Chevrolet Indy Dual in Detroit presented by Quicken Loans - Race 1",
+      "circuit": "Belle Isle",
+      "location": "Detroit",
+      "country": "US",
+      "official_name": "Chevrolet Indy Dual in Detroit presented by Quicken Loans - Race 1",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-05-31",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Chevrolet Indy Dual in Detroit presented by Quicken Loans - Race 2",
+      "circuit": "Belle Isle",
+      "location": "Detroit",
+      "country": "US",
+      "official_name": "Chevrolet Indy Dual in Detroit presented by Quicken Loans - Race 2",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-06-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Hélio Castroneves",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Firestone 600K",
+      "circuit": "Texas Motor Speedway",
+      "location": "Fort Worth",
+      "country": "US",
+      "official_name": "Firestone 600K",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-06-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Ed Carpenter",
+        "team": "Ed Carpenter Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Shell and Pennzoil Grand Prix of Houston - Race 1",
+      "circuit": "Reliant Park",
+      "location": "Houston",
+      "country": "US",
+      "official_name": "Shell and Pennzoil Grand Prix of Houston - Race 1",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-06-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Carlos Huertas",
+        "team": "Dale Coyne Racing"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Shell and Pennzoil Grand Prix of Houston - Race 2",
+      "circuit": "Reliant Park",
+      "location": "Houston",
+      "country": "US",
+      "official_name": "Shell and Pennzoil Grand Prix of Houston - Race 2",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-06-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Simon Pagenaud",
+        "team": "Schmidt Peterson Motorsports"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Pocono IndyCar 500 fueled by Sunoco",
+      "circuit": "Pocono Raceway",
+      "location": "Long Pond",
+      "country": "US",
+      "official_name": "Pocono IndyCar 500 fueled by Sunoco",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-07-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Pablo Montoya",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Iowa Corn Indy 300 presented by DeKalb",
+      "circuit": "Iowa Speedway",
+      "location": "Newton",
+      "country": "US",
+      "official_name": "Iowa Corn Indy 300 presented by DeKalb",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-07-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Ryan Hunter-Reay",
+        "team": "Andretti Autosport"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Honda Indy Toronto",
+      "circuit": "Exhibition Place",
+      "location": "Toronto",
+      "country": "CA",
+      "official_name": "Honda Indy Toronto",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-07-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "KV Racing Technology"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Honda Indy 200 at Mid-Ohio",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Honda Indy 200 at Mid-Ohio",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-08-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "ABC Supply Wisconsin 250",
+      "circuit": "The Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "ABC Supply Wisconsin 250",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-08-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "GoPro Grand Prix of Sonoma",
+      "circuit": "Sonoma Raceway",
+      "location": "Sonoma",
+      "country": "US",
+      "official_name": "GoPro Grand Prix of Sonoma",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-08-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "MAVTV 500 IndyCar World Championships",
+      "circuit": "Auto Club Speedway",
+      "location": "Fontana",
+      "country": "US",
+      "official_name": "MAVTV 500 IndyCar World Championships",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2014-08-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tony Kanaan",
+        "team": "Chip Ganassi Racing"
+      }
+    }
+  ]
+}

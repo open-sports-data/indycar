@@ -1,0 +1,347 @@
+{
+  "competition": "IndyCar Series",
+  "season": "2025",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Firestone Grand Prix of St. Petersburg",
+      "circuit": "Streets of St. Petersburg",
+      "location": "St. Petersburg",
+      "country": "US",
+      "official_name": "Firestone Grand Prix of St. Petersburg",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-03-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Álex Palou",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "The Thermal Club IndyCar Grand Prix",
+      "circuit": "Thermal Club",
+      "location": "Thermal",
+      "country": "US",
+      "official_name": "The Thermal Club IndyCar Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-03-23",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Álex Palou",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Acura Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "Acura Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-04-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Kyle Kirkwood",
+        "team": "Andretti Global"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Children's of Alabama Indy Grand Prix",
+      "circuit": "Barber Motorsports Park",
+      "location": "Birmingham",
+      "country": "US",
+      "official_name": "Children's of Alabama Indy Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-05-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Álex Palou",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Sonsio Grand Prix",
+      "circuit": "Indianapolis Motor Speedway Road Course",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "Sonsio Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-05-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Álex Palou",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "109th Running of the Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "109th Running of the Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-05-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Álex Palou",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Chevrolet Detroit Grand Prix",
+      "circuit": "Streets of Detroit",
+      "location": "Detroit",
+      "country": "US",
+      "official_name": "Chevrolet Detroit Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-06-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Kyle Kirkwood",
+        "team": "Andretti Global"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Bommarito Automotive Group 500",
+      "circuit": "World Wide Technology Raceway",
+      "location": "Madison",
+      "country": "US",
+      "official_name": "Bommarito Automotive Group 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-06-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Kyle Kirkwood",
+        "team": "Andretti Global"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "XPEL Grand Prix at Road America",
+      "circuit": "Road America",
+      "location": "Elkhart Lake",
+      "country": "US",
+      "official_name": "XPEL Grand Prix at Road America",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-06-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Álex Palou",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Honda Indy 200 at Mid-Ohio",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Honda Indy 200 at Mid-Ohio",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-07-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Synk 275 Powered by Sukup",
+      "circuit": "Iowa Speedway",
+      "location": "Newton",
+      "country": "US",
+      "official_name": "Synk 275 Powered by Sukup",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-07-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Pato O'Ward",
+        "team": "Arrow McLaren"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Farm to Finish 275 Powered by Sukup",
+      "circuit": "Iowa Speedway",
+      "location": "Newton",
+      "country": "US",
+      "official_name": "Farm to Finish 275 Powered by Sukup",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-07-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Álex Palou",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Ontario Honda Dealers Indy Toronto",
+      "circuit": "Exhibition Place",
+      "location": "Toronto",
+      "country": "CA",
+      "official_name": "Ontario Honda Dealers Indy Toronto",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-07-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Pato O'Ward",
+        "team": "Arrow McLaren"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Java House Grand Prix of Monterey",
+      "circuit": "WeatherTech Raceway Laguna Seca",
+      "location": "Monterey",
+      "country": "US",
+      "official_name": "Java House Grand Prix of Monterey",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-07-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Álex Palou",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "BitNile.com Grand Prix of Portland",
+      "circuit": "Portland International Raceway",
+      "location": "Portland",
+      "country": "US",
+      "official_name": "BitNile.com Grand Prix of Portland",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-08-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Snap-on Milwaukee Mile 250",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Snap-on Milwaukee Mile 250",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-08-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Christian Rasmussen",
+        "team": "Ed Carpenter Racing"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Borchetta Bourbon Music City Grand Prix",
+      "circuit": "Nashville Superspeedway",
+      "location": "Lebanon",
+      "country": "US",
+      "official_name": "Borchetta Bourbon Music City Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-08-31",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Josef Newgarden",
+        "team": "Team Penske"
+      }
+    }
+  ]
+}

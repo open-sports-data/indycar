@@ -1,0 +1,227 @@
+{
+  "competition": "IndyCar Series",
+  "season": "1998",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Indy 200 at Walt Disney World",
+      "circuit": "Walt Disney World Speedway",
+      "location": "Bay Lake",
+      "country": "US",
+      "official_name": "Indy 200 at Walt Disney World",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-01-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tony Stewart",
+        "team": "Team Menard"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Dura Lube 200",
+      "circuit": "Phoenix International Raceway",
+      "location": "Avondale",
+      "country": "US",
+      "official_name": "Dura Lube 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-03-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Sharp",
+        "team": "Kelley Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "82nd Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "82nd Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-05-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Eddie Cheever",
+        "team": "Team Cheever"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "True Value 500",
+      "circuit": "Texas Motor Speedway",
+      "location": "Fort Worth",
+      "country": "US",
+      "official_name": "True Value 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-06-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Billy Boat",
+        "team": "A. J. Foyt Enterprises"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "New England 200",
+      "circuit": "New Hampshire International Speedway",
+      "location": "Loudon",
+      "country": "US",
+      "official_name": "New England 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-06-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tony Stewart",
+        "team": "Team Menard"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Pep Boys 400K",
+      "circuit": "Dover International Speedway",
+      "location": "Dover",
+      "country": "US",
+      "official_name": "Pep Boys 400K",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-07-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Sharp",
+        "team": "Kelley Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "VisionAire 500K",
+      "circuit": "Charlotte Motor Speedway",
+      "location": "Concord",
+      "country": "US",
+      "official_name": "VisionAire 500K",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-07-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Kenny Bräck",
+        "team": "A. J. Foyt Enterprises"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Radisson 200",
+      "circuit": "Pikes Peak International Raceway",
+      "location": "Fountain",
+      "country": "US",
+      "official_name": "Radisson 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-08-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Kenny Bräck",
+        "team": "A. J. Foyt Enterprises"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Atlanta 500 Classic",
+      "circuit": "Atlanta Motor Speedway",
+      "location": "Hampton",
+      "country": "US",
+      "official_name": "Atlanta 500 Classic",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-08-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Kenny Bräck",
+        "team": "A. J. Foyt Enterprises"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Lone Star 500",
+      "circuit": "Texas Motor Speedway",
+      "location": "Fort Worth",
+      "country": "US",
+      "official_name": "Lone Star 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-09-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "John Paul Jr.",
+        "team": "Byrd-Cunningham Racing"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Las Vegas 500K",
+      "circuit": "Las Vegas Motor Speedway",
+      "location": "Las Vegas",
+      "country": "US",
+      "official_name": "Las Vegas 500K",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-10-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Arie Luyendyk",
+        "team": "Treadway Racing"
+      }
+    }
+  ]
+}

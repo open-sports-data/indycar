@@ -1,0 +1,347 @@
+{
+  "competition": "IndyCar Series",
+  "season": "2005",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Toyota Indy 300",
+      "circuit": "Homestead-Miami Speedway",
+      "location": "Homestead",
+      "country": "US",
+      "official_name": "Toyota Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2005-03-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dan Wheldon",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "XM Satellite Radio Indy 200",
+      "circuit": "Phoenix International Raceway",
+      "location": "Phoenix",
+      "country": "US",
+      "official_name": "XM Satellite Radio Indy 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2005-03-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sam Hornish Jr.",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Honda Grand Prix of St. Petersburg",
+      "circuit": "Streets of St. Petersburg",
+      "location": "St. Petersburg",
+      "country": "US",
+      "official_name": "Honda Grand Prix of St. Petersburg",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2005-04-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dan Wheldon",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Indy Japan 300",
+      "circuit": "Twin Ring Motegi",
+      "location": "Motegi",
+      "country": "JP",
+      "official_name": "Indy Japan 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2005-04-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dan Wheldon",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "89th Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "89th Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2005-05-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dan Wheldon",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Bombardier Learjet 500",
+      "circuit": "Texas Motor Speedway",
+      "location": "Fort Worth",
+      "country": "US",
+      "official_name": "Bombardier Learjet 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2005-06-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tomas Scheckter",
+        "team": "Panther Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "SunTrust Indy Challenge",
+      "circuit": "Richmond International Raceway",
+      "location": "Richmond",
+      "country": "US",
+      "official_name": "SunTrust Indy Challenge",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2005-06-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Hélio Castroneves",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Argent Mortgage Indy 300",
+      "circuit": "Kansas Speedway",
+      "location": "Kansas City",
+      "country": "US",
+      "official_name": "Argent Mortgage Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2005-07-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tony Kanaan",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Firestone Indy 200",
+      "circuit": "Nashville Superspeedway",
+      "location": "Lebanon",
+      "country": "US",
+      "official_name": "Firestone Indy 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2005-07-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dario Franchitti",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "ABC Supply Company A. J. Foyt 225",
+      "circuit": "The Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "ABC Supply Company A. J. Foyt 225",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2005-07-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sam Hornish Jr.",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Firestone Indy 400",
+      "circuit": "Michigan International Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "Firestone Indy 400",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2005-07-31",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Bryan Herta",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "AMBER Alert Portal Indy 300",
+      "circuit": "Kentucky Speedway",
+      "location": "Sparta",
+      "country": "US",
+      "official_name": "AMBER Alert Portal Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2005-08-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Sharp",
+        "team": "Fernández Racing"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Honda Indy 225",
+      "circuit": "Pikes Peak International Raceway",
+      "location": "Fountain",
+      "country": "US",
+      "official_name": "Honda Indy 225",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2005-08-21",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dan Wheldon",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Argent Mortgage Indy Grand Prix",
+      "circuit": "Infineon Raceway",
+      "location": "Sonoma",
+      "country": "US",
+      "official_name": "Argent Mortgage Indy Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2005-08-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tony Kanaan",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Peak Antifreeze Indy 300",
+      "circuit": "Chicagoland Speedway",
+      "location": "Joliet",
+      "country": "US",
+      "official_name": "Peak Antifreeze Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2005-09-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dan Wheldon",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Watkins Glen Indy Grand Prix",
+      "circuit": "Watkins Glen International",
+      "location": "Watkins Glen",
+      "country": "US",
+      "official_name": "Watkins Glen Indy Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2005-09-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Toyota Indy 400",
+      "circuit": "California Speedway",
+      "location": "Fontana",
+      "country": "US",
+      "official_name": "Toyota Indy 400",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2005-10-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dario Franchitti",
+        "team": "Andretti Green Racing"
+      }
+    }
+  ]
+}

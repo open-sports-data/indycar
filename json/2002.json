@@ -1,0 +1,307 @@
+{
+  "competition": "IndyCar Series",
+  "season": "2002",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Grand Prix of Miami",
+      "circuit": "Homestead-Miami Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Grand Prix of Miami",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-03-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sam Hornish Jr.",
+        "team": "Panther Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Bombardier ATV 200",
+      "circuit": "Phoenix International Raceway",
+      "location": "",
+      "country": "US",
+      "official_name": "Bombardier ATV 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-03-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Hélio Castroneves",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Yamaha Indy 400",
+      "circuit": "California Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Yamaha Indy 400",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-03-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sam Hornish Jr.",
+        "team": "Panther Racing"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Firestone Indy 225",
+      "circuit": "Nazareth Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Firestone Indy 225",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-04-21",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Sharp",
+        "team": "Kelley Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "86th Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "86th Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-05-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Hélio Castroneves",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Boomtown 500",
+      "circuit": "Texas Motor Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Boomtown 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-06-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jeff Ward",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Radisson Indy 225",
+      "circuit": "Pikes Peak International Raceway",
+      "location": "",
+      "country": "US",
+      "official_name": "Radisson Indy 225",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-06-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Gil de Ferran",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "SunTrust Indy Challenge",
+      "circuit": "Richmond International Raceway",
+      "location": "",
+      "country": "US",
+      "official_name": "SunTrust Indy Challenge",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-06-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sam Hornish Jr.",
+        "team": "Panther Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Ameristar Casino Indy 200",
+      "circuit": "Kansas Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Ameristar Casino Indy 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-07-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Airton Daré",
+        "team": "A. J. Foyt Enterprises"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Firestone Indy 200",
+      "circuit": "Nashville Superspeedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Firestone Indy 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-07-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alex Barron",
+        "team": "Blair Racing"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Michigan Indy 400",
+      "circuit": "Michigan International Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Michigan Indy 400",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-07-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tomas Scheckter",
+        "team": "Cheever Racing"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Belterra Casino Indy 300",
+      "circuit": "Kentucky Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Belterra Casino Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-08-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Felipe Giaffone",
+        "team": "Mo Nunn Racing"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Gateway Indy 250",
+      "circuit": "Gateway International Raceway",
+      "location": "",
+      "country": "US",
+      "official_name": "Gateway Indy 250",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-08-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Gil de Ferran",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Delphi Indy 300",
+      "circuit": "Chicagoland Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Delphi Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-09-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sam Hornish Jr.",
+        "team": "Panther Racing"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Chevy 500",
+      "circuit": "Texas Motor Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Chevy 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-09-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sam Hornish Jr.",
+        "team": "Panther Racing"
+      }
+    }
+  ]
+}

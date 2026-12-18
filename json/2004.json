@@ -1,0 +1,327 @@
+{
+  "competition": "IndyCar Series",
+  "season": "2004",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Toyota Indy 300",
+      "circuit": "Homestead–Miami Speedway",
+      "location": "Homestead",
+      "country": "US",
+      "official_name": "Toyota Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-02-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sam Hornish Jr.",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Copper World Indy 200",
+      "circuit": "Phoenix International Raceway",
+      "location": "Avondale",
+      "country": "US",
+      "official_name": "Copper World Indy 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-03-21",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tony Kanaan",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Indy Japan 300",
+      "circuit": "Twin Ring Motegi",
+      "location": "Motegi",
+      "country": "US",
+      "official_name": "Indy Japan 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-04-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dan Wheldon",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-05-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Buddy Rice",
+        "team": "Rahal Letterman Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Bombardier 500",
+      "circuit": "Texas Motor Speedway",
+      "location": "Fort Worth",
+      "country": "US",
+      "official_name": "Bombardier 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-06-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tony Kanaan",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "SunTrust Indy Challenge",
+      "circuit": "Richmond International Raceway",
+      "location": "Richmond",
+      "country": "US",
+      "official_name": "SunTrust Indy Challenge",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-06-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dan Wheldon",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Argent Mortgage 300",
+      "circuit": "Kansas Speedway",
+      "location": "Kansas City",
+      "country": "US",
+      "official_name": "Argent Mortgage 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-07-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Buddy Rice",
+        "team": "Rahal Letterman Racing"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Firestone Indy 200",
+      "circuit": "Nashville Superspeedway",
+      "location": "Lebanon",
+      "country": "US",
+      "official_name": "Firestone Indy 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-07-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tony Kanaan",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Menards A. J. Foyt Indy 225",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Menards A. J. Foyt Indy 225",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-07-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dario Franchitti",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Michigan Indy 400",
+      "circuit": "Michigan International Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "Michigan Indy 400",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-08-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Buddy Rice",
+        "team": "Rahal Letterman Racing"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Belterra Casino Indy 300",
+      "circuit": "Kentucky Speedway",
+      "location": "Sparta",
+      "country": "US",
+      "official_name": "Belterra Casino Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-08-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Adrián Fernández",
+        "team": "Fernández Racing"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Honda Indy 225",
+      "circuit": "Pikes Peak International Raceway",
+      "location": "Fountain",
+      "country": "US",
+      "official_name": "Honda Indy 225",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-08-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dario Franchitti",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Firestone Indy 225",
+      "circuit": "Nazareth Speedway",
+      "location": "Nazareth",
+      "country": "US",
+      "official_name": "Firestone Indy 225",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-08-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dan Wheldon",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Delphi Indy 300",
+      "circuit": "Chicagoland Speedway",
+      "location": "Joliet",
+      "country": "US",
+      "official_name": "Delphi Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-09-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Adrián Fernández",
+        "team": "Fernández Racing"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Toyota Indy 400",
+      "circuit": "California Speedway",
+      "location": "Fontana",
+      "country": "US",
+      "official_name": "Toyota Indy 400",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-10-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Adrián Fernández",
+        "team": "Fernández Racing"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Chevy 500",
+      "circuit": "Texas Motor Speedway",
+      "location": "Fort Worth",
+      "country": "US",
+      "official_name": "Chevy 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-10-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Hélio Castroneves",
+        "team": "Marlboro Team Penske"
+      }
+    }
+  ]
+}

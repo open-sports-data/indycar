@@ -1,0 +1,367 @@
+{
+  "competition": "IndyCar Series",
+  "season": "2008",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "XM Indy 300 at Homestead-Miami",
+      "circuit": "Homestead-Miami Speedway",
+      "location": "Homestead",
+      "country": "US",
+      "official_name": "XM Indy 300 at Homestead-Miami",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-03-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Honda IndyCar Grand Prix at St. Petersburg",
+      "circuit": "Streets of St. Petersburg",
+      "location": "St. Petersburg",
+      "country": "US",
+      "official_name": "Honda IndyCar Grand Prix at St. Petersburg",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-04-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Graham Rahal",
+        "team": "Newman/Haas/Lanigan Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Indy Japan 300",
+      "circuit": "Twin Ring Motegi",
+      "location": "Motegi",
+      "country": "US",
+      "official_name": "Indy Japan 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-04-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Danica Patrick",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "RoadRunner Turbo Indy 300",
+      "circuit": "Kansas Speedway",
+      "location": "Kansas City",
+      "country": "US",
+      "official_name": "RoadRunner Turbo Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-04-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "KV Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "92nd Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "92nd Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-05-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dan Wheldon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "ABC Supply Company A. J. Foyt 225",
+      "circuit": "The Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "ABC Supply Company A. J. Foyt 225",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-06-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Bombardier Learjet IndyCar 550k at Texas",
+      "circuit": "Texas Motor Speedway",
+      "location": "Fort Worth",
+      "country": "US",
+      "official_name": "Bombardier Learjet IndyCar 550k at Texas",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-06-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Ryan Briscoe",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Ethanol IndyCar 250 at Iowa",
+      "circuit": "Iowa Speedway",
+      "location": "Newton",
+      "country": "US",
+      "official_name": "Ethanol IndyCar 250 at Iowa",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-06-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "SunTrust Indy Challenge",
+      "circuit": "Richmond International Raceway",
+      "location": "Richmond",
+      "country": "US",
+      "official_name": "SunTrust Indy Challenge",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-06-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dan Wheldon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Camping World IndyCar Grand Prix at The Glen",
+      "circuit": "Watkins Glen International",
+      "location": "Watkins Glen",
+      "country": "US",
+      "official_name": "Camping World IndyCar Grand Prix at The Glen",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-07-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tony Kanaan",
+        "team": "Andretti Green Racing"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Firestone IndyCar 200 at Nashville",
+      "circuit": "Nashville Superspeedway",
+      "location": "Lebanon",
+      "country": "US",
+      "official_name": "Firestone IndyCar 200 at Nashville",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-07-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Ryan Hunter-Reay",
+        "team": "Rahal Letterman Racing"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Honda IndyCar Grand Prix at Mid-Ohio",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Honda IndyCar Grand Prix at Mid-Ohio",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-07-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Rexall Edmonton Indy",
+      "circuit": "Edmonton City Centre Airport Speedway",
+      "location": "Edmonton",
+      "country": "CA",
+      "official_name": "Rexall Edmonton Indy",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-07-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Ryan Briscoe",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Meijer Indy 300",
+      "circuit": "Kentucky Speedway",
+      "location": "Sparta",
+      "country": "US",
+      "official_name": "Meijer Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-08-09",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Peak Antifreeze & Motor Oil Indy Grand Prix of Sonoma County",
+      "circuit": "Infineon Raceway",
+      "location": "Sonoma",
+      "country": "US",
+      "official_name": "Peak Antifreeze & Motor Oil Indy Grand Prix of Sonoma County",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-08-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Detroit Indy Grand Prix",
+      "circuit": "The Raceway on Belle Isle Park",
+      "location": "Detroit",
+      "country": "US",
+      "official_name": "Detroit Indy Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-08-31",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Hélio Castroneves",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Peak Antifreeze & Motor Oil Indy 300",
+      "circuit": "Chicagoland Speedway",
+      "location": "Joliet",
+      "country": "US",
+      "official_name": "Peak Antifreeze & Motor Oil Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-09-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Justin Wilson",
+        "team": "Newman/Haas/Lanigan Racing"
+      }
+    },
+    {
+      "round": 18,
+      "grand_prix": "Nikon Indy 300",
+      "circuit": "Surfers Paradise Street Circuit",
+      "location": "Surfers Paradise",
+      "country": "US",
+      "official_name": "Nikon Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-10-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Hélio Castroneves",
+        "team": "Team Penske"
+      }
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "competition": "IndyCar Series",
+  "season": "2013",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Honda Grand Prix of St. Petersburg",
+      "circuit": "Streets of St. Petersburg",
+      "location": "St. Petersburg",
+      "country": "US",
+      "official_name": "Honda Grand Prix of St. Petersburg",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-03-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "James Hinchcliffe",
+        "team": "Andretti Autosport"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Honda Indy Grand Prix of Alabama",
+      "circuit": "Barber Motorsports Park",
+      "location": "Birmingham",
+      "country": "US",
+      "official_name": "Honda Indy Grand Prix of Alabama",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-04-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Ryan Hunter-Reay",
+        "team": "Andretti Autosport"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "39th Toyota Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "39th Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-04-21",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Takuma Sato",
+        "team": "A. J. Foyt Enterprises"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Itaipava São Paulo Indy 300",
+      "circuit": "Streets of São Paulo",
+      "location": "São Paulo",
+      "country": "BR",
+      "official_name": "Itaipava São Paulo Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-05-05",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "James Hinchcliffe",
+        "team": "Andretti Autosport"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "97th Indianapolis 500-Mile Race",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "97th Indianapolis 500-Mile Race",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-05-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tony Kanaan",
+        "team": "KV Racing Technology"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Chevrolet Indy Dual in Detroit - Race 1",
+      "circuit": "Detroit Belle Isle street circuit",
+      "location": "Detroit",
+      "country": "US",
+      "official_name": "Chevrolet Indy Dual in Detroit - Race 1",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-06-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mike Conway",
+        "team": "Dale Coyne Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Chevrolet Indy Dual in Detroit - Race 2",
+      "circuit": "Detroit Belle Isle street circuit",
+      "location": "Detroit",
+      "country": "US",
+      "official_name": "Chevrolet Indy Dual in Detroit - Race 2",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-06-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Simon Pagenaud",
+        "team": "Schmidt Hamilton Motorsports"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Firestone 550",
+      "circuit": "Texas Motor Speedway",
+      "location": "Fort Worth",
+      "country": "US",
+      "official_name": "Firestone 550",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-06-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Hélio Castroneves",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Milwaukee IndyFest",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Milwaukee IndyFest",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-06-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Ryan Hunter-Reay",
+        "team": "Andretti Autosport"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Iowa Corn Indy 250",
+      "circuit": "Iowa Speedway",
+      "location": "Newton",
+      "country": "US",
+      "official_name": "Iowa Corn Indy 250",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-06-23",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "James Hinchcliffe",
+        "team": "Andretti Autosport"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Pocono IndyCar 400",
+      "circuit": "Pocono Raceway",
+      "location": "Long Pond",
+      "country": "US",
+      "official_name": "Pocono IndyCar 400",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-07-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Honda Indy Toronto - Race 1",
+      "circuit": "Exhibition Place",
+      "location": "Toronto",
+      "country": "CA",
+      "official_name": "Honda Indy Toronto - Race 1",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-07-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Honda Indy Toronto - Race 2",
+      "circuit": "Exhibition Place",
+      "location": "Toronto",
+      "country": "CA",
+      "official_name": "Honda Indy Toronto - Race 2",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-07-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Honda Indy 200 at Mid-Ohio",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Honda Indy 200 at Mid-Ohio",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-08-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Charlie Kimball",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "GoPro Indy Grand Prix of Sonoma",
+      "circuit": "Sonoma Raceway",
+      "location": "Sonoma",
+      "country": "US",
+      "official_name": "GoPro Indy Grand Prix of Sonoma",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-08-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Grand Prix of Baltimore",
+      "circuit": "Streets of Baltimore",
+      "location": "Baltimore",
+      "country": "US",
+      "official_name": "Grand Prix of Baltimore",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-09-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Simon Pagenaud",
+        "team": "Schmidt Hamilton Motorsports"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Shell and Pennzoil Grand Prix of Houston - Race 1",
+      "circuit": "Reliant Park",
+      "location": "Houston",
+      "country": "US",
+      "official_name": "Shell and Pennzoil Grand Prix of Houston - Race 1",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-10-05",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 18,
+      "grand_prix": "Shell and Pennzoil Grand Prix of Houston - Race 2",
+      "circuit": "Reliant Park",
+      "location": "Houston",
+      "country": "US",
+      "official_name": "Shell and Pennzoil Grand Prix of Houston - Race 2",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-10-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 19,
+      "grand_prix": "MAVTV 500 IndyCar World Championships",
+      "circuit": "Auto Club Speedway",
+      "location": "Fontana",
+      "country": "US",
+      "official_name": "MAVTV 500 IndyCar World Championships",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2013-10-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    }
+  ]
+}

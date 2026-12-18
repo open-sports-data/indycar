@@ -1,0 +1,347 @@
+{
+  "competition": "IndyCar Series",
+  "season": "2011",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Honda Grand Prix of St. Petersburg",
+      "circuit": "Streets of St. Petersburg",
+      "location": "St. Petersburg",
+      "country": "US",
+      "official_name": "Honda Grand Prix of St. Petersburg",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-03-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dario Franchitti",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Indy Grand Prix of Alabama",
+      "circuit": "Barber Motorsports Park",
+      "location": "Birmingham",
+      "country": "US",
+      "official_name": "Indy Grand Prix of Alabama",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-04-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Toyota Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-04-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mike Conway",
+        "team": "Andretti Autosport"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Itaipava São Paulo Indy 300",
+      "circuit": "Streets of São Paulo",
+      "location": "São Paulo",
+      "country": "US",
+      "official_name": "Itaipava São Paulo Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-05-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "95th Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "95th Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-05-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dan Wheldon",
+        "team": "Bryan Herta Autosport"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Firestone Twin 275s",
+      "circuit": "Texas Motor Speedway",
+      "location": "Fort Worth",
+      "country": "US",
+      "official_name": "Firestone Twin 275s",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-06-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dario Franchitti",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "The Milwaukee 225",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "The Milwaukee 225",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-06-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Team Penske",
+        "team": ""
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Iowa Corn Indy 250",
+      "circuit": "Iowa Speedway",
+      "location": "Newton",
+      "country": "US",
+      "official_name": "Iowa Corn Indy 250",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-06-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dario Franchitti",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Honda Indy Toronto",
+      "circuit": "Exhibition Place",
+      "location": "Toronto",
+      "country": "CA",
+      "official_name": "Honda Indy Toronto",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-07-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Marco Andretti",
+        "team": "Andretti Autosport"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Edmonton Indy",
+      "circuit": "Edmonton City Centre Airport Speedway",
+      "location": "Edmonton",
+      "country": "CA",
+      "official_name": "Edmonton Indy",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-07-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dario Franchitti",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Honda 200 at Mid-Ohio",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Honda 200 at Mid-Ohio",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-08-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "MoveThatBlock.com Indy 225",
+      "circuit": "New Hampshire Motor Speedway",
+      "location": "Loudon",
+      "country": "US",
+      "official_name": "MoveThatBlock.com Indy 225",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-08-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Indy Grand Prix of Sonoma",
+      "circuit": "Infineon Raceway",
+      "location": "Sonoma",
+      "country": "US",
+      "official_name": "Indy Grand Prix of Sonoma",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-08-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Ryan Hunter-Reay",
+        "team": "Andretti Autosport"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Grand Prix of Baltimore",
+      "circuit": "Streets of Baltimore",
+      "location": "Baltimore",
+      "country": "US",
+      "official_name": "Grand Prix of Baltimore",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-09-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Indy Japan: The Final",
+      "circuit": "Twin Ring Motegi Road Course",
+      "location": "Motegi",
+      "country": "US",
+      "official_name": "Indy Japan: The Final",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-09-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Kentucky Indy 300",
+      "circuit": "Kentucky Speedway",
+      "location": "Sparta",
+      "country": "US",
+      "official_name": "Kentucky Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-10-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Dixon",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "IZOD IndyCar World Championship",
+      "circuit": "Las Vegas Motor Speedway",
+      "location": "Las Vegas",
+      "country": "US",
+      "official_name": "IZOD IndyCar World Championship",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-10-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Ed Carpenter",
+        "team": "Sarah Fisher Racing"
+      }
+    }
+  ]
+}

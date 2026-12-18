@@ -1,0 +1,187 @@
+{
+  "competition": "IndyCar Series",
+  "season": "2000",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Delphi Indy 200",
+      "circuit": "Walt Disney World Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Delphi Indy 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2000-01-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Robbie Buhl",
+        "team": "Dreyer & Reinbold Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "MCI WorldCom Indy 200",
+      "circuit": "Phoenix International Raceway",
+      "location": "",
+      "country": "US",
+      "official_name": "MCI WorldCom Indy 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2000-03-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Buddy Lazier",
+        "team": "Hemelgarn Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Vegas Indy 300",
+      "circuit": "Las Vegas Motor Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Vegas Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2000-04-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Galles Racing"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "84th Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "84th Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2000-05-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Pablo Montoya",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Casino Magic 500",
+      "circuit": "Texas Motor Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Casino Magic 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2000-06-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Sharp",
+        "team": "Kelley Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Radisson 200",
+      "circuit": "Pikes Peak International Raceway",
+      "location": "",
+      "country": "US",
+      "official_name": "Radisson 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2000-06-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Eddie Cheever",
+        "team": "Team Cheever"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Midas 500 Classic",
+      "circuit": "Atlanta Motor Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Midas 500 Classic",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2000-07-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Greg Ray",
+        "team": "Team Menard"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Belterra Resort Indy 300",
+      "circuit": "Kentucky Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Belterra Resort Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2000-08-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Buddy Lazier",
+        "team": "Hemelgarn Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Excite 500",
+      "circuit": "Texas Motor Speedway",
+      "location": "",
+      "country": "US",
+      "official_name": "Excite 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2000-10-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Scott Goodyear",
+        "team": "Panther Racing"
+      }
+    }
+  ]
+}

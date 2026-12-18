@@ -1,0 +1,799 @@
+{
+  "competition": "IndyCar Series",
+  "season": "2026",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Firestone Grand Prix of St. Petersburg",
+      "circuit": "Streets of St. Petersburg",
+      "location": "St. Petersburg",
+      "country": "US",
+      "official_name": "Firestone Grand Prix of St. Petersburg",
+      "sessions": [
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2026-02-27",
+          "time": "18:30"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2026-02-28",
+          "time": "14:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-02-28",
+          "time": "21:30"
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2026-03-01",
+          "time": "14:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-03-01",
+          "time": "17:29"
+        }
+      ],
+      "result": {
+        "winner": "Álex Palou",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Good Ranchers 250",
+      "circuit": "Phoenix Raceway",
+      "location": "Avondale",
+      "country": "US",
+      "official_name": "Good Ranchers 250",
+      "sessions": [
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2026-03-06",
+          "time": "15:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-03-06",
+          "time": "19:00"
+        },
+        {
+          "session": "HLP",
+          "display": "High-Line Practice",
+          "date": "2026-03-06",
+          "time": "21:30"
+        },
+        {
+          "session": "FP",
+          "display": "Final Practice",
+          "date": "2026-03-06",
+          "time": "22:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-03-07",
+          "time": "20:20"
+        }
+      ],
+      "result": {
+        "winner": "Josef Newgarden",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Java House Grand Prix of Arlington",
+      "circuit": "Streets of Arlington",
+      "location": "Arlington",
+      "country": "US",
+      "official_name": "Java House Grand Prix of Arlington",
+      "sessions": [
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2026-03-13",
+          "time": "20:00"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2026-03-14",
+          "time": "13:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-03-14",
+          "time": "18:30"
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2026-03-15",
+          "time": "13:30"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-03-15",
+          "time": "16:00"
+        }
+      ],
+      "result": {
+        "winner": "Kyle Kirkwood",
+        "team": "Andretti Global"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Children's of Alabama Indy Grand Prix",
+      "circuit": "Barber Motorsports Park",
+      "location": "Birmingham",
+      "country": "US",
+      "official_name": "Children's of Alabama Indy Grand Prix",
+      "sessions": [
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2026-03-27",
+          "time": "19:30"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2026-03-28",
+          "time": "15:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-03-28",
+          "time": "18:30"
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2026-03-29",
+          "time": "14:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-03-29",
+          "time": "17:17"
+        }
+      ],
+      "result": {
+        "winner": "Álex Palou",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Acura Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "Acura Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2026-04-17",
+          "time": "22:00"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2026-04-18",
+          "time": "17:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-04-18",
+          "time": "22:30"
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2026-04-19",
+          "time": "17:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-04-19",
+          "time": "21:57"
+        }
+      ],
+      "result": {
+        "winner": "Álex Palou",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Sonsio Grand Prix",
+      "circuit": "Indianapolis Motor Speedway Road Course",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "Sonsio Grand Prix",
+      "sessions": [
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2026-05-08",
+          "time": "13:00"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2026-05-08",
+          "time": "17:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-05-09",
+          "time": "14:30"
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2026-05-09",
+          "time": "15:30"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-05-09",
+          "time": "20:57"
+        }
+      ],
+      "result": {
+        "winner": "Christian Lundgaard",
+        "team": "Arrow McLaren"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "110th Running of the Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "110th Running of the Indianapolis 500",
+      "sessions": [
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2026-05-12",
+          "time": "16:00"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2026-05-13",
+          "time": "16:00"
+        },
+        {
+          "session": "P3",
+          "display": "Practice 3",
+          "date": "2026-05-14",
+          "time": "16:00"
+        },
+        {
+          "session": "P4",
+          "display": "Practice 4",
+          "date": "2026-05-15",
+          "time": "16:00"
+        },
+        {
+          "session": "P5",
+          "display": "Practice 5",
+          "date": "2026-05-16",
+          "time": null
+        },
+        {
+          "session": "P6",
+          "display": "Practice 6",
+          "date": "2026-05-17",
+          "time": "13:30"
+        },
+        {
+          "session": "Q1",
+          "display": "Qualifying 1",
+          "date": "2026-05-17",
+          "time": "16:00"
+        },
+        {
+          "session": "Q2",
+          "display": "Qualifying 2",
+          "date": "2026-05-17",
+          "time": "20:30"
+        },
+        {
+          "session": "P7",
+          "display": "Practice 7",
+          "date": "2026-05-18",
+          "time": "17:00"
+        },
+        {
+          "session": "CARB",
+          "display": "Carb Day Final Practice",
+          "date": "2026-05-22",
+          "time": "15:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-05-24",
+          "time": "16:45"
+        }
+      ],
+      "result": {
+        "winner": "Felix Rosenqvist",
+        "team": "Meyer Shank Racing"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Chevrolet Detroit Grand Prix",
+      "circuit": "Streets of Detroit",
+      "location": "Detroit",
+      "country": "US",
+      "official_name": "Chevrolet Detroit Grand Prix",
+      "sessions": [
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2026-05-29",
+          "time": "19:00"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2026-05-30",
+          "time": "13:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-05-30",
+          "time": "17:00"
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2026-05-31",
+          "time": "13:30"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-05-31",
+          "time": "16:52"
+        }
+      ],
+      "result": {
+        "winner": "Álex Palou",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Bommarito Automotive Group 500",
+      "circuit": "World Wide Technology Raceway",
+      "location": "Madison",
+      "country": "US",
+      "official_name": "Bommarito Automotive Group 500",
+      "sessions": [
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2026-06-06",
+          "time": "16:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-06-06",
+          "time": "20:30"
+        },
+        {
+          "session": "HLP",
+          "display": "High-Line Practice",
+          "date": "2026-06-07",
+          "time": "00:00"
+        },
+        {
+          "session": "FP",
+          "display": "Final Practice",
+          "date": "2026-06-07",
+          "time": "01:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-06-08",
+          "time": "01:25"
+        }
+      ],
+      "result": {
+        "winner": "Josef Newgarden",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "XPEL Grand Prix at Road America",
+      "circuit": "Road America",
+      "location": "Elkhart Lake",
+      "country": "US",
+      "official_name": "XPEL Grand Prix at Road America",
+      "sessions": [
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2026-06-19",
+          "time": "20:00"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2026-06-20",
+          "time": "15:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-06-20",
+          "time": "18:00"
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2026-06-21",
+          "time": "15:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-06-21",
+          "time": "18:27"
+        }
+      ],
+      "result": {
+        "winner": "Christian Lundgaard",
+        "team": "Arrow McLaren"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Honda Indy 200 at Mid-Ohio",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Honda Indy 200 at Mid-Ohio",
+      "sessions": [
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2026-07-03",
+          "time": "19:00"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2026-07-04",
+          "time": "14:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-07-04",
+          "time": "18:30"
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2026-07-05",
+          "time": "13:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-07-05",
+          "time": "16:52"
+        }
+      ],
+      "result": {
+        "winner": "Pato O'Ward",
+        "team": "Arrow McLaren"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Borchetta Bourbon Music City Grand Prix",
+      "circuit": "Nashville Superspeedway",
+      "location": "Lebanon",
+      "country": "US",
+      "official_name": "Borchetta Bourbon Music City Grand Prix",
+      "sessions": [
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2026-07-18",
+          "time": "14:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-07-18",
+          "time": "19:00"
+        },
+        {
+          "session": "HLP",
+          "display": "High-Line Practice",
+          "date": "2026-07-18",
+          "time": "22:00"
+        },
+        {
+          "session": "FP",
+          "display": "Final Practice",
+          "date": "2026-07-18",
+          "time": "23:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-07-20",
+          "time": "20:05"
+        }
+      ],
+      "result": {
+        "winner": "Álex Palou",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "OnlyBulls Grand Prix of Portland",
+      "circuit": "Portland International Raceway",
+      "location": "Portland",
+      "country": "US",
+      "official_name": "OnlyBulls Grand Prix of Portland",
+      "sessions": [
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2026-08-07",
+          "time": "21:30"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2026-08-08",
+          "time": "17:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-08-08",
+          "time": "23:00"
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2026-08-09",
+          "time": "17:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-08-09",
+          "time": "20:27"
+        }
+      ],
+      "result": {
+        "winner": "Álex Palou",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Ontario Honda Dealers Indy at Markham",
+      "circuit": "Streets of Markham",
+      "location": "Markham",
+      "country": "CA",
+      "official_name": "Ontario Honda Dealers Indy at Markham",
+      "sessions": [
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2026-08-15",
+          "time": "14:00"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2026-08-15",
+          "time": "18:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-08-15",
+          "time": "23:00"
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2026-08-16",
+          "time": "12:30"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-08-16",
+          "time": "16:22"
+        }
+      ],
+      "result": {
+        "winner": "Marcus Ericsson",
+        "team": "Andretti Global"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Freedom 250 Grand Prix of Washington, D.C.",
+      "circuit": "Streets of Washington",
+      "location": "Washington",
+      "country": "US",
+      "official_name": "Freedom 250 Grand Prix of Washington, D.C.",
+      "sessions": [
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2026-08-22",
+          "time": "13:00"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2026-08-22",
+          "time": "17:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-08-22",
+          "time": "21:00"
+        },
+        {
+          "session": "WUP",
+          "display": "Warm Up",
+          "date": "2026-08-23",
+          "time": "13:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-08-23",
+          "time": "17:13"
+        }
+      ],
+      "result": {
+        "winner": "Kyle Kirkwood",
+        "team": "Andretti Global"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Snap-on Makers and Fixers 250",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Snap-on Makers and Fixers 250",
+      "sessions": [
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2026-08-28",
+          "time": "22:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-08-29",
+          "time": "15:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-08-29",
+          "time": "18:30"
+        }
+      ],
+      "result": {
+        "winner": "Pato O'Ward",
+        "team": "Arrow McLaren"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Snap-on Milwaukee Mile 250",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Snap-on Milwaukee Mile 250",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-08-30",
+          "time": "17:20"
+        }
+      ],
+      "result": {
+        "winner": "Pato O'Ward",
+        "team": "Arrow McLaren"
+      }
+    },
+    {
+      "round": 18,
+      "grand_prix": "Mission Foods Grand Prix of Monterey",
+      "circuit": "WeatherTech Raceway Laguna Seca",
+      "location": "Monterey",
+      "country": "US",
+      "official_name": "Mission Foods Grand Prix of Monterey",
+      "sessions": [
+        {
+          "session": "P1",
+          "display": "Practice 1",
+          "date": "2026-09-04",
+          "time": "21:00"
+        },
+        {
+          "session": "P2",
+          "display": "Practice 2",
+          "date": "2026-09-05",
+          "time": "17:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2026-09-05",
+          "time": "20:30"
+        },
+        {
+          "session": "FP",
+          "display": "Final Practice",
+          "date": "2026-09-06",
+          "time": "00:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2026-09-06",
+          "time": "19:05"
+        }
+      ],
+      "result": {
+        "winner": "Scott McLaughlin",
+        "team": "Team Penske"
+      }
+    }
+  ]
+}

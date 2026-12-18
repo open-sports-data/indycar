@@ -1,0 +1,343 @@
+{
+  "competition": "CART",
+  "season": "cart-1996",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Marlboro Grand Prix of Miami",
+      "circuit": "Homestead Motorsports Complex",
+      "location": "Homestead",
+      "country": "US",
+      "official_name": "Marlboro Grand Prix of Miami",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-03-03",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Jimmy Vasser",
+        "team": "Target/Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "IndyCar Rio 400",
+      "circuit": "Emerson Fittipaldi Speedway",
+      "location": "Rio de Janeiro",
+      "country": "US",
+      "official_name": "IndyCar Rio 400",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-03-17",
+          "time": "16:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "André Ribeiro",
+        "team": "Tasman Motorsports Group"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Bartercard IndyCar Australia",
+      "circuit": "Surfers Paradise Street Circuit",
+      "location": "Surfers Paradise",
+      "country": "AU",
+      "official_name": "Bartercard IndyCar Australia",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-03-31",
+          "time": "03:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Jimmy Vasser",
+        "team": "Target/Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Toyota Grand Prix of Long Beach",
+      "circuit": "Long Beach Street Circuit",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-04-14",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Jimmy Vasser",
+        "team": "Target/Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Bosch Spark Plug Grand Prix",
+      "circuit": "Nazareth Speedway",
+      "location": "Nazareth",
+      "country": "US",
+      "official_name": "Bosch Spark Plug Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-04-28",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Michael Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "U.S. 500",
+      "circuit": "Michigan International Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "U.S. 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-05-26",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Jimmy Vasser",
+        "team": "Target/Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Miller Genuine Draft 200",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Miller Genuine Draft 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-06-02",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Michael Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "ITT Automotive Detroit Grand Prix",
+      "circuit": "Raceway on Belle Isle Park",
+      "location": "Detroit",
+      "country": "US",
+      "official_name": "ITT Automotive Detroit Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-06-09",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Michael Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Budweiser/G.I. Joe's 200",
+      "circuit": "Portland International Raceway",
+      "location": "Portland",
+      "country": "US",
+      "official_name": "Budweiser/G.I. Joe's 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-06-23",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Alex Zanardi",
+        "team": "Target/Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Medic Drug Grand Prix of Cleveland",
+      "circuit": "Cleveland Burke Lakefront Airport",
+      "location": "Cleveland",
+      "country": "US",
+      "official_name": "Medic Drug Grand Prix of Cleveland",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-06-30",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Gil de Ferran",
+        "team": "Jim Hall Racing"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Molson Indy Toronto",
+      "circuit": "Exhibition Place",
+      "location": "Toronto",
+      "country": "CA",
+      "official_name": "Molson Indy Toronto",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-07-14",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Adrián Fernández",
+        "team": "Tasman Motorsports Group"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Marlboro 500",
+      "circuit": "Michigan International Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "Marlboro 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-07-28",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "André Ribeiro",
+        "team": "Tasman Motorsports Group"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Miller 200",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Miller 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-08-11",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Alex Zanardi",
+        "team": "Target/Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Texaco/Havoline 200",
+      "circuit": "Road America",
+      "location": "Elkhart Lake",
+      "country": "US",
+      "official_name": "Texaco/Havoline 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-08-18",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Michael Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Molson Indy Vancouver",
+      "circuit": "Concord Pacific Place",
+      "location": "Vancouver",
+      "country": "CA",
+      "official_name": "Molson Indy Vancouver",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-09-01",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Michael Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Bank of America 300",
+      "circuit": "Laguna Seca Raceway",
+      "location": "Monterey",
+      "country": "US",
+      "official_name": "Bank of America 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1996-09-08",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Alex Zanardi",
+        "team": "Target/Chip Ganassi Racing"
+      }
+    }
+  ]
+}

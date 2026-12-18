@@ -1,0 +1,406 @@
+{
+  "competition": "CART",
+  "season": "cart-1998",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Marlboro Grand Prix of Miami",
+      "circuit": "Homestead-Miami Speedway",
+      "location": "Homestead",
+      "country": "US",
+      "official_name": "Marlboro Grand Prix of Miami",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-03-15",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Michael Andretti",
+        "team": "Newman-Haas Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Budweiser 500K",
+      "circuit": "Twin Ring Motegi",
+      "location": "Motegi",
+      "country": "JP",
+      "official_name": "Budweiser 500K",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-03-28",
+          "time": "05:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Adrián Fernández",
+        "team": "Patrick Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Toyota Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-04-05",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Alex Zanardi",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Bosch Spark Plug Grand Prix",
+      "circuit": "Nazareth Speedway",
+      "location": "Nazareth",
+      "country": "US",
+      "official_name": "Bosch Spark Plug Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-04-27",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Jimmy Vasser",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Rio 400K",
+      "circuit": "Autódromo de Jacarepaguá",
+      "location": "Rio de Janeiro",
+      "country": "BR",
+      "official_name": "Rio 400K",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-05-10",
+          "time": "16:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Greg Moore",
+        "team": "Forsythe Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Motorola 300",
+      "circuit": "Gateway International Raceway",
+      "location": "Madison",
+      "country": "US",
+      "official_name": "Motorola 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-05-23",
+          "time": "19:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Alex Zanardi",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Miller Lite 200",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Miller Lite 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-05-31",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Jimmy Vasser",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "ITT Automotive Detroit Grand Prix",
+      "circuit": "The Raceway on Belle Isle Park",
+      "location": "Detroit",
+      "country": "US",
+      "official_name": "ITT Automotive Detroit Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-06-07",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Alex Zanardi",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Budweiser/G. I. Joe's 200",
+      "circuit": "Portland International Raceway",
+      "location": "Portland",
+      "country": "US",
+      "official_name": "Budweiser/G. I. Joe's 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-06-21",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Alex Zanardi",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Medic Drug Grand Prix of Cleveland",
+      "circuit": "Cleveland Burke Lakefront Airport",
+      "location": "Cleveland",
+      "country": "US",
+      "official_name": "Medic Drug Grand Prix of Cleveland",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-07-12",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Alex Zanardi",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Molson Indy Toronto",
+      "circuit": "Exhibition Place",
+      "location": "Toronto",
+      "country": "CA",
+      "official_name": "Molson Indy Toronto",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-07-19",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Alex Zanardi",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "U.S. 500",
+      "circuit": "Michigan Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "U.S. 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-07-26",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Greg Moore",
+        "team": "Forsythe Racing"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Miller Lite 200",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Miller Lite 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-08-09",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Adrián Fernández",
+        "team": "Patrick Racing"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Texaco/Havoline 200",
+      "circuit": "Road America",
+      "location": "Elkhart Lake",
+      "country": "US",
+      "official_name": "Texaco/Havoline 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-08-16",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Dario Franchitti",
+        "team": "Team KOOL Green"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Molson Indy Vancouver",
+      "circuit": "Streets of Vancouver",
+      "location": "Vancouver",
+      "country": "CA",
+      "official_name": "Molson Indy Vancouver",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-09-06",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Dario Franchitti",
+        "team": "Team KOOL Green"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Honda Grand Prix of Monterey",
+      "circuit": "Laguna Seca Raceway",
+      "location": "Monterey",
+      "country": "US",
+      "official_name": "Honda Grand Prix of Monterey",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-09-13",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bryan Herta",
+        "team": "Team Rahal"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Texaco Grand Prix of Houston",
+      "circuit": "George R. Brown Convention Center",
+      "location": "Houston",
+      "country": "US",
+      "official_name": "Texaco Grand Prix of Houston",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-10-04",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Dario Franchitti",
+        "team": "Team KOOL Green"
+      }
+    },
+    {
+      "round": 18,
+      "grand_prix": "Honda Indy 300",
+      "circuit": "Surfers Paradise Street Circuit",
+      "location": "Surfers Paradise",
+      "country": "AU",
+      "official_name": "Honda Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-10-18",
+          "time": "03:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Alex Zanardi",
+        "team": "Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 19,
+      "grand_prix": "Marlboro 500",
+      "circuit": "California Speedway",
+      "location": "Fontana",
+      "country": "US",
+      "official_name": "Marlboro 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-11-01",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Jimmy Vasser",
+        "team": "Chip Ganassi Racing"
+      }
+    }
+  ]
+}

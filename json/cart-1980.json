@@ -1,0 +1,258 @@
+{
+  "competition": "CART",
+  "season": "cart-1980",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Datsun Twin 200",
+      "circuit": "Ontario Motor Speedway",
+      "location": "Ontario",
+      "country": "CA",
+      "official_name": "Datsun Twin 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1980-04-13",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Johnny Rutherford",
+        "team": "Chaparral Cars"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Indianapolis",
+      "country": "US",
+      "official_name": "Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1980-05-25",
+          "time": "16:00"
+        }
+      ],
+      "result": {
+        "winner": "Johnny Rutherford",
+        "team": "Chaparral Cars"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Gould Rex Mays Classic",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Gould Rex Mays Classic",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1980-06-08",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bobby Unser",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "True Value 500",
+      "circuit": "Pocono Raceway",
+      "location": "Long Pond",
+      "country": "US",
+      "official_name": "True Value 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1980-06-22",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bobby Unser",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Red Roof Inns 250",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Red Roof Inns 250",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1980-07-13",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Johnny Rutherford",
+        "team": "Chaparral Cars"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Norton Twin 200",
+      "circuit": "Michigan International Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "Norton Twin 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1980-07-20",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Johnny Rutherford",
+        "team": "Chaparral Cars"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Kent Oil 150",
+      "circuit": "Watkins Glen International",
+      "location": "Watkins Glen",
+      "country": "US",
+      "official_name": "Kent Oil 150",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1980-08-03",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bobby Unser",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Tony Bettenhausen Classic",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Tony Bettenhausen Classic",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1980-08-10",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Johnny Rutherford",
+        "team": "Chaparral Cars"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "California 500",
+      "circuit": "Ontario Motor Speedway",
+      "location": "Ontario",
+      "country": "CA",
+      "official_name": "California 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1980-08-31",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bobby Unser",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Gould Grand Prix",
+      "circuit": "Michigan International Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "Gould Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1980-09-20",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Copa México 150",
+      "circuit": "Autódromo Hermanos Rodríguez",
+      "location": "Mexico City",
+      "country": "MX",
+      "official_name": "Copa México 150",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1980-10-26",
+          "time": "19:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Rick Mears",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Miller High Life 150 in Memory of Bobby Ball",
+      "circuit": "Phoenix International Raceway",
+      "location": "Avondale",
+      "country": "US",
+      "official_name": "Miller High Life 150 in Memory of Bobby Ball",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1980-11-08",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Tom Sneva",
+        "team": "Jerry O'Connell Racing"
+      }
+    }
+  ]
+}

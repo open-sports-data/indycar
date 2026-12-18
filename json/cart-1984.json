@@ -1,0 +1,342 @@
+{
+  "competition": "CART",
+  "season": "cart-1984",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Toyota Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-04-01",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Dana Jimmy Bryan 150",
+      "circuit": "Phoenix International Raceway",
+      "location": "Avondale",
+      "country": "US",
+      "official_name": "Dana Jimmy Bryan 150",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-04-15",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Tom Sneva",
+        "team": "Mayer Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Indianapolis",
+      "country": "US",
+      "official_name": "Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-05-27",
+          "time": "16:00"
+        }
+      ],
+      "result": {
+        "winner": "Rick Mears",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Dana Rex Mays Classic",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Dana Rex Mays Classic",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-06-03",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Tom Sneva",
+        "team": "Mayer Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Stroh's/G.I. Joe's 200",
+      "circuit": "Portland International Raceway",
+      "location": "Portland",
+      "country": "US",
+      "official_name": "Stroh's/G.I. Joe's 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-06-17",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Galles Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Meadowlands Grand Prix",
+      "circuit": "Meadowlands Sports Complex",
+      "location": "East Rutherford",
+      "country": "US",
+      "official_name": "Meadowlands Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-07-01",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Budweiser Cleveland Grand Prix",
+      "circuit": "Burke Lakefront Airport",
+      "location": "Cleveland",
+      "country": "US",
+      "official_name": "Budweiser Cleveland Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-07-08",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Danny Sullivan",
+        "team": "Doug Shierson Racing"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Michigan 500",
+      "circuit": "Michigan International Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "Michigan 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-07-22",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Provimi Veal 200",
+      "circuit": "Road America",
+      "location": "Elkhart Lake",
+      "country": "US",
+      "official_name": "Provimi Veal 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-08-05",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Domino's Pizza 500",
+      "circuit": "Pocono International Raceway",
+      "location": "Long Pond",
+      "country": "US",
+      "official_name": "Domino's Pizza 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-08-19",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Danny Sullivan",
+        "team": "Doug Shierson Racing"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Escort Radar Warning 200",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Escort Radar Warning 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-09-02",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Molson Indy 300",
+      "circuit": "Sanair Super Speedway",
+      "location": "Saint-Pie",
+      "country": "CA",
+      "official_name": "Molson Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-09-09",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Danny Sullivan",
+        "team": "Doug Shierson Racing"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Detroit News Grand Prix",
+      "circuit": "Michigan International Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "Detroit News Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-09-24",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Stroh's 150/Bobby Ball Memorial",
+      "circuit": "Phoenix International Raceway",
+      "location": "Avondale",
+      "country": "US",
+      "official_name": "Stroh's 150/Bobby Ball Memorial",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-10-14",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bobby Rahal",
+        "team": "Truesports"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Quinn's Cooler 300k",
+      "circuit": "Laguna Seca Raceway",
+      "location": "Monterey",
+      "country": "US",
+      "official_name": "Quinn's Cooler 300k",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-10-21",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bobby Rahal",
+        "team": "Truesports"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Caesars Palace Grand Prix",
+      "circuit": "Caesars Palace",
+      "location": "Las Vegas",
+      "country": "US",
+      "official_name": "Caesars Palace Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-11-11",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Tom Sneva",
+        "team": "Mayer Racing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "competition": "Champ Car World Series",
+  "season": "champcar-2006",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Toyota Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-04-09",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Grand Prix of Houston",
+      "circuit": "Reliant Park",
+      "location": "Houston",
+      "country": "US",
+      "official_name": "Grand Prix of Houston",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-05-14",
+          "time": "01:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Tecate Grand Prix of Monterrey",
+      "circuit": "Fundidora Park",
+      "location": "Monterrey",
+      "country": "US",
+      "official_name": "Tecate Grand Prix of Monterrey",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-05-21",
+          "time": "19:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Time Warner Cable Road Runner 225",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Time Warner Cable Road Runner 225",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-06-04",
+          "time": "19:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Grand Prix of Portland",
+      "circuit": "Portland International Raceway",
+      "location": "Portland",
+      "country": "US",
+      "official_name": "Grand Prix of Portland",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-06-18",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "A. J. Allmendinger",
+        "team": "Forsythe Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Champ Car Grand Prix of Cleveland",
+      "circuit": "Cleveland Burke Lakefront Airport",
+      "location": "Cleveland",
+      "country": "US",
+      "official_name": "Champ Car Grand Prix of Cleveland",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-06-25",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "A. J. Allmendinger",
+        "team": "Forsythe Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Molson Grand Prix of Toronto",
+      "circuit": "Exhibition Place",
+      "location": "Toronto",
+      "country": "CA",
+      "official_name": "Molson Grand Prix of Toronto",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-07-09",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "A. J. Allmendinger",
+        "team": "Forsythe Racing"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "West Edmonton Mall Grand Prix",
+      "circuit": "Rexall Speedway",
+      "location": "Edmonton",
+      "country": "CA",
+      "official_name": "West Edmonton Mall Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-07-23",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Justin Wilson",
+        "team": "RuSPORT"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Canary Foundation Grand Prix of San José",
+      "circuit": "Streets of San Jose",
+      "location": "San Jose",
+      "country": "US",
+      "official_name": "Canary Foundation Grand Prix of San José",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-07-30",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Grand Prix of Denver",
+      "circuit": "Denver Civic Center",
+      "location": "Denver",
+      "country": "US",
+      "official_name": "Grand Prix of Denver",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-08-13",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "A. J. Allmendinger",
+        "team": "Forsythe Racing"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Champ Car Grand Prix de Montréal",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "country": "CA",
+      "official_name": "Champ Car Grand Prix de Montréal",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-08-27",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Grand Prix of Road America",
+      "circuit": "Road America",
+      "location": "Elkhart Lake",
+      "country": "US",
+      "official_name": "Grand Prix of Road America",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-09-24",
+          "time": "19:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "A. J. Allmendinger",
+        "team": "Forsythe Racing"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Lexmark Indy 300",
+      "circuit": "Surfers Paradise Street Circuit",
+      "location": "Surfers Paradise",
+      "country": "AU",
+      "official_name": "Lexmark Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-10-22",
+          "time": "04:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Nelson Philippe",
+        "team": "CTE Racing - HVM"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Gran Premio Telmex",
+      "circuit": "Autódromo Hermanos Rodríguez",
+      "location": "Mexico City",
+      "country": "MX",
+      "official_name": "Gran Premio Telmex",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-11-12",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas Racing"
+      }
+    }
+  ]
+}

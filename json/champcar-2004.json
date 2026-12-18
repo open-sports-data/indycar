@@ -1,0 +1,301 @@
+{
+  "competition": "Champ Car World Series",
+  "season": "champcar-2004",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Toyota Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-04-18",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Paul Tracy",
+        "team": "Forsythe Championship Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Tecate/Telmex Grand Prix of Monterrey",
+      "circuit": "Fundidora Park",
+      "location": "Monterrey",
+      "country": "MX",
+      "official_name": "Tecate/Telmex Grand Prix of Monterrey",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-05-23",
+          "time": "19:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "The Time Warner Cable Roadrunner 250",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "The Time Warner Cable Roadrunner 250",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-06-05",
+          "time": "19:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Ryan Hunter-Reay",
+        "team": "Herdez Competition"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Champ Car Grand Prix of Portland",
+      "circuit": "Portland International Raceway",
+      "location": "Portland",
+      "country": "US",
+      "official_name": "Champ Car Grand Prix of Portland",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-06-20",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Champ Car Grand Prix of Cleveland",
+      "circuit": "Cleveland Burke Lakefront Airport",
+      "location": "Cleveland",
+      "country": "US",
+      "official_name": "Champ Car Grand Prix of Cleveland",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-07-03",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Molson Indy Toronto",
+      "circuit": "Exhibition Place",
+      "location": "Toronto",
+      "country": "CA",
+      "official_name": "Molson Indy Toronto",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-07-11",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Molson Indy Vancouver",
+      "circuit": "Concord Pacific Place",
+      "location": "Vancouver",
+      "country": "CA",
+      "official_name": "Molson Indy Vancouver",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-07-25",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Paul Tracy",
+        "team": "Forsythe Championship Racing"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Grand Prix of Road America",
+      "circuit": "Road America",
+      "location": "Elkhart Lake",
+      "country": "US",
+      "official_name": "Grand Prix of Road America",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-08-08",
+          "time": "19:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Alex Tagliani",
+        "team": "Rocketsports Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Centrix Financial Grand Prix of Denver",
+      "circuit": "Denver Civic Center",
+      "location": "Denver",
+      "country": "US",
+      "official_name": "Centrix Financial Grand Prix of Denver",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-08-15",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Molson Indy Montreal",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "country": "CA",
+      "official_name": "Molson Indy Montreal",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-08-29",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bruno Junqueira",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Bridgestone Grand Prix of Monterey",
+      "circuit": "Mazda Raceway Laguna Seca",
+      "location": "Monterey",
+      "country": "US",
+      "official_name": "Bridgestone Grand Prix of Monterey",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-09-12",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Patrick Carpentier",
+        "team": "Forsythe Championship Racing"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Bridgestone 400",
+      "circuit": "Las Vegas Motor Speedway",
+      "location": "Las Vegas",
+      "country": "US",
+      "official_name": "Bridgestone 400",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-09-25",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Lexmark Indy 300",
+      "circuit": "Surfers Paradise Street Circuit",
+      "location": "Surfers Paradise",
+      "country": "AU",
+      "official_name": "Lexmark Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-10-24",
+          "time": "04:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bruno Junqueira",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Gran Premio Telmex-Tecate",
+      "circuit": "Autódromo Hermanos Rodríguez",
+      "location": "Mexico City",
+      "country": "MX",
+      "official_name": "Gran Premio Telmex-Tecate",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-11-07",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas Racing"
+      }
+    }
+  ]
+}

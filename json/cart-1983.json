@@ -1,0 +1,279 @@
+{
+  "competition": "CART",
+  "season": "cart-1983",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Kraco Dixie 200",
+      "circuit": "Atlanta Motor Speedway",
+      "location": "Hampton",
+      "country": "US",
+      "official_name": "Kraco Dixie 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-04-17",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Gordon Johncock",
+        "team": "Patrick Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Indianapolis",
+      "country": "US",
+      "official_name": "Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-05-29",
+          "time": "16:00"
+        }
+      ],
+      "result": {
+        "winner": "Tom Sneva",
+        "team": "Bignotti-Cotter Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Gould Rex Mays Classic",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Gould Rex Mays Classic",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-06-12",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Tom Sneva",
+        "team": "Bignotti-Cotter Racing"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Budweiser Cleveland 500",
+      "circuit": "Burke Lakefront Airport",
+      "location": "Cleveland",
+      "country": "US",
+      "official_name": "Budweiser Cleveland 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-07-03",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser",
+        "team": "Penske Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Norton Michigan 500",
+      "circuit": "Michigan International Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "Norton Michigan 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-07-17",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "John Paul Jr.",
+        "team": "VDS Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Provimi Veal 200",
+      "circuit": "Road America",
+      "location": "Elkhart Lake",
+      "country": "US",
+      "official_name": "Provimi Veal 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-07-31",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Domino's Pizza 500",
+      "circuit": "Pocono International Raceway",
+      "location": "Long Pond",
+      "country": "US",
+      "official_name": "Domino's Pizza 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-08-14",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Teo Fabi",
+        "team": "Forsythe Racing"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Budweiser 500K",
+      "circuit": "Riverside International Raceway",
+      "location": "Riverside",
+      "country": "US",
+      "official_name": "Budweiser 500K",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-08-29",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bobby Rahal",
+        "team": "Truesports"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Escort Radar Warning 200",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Escort Radar Warning 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-09-11",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Teo Fabi",
+        "team": "Forsythe Racing"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Detroit News Grand Prix",
+      "circuit": "Michigan International Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "Detroit News Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-09-26",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Rick Mears",
+        "team": "Penske Racing"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Caesars Palace Grand Prix",
+      "circuit": "Caesars Palace",
+      "location": "Las Vegas",
+      "country": "US",
+      "official_name": "Caesars Palace Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-10-08",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Cribari Wines 300k",
+      "circuit": "Laguna Seca Raceway",
+      "location": "Monterey",
+      "country": "US",
+      "official_name": "Cribari Wines 300k",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-10-23",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Teo Fabi",
+        "team": "Forsythe Racing"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Miller High Life 150",
+      "circuit": "Phoenix International Raceway",
+      "location": "Avondale",
+      "country": "US",
+      "official_name": "Miller High Life 150",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-10-29",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Teo Fabi",
+        "team": "Forsythe Racing"
+      }
+    }
+  ]
+}

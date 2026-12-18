@@ -28,10 +28,75 @@ start time and the name is rowspan'd from the first row).
 - Brasília 2015 — Itaipava Brasilia Indy 300 (cancelled)
 - Toronto 2021 — Honda Indy Toronto (cancelled, COVID-19)
 
-### CART
+## CART (1979–2003) + Champ Car World Series (2004–2007)
 
-CART / Champ Car (1979–2007) is a separate series from the
-IRL→IndyCar lineage and is intentionally NOT in this dataset.
+Added 2026-12-18 (Marc's decision: the full rival lineage, kept
+differentiated from the IRL/IndyCar line until the 2008
+reunification). English Wikipedia season articles, one per season,
+via the MediaWiki API (`action=parse`, wikitext): "1979
+SCCA/CART Indy Car Series", "1980 CART PPG Indy Car World Series"
+… "1995 CART PPG Indy Car World Series" (the 1992–1995 titles
+redirect to the same articles without "CART"), "1996 PPG Indy Car
+World Series", "1997 CART PPG World Series", "1998–2002 CART
+FedEx Championship Series", "2003 Champ Car World Series"
+(sanctioned by CART; compiled as CART), "2004–2007 Champ Car
+World Series". Schedule table (round, date, race name, circuit,
+location) + Results table (winning driver, winning team), parsed
+by `tools/_cart_parser.py` (grid expansion with rowspan — twin
+races share a schedule row — and name-based alignment: the two
+tables number their rounds differently whenever a race is
+cancelled mid-sequence, e.g. Texas 2001). Validated per season
+against the championship race counts: 456 races in total
+(CART 401, Champ Car 55), every race with winner and team.
+
+### Excluded — not championship races held under CART/Champ Car
+
+Schedule rows the articles themselves label "C" (cancelled) or
+"NC" (non-championship) are excluded:
+
+- Cancelled: Kraco Car Stereo 150, Phoenix 1983 (rain); Rio 200,
+  2001; Firestone Firehawk 600, Texas 2001 (cancelled on race
+  day, driver-safety); German 500, Lausitz 2002 (venue
+  insolvency); King Taco 500, Fontana 2003 (California
+  wildfires); Champ Car China Grand Prix (Zhuhai), Grand Prix of
+  Denver and Grand Prix Arizona, all 2007 (cancelled before the
+  season). The 1999 Hawaiian Super Prix appears only as a
+  cancelled row of that season's results table (a planned
+  non-championship exhibition, never held; never in the
+  schedule).
+- Non-championship ("NC"): the Marlboro Challenge exhibitions
+  (1987–1992) and the 1981 and 1982 Indianapolis 500s — those
+  two 500s were USAC Gold Crown rounds, not CART championship
+  rounds, as the season articles' own "NC" label states. (The
+  1979, 1980 and 1983–1995 Indianapolis 500s WERE CART rounds
+  and are included.)
+
+### Race start times — exact vs approximate
+
+Marc's rule (2026-12-18, the MotoGP 2002–2022 precedent): a race
+is always a timed event, because the timed event carries the
+race and championship details. No qualifying source publishes
+per-race start times for this era, so:
+
+- **Exact (15 races)**: the Indianapolis 500, 1979–1995 —
+  11:00 AM local. The documented pre-2005 scheduled start
+  (engines 10:52 AM EST, green flag 11:00 AM EST, as stated in
+  the "Indianapolis 500" article); Indianapolis did not observe
+  daylight saving, so 11:00 local = 16:00 UTC.
+- **Approximate (441 races)**: the era's standard local slot for
+  the race's weekday — CART: Sunday 13:00, Saturday 14:00, other
+  days 13:00; Champ Car: Sunday 14:00, Saturday 14:00, other
+  days 14:00 — converted to UTC with the circuit municipality's
+  IANA zone and stored with `approx: true`, which the calendar
+  pipeline renders as an approximate time, never as an exact one.
+  One documented exception inside the approximate set: Houston
+  2006, a Saturday-night race under lights, takes 20:00 local.
+  The full basis log is kept with the build
+  (sportcal-sync, `indycar-cart-build/APPROX.md`).
+
+No practice or qualifying sessions are compiled for this era: no
+qualifying source documents complete session programmes for
+these seasons (the same reason the IRL history is race-only).
 
 ## Session times — 2026 (official indycar.com Weekend Schedule PDFs)
 

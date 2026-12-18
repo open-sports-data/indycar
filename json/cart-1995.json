@@ -1,0 +1,363 @@
+{
+  "competition": "CART",
+  "season": "cart-1995",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Marlboro Grand Prix of Miami",
+      "circuit": "Bicentennial Park",
+      "location": "Miami",
+      "country": "US",
+      "official_name": "Marlboro Grand Prix of Miami",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-03-05",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Jacques Villeneuve",
+        "team": "Team Green"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "IndyCar Australia",
+      "circuit": "Surfers Paradise Street Circuit",
+      "location": "Surfers Paradise",
+      "country": "AU",
+      "official_name": "IndyCar Australia",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-03-19",
+          "time": "03:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Paul Tracy",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Slick 50 200",
+      "circuit": "Phoenix International Raceway",
+      "location": "Phoenix",
+      "country": "US",
+      "official_name": "Slick 50 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-04-02",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Robby Gordon",
+        "team": "Walker Racing"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Toyota Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-04-09",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Bosch Spark Plug Grand Prix",
+      "circuit": "Nazareth Speedway",
+      "location": "Nazareth",
+      "country": "US",
+      "official_name": "Bosch Spark Plug Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-04-23",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Emerson Fittipaldi",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "79th Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "79th Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-05-28",
+          "time": "16:00"
+        }
+      ],
+      "result": {
+        "winner": "Jacques Villeneuve",
+        "team": "Team Green"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Miller Genuine Draft 200",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Miller Genuine Draft 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-06-04",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Paul Tracy",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "ITT Automotive Detroit Grand Prix",
+      "circuit": "The Raceway on Belle Isle Park",
+      "location": "Detroit",
+      "country": "US",
+      "official_name": "ITT Automotive Detroit Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-06-11",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Robby Gordon",
+        "team": "Walker Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Budweiser/G. I. Joe's 200",
+      "circuit": "Portland International Raceway",
+      "location": "Portland",
+      "country": "US",
+      "official_name": "Budweiser/G. I. Joe's 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-06-25",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Texaco/Havoline 200",
+      "circuit": "Road America",
+      "location": "Elkhart Lake",
+      "country": "US",
+      "official_name": "Texaco/Havoline 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-07-09",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Jacques Villeneuve",
+        "team": "Team Green"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Molson Indy Toronto",
+      "circuit": "Exhibition Place",
+      "location": "Toronto",
+      "country": "CA",
+      "official_name": "Molson Indy Toronto",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-07-16",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Michael Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Medic Drug Grand Prix of Cleveland",
+      "circuit": "Cleveland Burke Lakefront Airport",
+      "location": "Cleveland",
+      "country": "US",
+      "official_name": "Medic Drug Grand Prix of Cleveland",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-07-23",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Jacques Villeneuve",
+        "team": "Team Green"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Marlboro 500",
+      "circuit": "Michigan International Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "Marlboro 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-07-30",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Scott Pruett",
+        "team": "Patrick Racing"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Miller Genuine Draft 200",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Miller Genuine Draft 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-08-13",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "New England 200",
+      "circuit": "New Hampshire International Speedway",
+      "location": "Loudon",
+      "country": "US",
+      "official_name": "New England 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-08-20",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "André Ribeiro",
+        "team": "Tasman Motorsports"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Molson Indy Vancouver",
+      "circuit": "Streets of Vancouver",
+      "location": "Vancouver",
+      "country": "CA",
+      "official_name": "Molson Indy Vancouver",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-09-03",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Toyota Grand Prix of Monterey",
+      "circuit": "Laguna Seca Raceway",
+      "location": "Monterey",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Monterey",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-09-10",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Gil de Ferran",
+        "team": "Jim Hall Racing"
+      }
+    }
+  ]
+}

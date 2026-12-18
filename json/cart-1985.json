@@ -1,0 +1,321 @@
+{
+  "competition": "CART",
+  "season": "cart-1985",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Toyota Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1985-04-14",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Indianapolis",
+      "country": "US",
+      "official_name": "Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1985-05-26",
+          "time": "16:00"
+        }
+      ],
+      "result": {
+        "winner": "Danny Sullivan",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Miller American 200 in Honor of Rex Mays",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Miller American 200 in Honor of Rex Mays",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1985-06-02",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Stroh's/G.I. Joe's 200",
+      "circuit": "Portland International Raceway",
+      "location": "Portland",
+      "country": "US",
+      "official_name": "Stroh's/G.I. Joe's 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1985-06-16",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "U.S. Grand Prix at the Meadowlands",
+      "circuit": "Meadowlands Sports Complex",
+      "location": "East Rutherford",
+      "country": "US",
+      "official_name": "U.S. Grand Prix at the Meadowlands",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1985-06-30",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Doug Shierson Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Budweiser Cleveland Grand Prix",
+      "circuit": "Burke Lakefront Airport",
+      "location": "Cleveland",
+      "country": "US",
+      "official_name": "Budweiser Cleveland Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1985-07-07",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Doug Shierson Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Michigan 500",
+      "circuit": "Michigan International Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "Michigan 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1985-07-28",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Emerson Fittipaldi",
+        "team": "Patrick Racing"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Provimi Veal 200",
+      "circuit": "Road America",
+      "location": "Elkhart Lake",
+      "country": "US",
+      "official_name": "Provimi Veal 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1985-08-04",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Jacques Villeneuve Sr.",
+        "team": "Canadian Tire Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Domino's Pizza 500",
+      "circuit": "Pocono International Raceway",
+      "location": "Long Pond",
+      "country": "US",
+      "official_name": "Domino's Pizza 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1985-08-18",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Rick Mears",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Escort Radar Warning 200",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Escort Radar Warning 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1985-09-01",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bobby Rahal",
+        "team": "Truesports"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Molson Indy 300",
+      "circuit": "Sanair Super Speedway",
+      "location": "Saint-Pie",
+      "country": "CA",
+      "official_name": "Molson Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1985-09-08",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Johnny Rutherford",
+        "team": "Alex Morales Motorsports"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Detroit News 200",
+      "circuit": "Michigan International Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "Detroit News 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1985-09-22",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bobby Rahal",
+        "team": "Truesports"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Stroh's 300k",
+      "circuit": "Laguna Seca Raceway",
+      "location": "Monterey",
+      "country": "US",
+      "official_name": "Stroh's 300k",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1985-10-06",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bobby Rahal",
+        "team": "Truesports"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Dana 150",
+      "circuit": "Phoenix International Raceway",
+      "location": "Avondale",
+      "country": "US",
+      "official_name": "Dana 150",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1985-10-13",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Beatrice Indy Challenge",
+      "circuit": "Tamiami Park",
+      "location": "Miami",
+      "country": "US",
+      "official_name": "Beatrice Indy Challenge",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1985-11-09",
+          "time": "19:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Danny Sullivan",
+        "team": "Team Penske"
+      }
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "competition": "CART",
+  "season": "cart-1993",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian FAI IndyCar Grand Prix",
+      "circuit": "Surfers Paradise Street Circuit",
+      "location": "Surfers Paradise",
+      "country": "AU",
+      "official_name": "Australian FAI IndyCar Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-03-21",
+          "time": "03:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Nigel Mansell",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Valvoline 200",
+      "circuit": "Phoenix International Raceway",
+      "location": "Phoenix",
+      "country": "US",
+      "official_name": "Valvoline 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-04-04",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Toyota Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-04-18",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Paul Tracy",
+        "team": "Penske Racing"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-05-30",
+          "time": "16:00"
+        }
+      ],
+      "result": {
+        "winner": "Emerson Fittipaldi",
+        "team": "Penske Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Miller Genuine Draft 200",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Miller Genuine Draft 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-06-06",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Nigel Mansell",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "ITT Automotive Detroit Grand Prix",
+      "circuit": "The Raceway on Belle Isle Park",
+      "location": "Detroit",
+      "country": "US",
+      "official_name": "ITT Automotive Detroit Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-06-13",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Danny Sullivan",
+        "team": "Galles Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Budweiser/G. I. Joe's 200",
+      "circuit": "Portland International Raceway",
+      "location": "Portland",
+      "country": "US",
+      "official_name": "Budweiser/G. I. Joe's 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-06-27",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Emerson Fittipaldi",
+        "team": "Penske Racing"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Budweiser Grand Prix of Cleveland",
+      "circuit": "Cleveland Burke Lakefront Airport",
+      "location": "Cleveland",
+      "country": "US",
+      "official_name": "Budweiser Grand Prix of Cleveland",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-07-11",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Paul Tracy",
+        "team": "Penske Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Molson Indy Toronto",
+      "circuit": "Exhibition Place",
+      "location": "Toronto",
+      "country": "CA",
+      "official_name": "Molson Indy Toronto",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-07-18",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Paul Tracy",
+        "team": "Penske Racing"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Marlboro 500",
+      "circuit": "Michigan International Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "Marlboro 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-08-01",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Nigel Mansell",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "New England 200",
+      "circuit": "New Hampshire International Speedway",
+      "location": "Loudon",
+      "country": "US",
+      "official_name": "New England 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-08-08",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Nigel Mansell",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Texaco/Havoline 200",
+      "circuit": "Road America",
+      "location": "Elkhart Lake",
+      "country": "US",
+      "official_name": "Texaco/Havoline 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-08-22",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Paul Tracy",
+        "team": "Penske Racing"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Molson Indy Vancouver",
+      "circuit": "Streets of Vancouver",
+      "location": "Vancouver",
+      "country": "CA",
+      "official_name": "Molson Indy Vancouver",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-08-29",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Galles Racing"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Pioneer Electronics 200",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Pioneer Electronics 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-09-12",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Emerson Fittipaldi",
+        "team": "Penske Racing"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Bosch Spark Plug Grand Prix",
+      "circuit": "Nazareth Speedway",
+      "location": "Nazareth",
+      "country": "US",
+      "official_name": "Bosch Spark Plug Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-09-19",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Nigel Mansell",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Toyota Monterey Grand Prix",
+      "circuit": "Laguna Seca Raceway",
+      "location": "Monterey",
+      "country": "US",
+      "official_name": "Toyota Monterey Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1993-10-03",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Paul Tracy",
+        "team": "Penske Racing"
+      }
+    }
+  ]
+}

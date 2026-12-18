@@ -1,0 +1,406 @@
+{
+  "competition": "CART",
+  "season": "cart-2002",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Tecate/Telmex Grand Prix of Monterrey",
+      "circuit": "Fundidora Park",
+      "location": "Monterrey",
+      "country": "MX",
+      "official_name": "Tecate/Telmex Grand Prix of Monterrey",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-03-10",
+          "time": "19:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Cristiano da Matta",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Toyota Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-04-14",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Michael Andretti",
+        "team": "Team Motorola"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Bridgestone Potenza 500",
+      "circuit": "Twin Ring Motegi",
+      "location": "Motegi",
+      "country": "JP",
+      "official_name": "Bridgestone Potenza 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-04-27",
+          "time": "05:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bruno Junqueira",
+        "team": "Target Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Miller Lite 250",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Miller Lite 250",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-06-02",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Paul Tracy",
+        "team": "Team KOOL Green"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Bridgestone Grand Prix of Monterey",
+      "circuit": "Mazda Raceway Laguna Seca",
+      "location": "Monterey",
+      "country": "US",
+      "official_name": "Bridgestone Grand Prix of Monterey",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-06-09",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Cristiano da Matta",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "G.I. Joe's 200",
+      "circuit": "Portland International Raceway",
+      "location": "Portland",
+      "country": "US",
+      "official_name": "G.I. Joe's 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-06-16",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Cristiano da Matta",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "CART Grand Prix of Chicago",
+      "circuit": "Chicago Motor Speedway",
+      "location": "Cicero",
+      "country": "US",
+      "official_name": "CART Grand Prix of Chicago",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-06-30",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Cristiano da Matta",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Molson Indy Toronto",
+      "circuit": "Exhibition Place",
+      "location": "Toronto",
+      "country": "CA",
+      "official_name": "Molson Indy Toronto",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-07-07",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Cristiano da Matta",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Marconi Grand Prix of Cleveland",
+      "circuit": "Cleveland Burke Lakefront Airport",
+      "location": "Cleveland",
+      "country": "US",
+      "official_name": "Marconi Grand Prix of Cleveland",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-07-14",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Patrick Carpentier",
+        "team": "Team Player's"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Molson Indy Vancouver",
+      "circuit": "Concord Pacific Place",
+      "location": "Vancouver",
+      "country": "CA",
+      "official_name": "Molson Indy Vancouver",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-07-28",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Dario Franchitti",
+        "team": "Team KOOL Green"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "CART Grand Prix of Mid-Ohio",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "CART Grand Prix of Mid-Ohio",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-08-11",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Patrick Carpentier",
+        "team": "Team Player's"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Motorola 220",
+      "circuit": "Road America",
+      "location": "Elkhart Lake",
+      "country": "US",
+      "official_name": "Motorola 220",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-08-18",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Cristiano da Matta",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Molson Indy Montreal",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "country": "CA",
+      "official_name": "Molson Indy Montreal",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-08-25",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Dario Franchitti",
+        "team": "Team KOOL Green"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Shell Grand Prix of Denver",
+      "circuit": "Denver Civic Center",
+      "location": "Denver",
+      "country": "US",
+      "official_name": "Shell Grand Prix of Denver",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-09-01",
+          "time": "19:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bruno Junqueira",
+        "team": "Target Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Sure for Men Rockingham 500",
+      "circuit": "Rockingham Motor Speedway",
+      "location": "Corby",
+      "country": "GB",
+      "official_name": "Sure for Men Rockingham 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-09-14",
+          "time": "13:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Dario Franchitti",
+        "team": "Team KOOL Green"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Grand Prix Americas",
+      "circuit": "Miami Bayfront Park Street Circuit",
+      "location": "Miami",
+      "country": "US",
+      "official_name": "Grand Prix Americas",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-10-06",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Cristiano da Matta",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Honda Indy 300",
+      "circuit": "Surfers Paradise Street Circuit",
+      "location": "Surfers Paradise",
+      "country": "AU",
+      "official_name": "Honda Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-10-27",
+          "time": "03:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mario Domínguez",
+        "team": "Herdez Competition"
+      }
+    },
+    {
+      "round": 18,
+      "grand_prix": "The 500",
+      "circuit": "California Speedway",
+      "location": "Fontana",
+      "country": "US",
+      "official_name": "The 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-11-03",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Jimmy Vasser",
+        "team": "Team Rahal"
+      }
+    },
+    {
+      "round": 19,
+      "grand_prix": "Gran Premio Telmex-Gigante",
+      "circuit": "Autódromo Hermanos Rodríguez",
+      "location": "Mexico City",
+      "country": "MX",
+      "official_name": "Gran Premio Telmex-Gigante",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2002-11-17",
+          "time": "19:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Kenny Bräck",
+        "team": "Target Chip Ganassi Racing"
+      }
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "competition": "CART",
+  "season": "cart-1994",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian FAI IndyCar Grand Prix",
+      "circuit": "Surfers Paradise Street Circuit",
+      "location": "Surfers Paradise",
+      "country": "AU",
+      "official_name": "Australian FAI IndyCar Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-03-20",
+          "time": "03:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Michael Andretti",
+        "team": "Target Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Slick 50 200",
+      "circuit": "Phoenix International Raceway",
+      "location": "Avondale",
+      "country": "US",
+      "official_name": "Slick 50 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-04-10",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Emerson Fittipaldi",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Toyota Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-04-17",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "78th Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "country": "US",
+      "official_name": "78th Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-05-29",
+          "time": "16:00"
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Miller Genuine Draft 200",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Miller Genuine Draft 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-06-05",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "ITT Automotive Detroit Grand Prix",
+      "circuit": "The Raceway on Belle Isle Park",
+      "location": "Detroit",
+      "country": "US",
+      "official_name": "ITT Automotive Detroit Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-06-12",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Paul Tracy",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Budweiser/G. I. Joe's 200",
+      "circuit": "Portland International Raceway",
+      "location": "Portland",
+      "country": "US",
+      "official_name": "Budweiser/G. I. Joe's 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-06-26",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Budweiser Grand Prix of Cleveland",
+      "circuit": "Cleveland Burke Lakefront Airport",
+      "location": "Cleveland",
+      "country": "US",
+      "official_name": "Budweiser Grand Prix of Cleveland",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-07-10",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Molson Indy Toronto",
+      "circuit": "Exhibition Place",
+      "location": "Toronto",
+      "country": "CA",
+      "official_name": "Molson Indy Toronto",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-07-17",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Michael Andretti",
+        "team": "Target Chip Ganassi Racing"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Marlboro 500",
+      "circuit": "Michigan International Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "Marlboro 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-07-31",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Scott Goodyear",
+        "team": "Budweiser King Racing"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Miller Genuine Draft 200",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Miller Genuine Draft 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-08-14",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Slick 50 200",
+      "circuit": "New Hampshire International Speedway",
+      "location": "Loudon",
+      "country": "US",
+      "official_name": "Slick 50 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-08-21",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Molson Indy Vancouver",
+      "circuit": "Streets of Vancouver",
+      "location": "Vancouver",
+      "country": "CA",
+      "official_name": "Molson Indy Vancouver",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-09-04",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Texaco/Havoline 200",
+      "circuit": "Road America",
+      "location": "Elkhart Lake",
+      "country": "US",
+      "official_name": "Texaco/Havoline 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-09-11",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Jacques Villeneuve",
+        "team": "Forsythe/Green Racing"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Bosch Spark Plug Grand Prix",
+      "circuit": "Nazareth Speedway",
+      "location": "Nazareth",
+      "country": "US",
+      "official_name": "Bosch Spark Plug Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-09-18",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Paul Tracy",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Toyota Grand Prix of Monterey",
+      "circuit": "Laguna Seca Raceway",
+      "location": "Monterey",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Monterey",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1994-10-09",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Paul Tracy",
+        "team": "Marlboro Team Penske"
+      }
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "competition": "CART",
+  "season": "cart-1997",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Marlboro Grand Prix of Miami",
+      "circuit": "Homestead Motorsports Complex",
+      "location": "Homestead",
+      "country": "US",
+      "official_name": "Marlboro Grand Prix of Miami",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-03-02",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Michael Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Sunbelt IndyCarnival",
+      "circuit": "Surfers Paradise Street Circuit",
+      "location": "Surfers Paradise",
+      "country": "AU",
+      "official_name": "Sunbelt IndyCarnival",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-04-06",
+          "time": "03:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Scott Pruett",
+        "team": "Patrick Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Toyota Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-04-13",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Alex Zanardi",
+        "team": "Target Chip Ganassi"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Bosch Spark Plug Grand Prix",
+      "circuit": "Nazareth Speedway",
+      "location": "Nazareth",
+      "country": "US",
+      "official_name": "Bosch Spark Plug Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-04-27",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Paul Tracy",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Hollywood Rio 400K",
+      "circuit": "Autódromo de Jacarepaguá",
+      "location": "Rio de Janeiro",
+      "country": "BR",
+      "official_name": "Hollywood Rio 400K",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-05-11",
+          "time": "16:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Paul Tracy",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Motorola 300",
+      "circuit": "Gateway International Raceway",
+      "location": "Madison",
+      "country": "US",
+      "official_name": "Motorola 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-05-24",
+          "time": "19:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Paul Tracy",
+        "team": "Marlboro Team Penske"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Miller 200",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Miller 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-06-01",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Greg Moore",
+        "team": "Forsythe Racing"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "ITT Automotive Detroit Grand Prix",
+      "circuit": "The Raceway on Belle Isle Park",
+      "location": "Detroit",
+      "country": "US",
+      "official_name": "ITT Automotive Detroit Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-06-08",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Greg Moore",
+        "team": "Forsythe Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Budweiser/G. I. Joe's 200",
+      "circuit": "Portland International Raceway",
+      "location": "Portland",
+      "country": "US",
+      "official_name": "Budweiser/G. I. Joe's 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-06-22",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mark Blundell",
+        "team": "PacWest"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Medic Drug Grand Prix of Cleveland",
+      "circuit": "Cleveland Burke Lakefront Airport",
+      "location": "Cleveland",
+      "country": "US",
+      "official_name": "Medic Drug Grand Prix of Cleveland",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-07-13",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Alex Zanardi",
+        "team": "Target Chip Ganassi"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Molson Indy Toronto",
+      "circuit": "Exhibition Place",
+      "location": "Toronto",
+      "country": "CA",
+      "official_name": "Molson Indy Toronto",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-07-20",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mark Blundell",
+        "team": "PacWest"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "U.S. 500",
+      "circuit": "Michigan Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "U.S. 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-07-27",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Alex Zanardi",
+        "team": "Target Chip Ganassi"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Miller 200",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Miller 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-08-10",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Alex Zanardi",
+        "team": "Target Chip Ganassi"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Texaco/Havoline 200",
+      "circuit": "Road America",
+      "location": "Elkhart Lake",
+      "country": "US",
+      "official_name": "Texaco/Havoline 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-08-17",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Alex Zanardi",
+        "team": "Target Chip Ganassi"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Molson Indy Vancouver",
+      "circuit": "Streets of Vancouver",
+      "location": "Vancouver",
+      "country": "CA",
+      "official_name": "Molson Indy Vancouver",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-08-31",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Maurício Gugelmin",
+        "team": "PacWest"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Toyota Grand Prix of Monterey",
+      "circuit": "Laguna Seca Raceway",
+      "location": "Monterey",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Monterey",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-09-07",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Jimmy Vasser",
+        "team": "Target Chip Ganassi"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Marlboro 500",
+      "circuit": "California Speedway",
+      "location": "Fontana",
+      "country": "US",
+      "official_name": "Marlboro 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-09-28",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mark Blundell",
+        "team": "PacWest"
+      }
+    }
+  ]
+}

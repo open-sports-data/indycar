@@ -1,0 +1,301 @@
+{
+  "competition": "Champ Car World Series",
+  "season": "champcar-2007",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Vegas Grand Prix",
+      "circuit": "Streets of Las Vegas",
+      "location": "Las Vegas",
+      "country": "US",
+      "official_name": "Vegas Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2007-04-08",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Australia"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Toyota Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2007-04-15",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas/Lanigan Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Grand Prix of Houston",
+      "circuit": "JAGFlo Speedway at Reliant Park",
+      "location": "Houston",
+      "country": "US",
+      "official_name": "Grand Prix of Houston",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2007-04-22",
+          "time": "19:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas/Lanigan Racing"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Mazda Champ Car Grand Prix of Portland",
+      "circuit": "Portland International Raceway",
+      "location": "Portland",
+      "country": "US",
+      "official_name": "Mazda Champ Car Grand Prix of Portland",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2007-06-10",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas/Lanigan Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Champ Car Grand Prix of Cleveland",
+      "circuit": "Cleveland Burke Lakefront Airport",
+      "location": "Cleveland",
+      "country": "US",
+      "official_name": "Champ Car Grand Prix of Cleveland",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2007-06-24",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Paul Tracy",
+        "team": "Forsythe Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Champ Car Mont-Tremblant",
+      "circuit": "Circuit Mont-Tremblant",
+      "location": "Mont-Tremblant",
+      "country": "CA",
+      "official_name": "Champ Car Mont-Tremblant",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2007-07-01",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Robert Doornbos",
+        "team": "Minardi Team USA"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Steelback Grand Prix of Toronto",
+      "circuit": "Exhibition Place",
+      "location": "Toronto",
+      "country": "CA",
+      "official_name": "Steelback Grand Prix of Toronto",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2007-07-08",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Will Power",
+        "team": "Team Australia"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Rexall Grand Prix of Edmonton",
+      "circuit": "Edmonton City Centre Airport Speedway",
+      "location": "Edmonton",
+      "country": "CA",
+      "official_name": "Rexall Grand Prix of Edmonton",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2007-07-22",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas/Lanigan Racing"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "San Jose Grand Prix",
+      "circuit": "Streets of San Jose",
+      "location": "San Jose",
+      "country": "US",
+      "official_name": "San Jose Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2007-07-29",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Robert Doornbos",
+        "team": "Minardi Team USA"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Generac Grand Prix",
+      "circuit": "Road America",
+      "location": "Elkhart Lake",
+      "country": "US",
+      "official_name": "Generac Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2007-08-12",
+          "time": "19:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas/Lanigan Racing"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Belgian Champ Car Grand Prix",
+      "circuit": "Circuit Zolder",
+      "location": "Heusden-Zolder",
+      "country": "BE",
+      "official_name": "Belgian Champ Car Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2007-08-26",
+          "time": "12:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas/Lanigan Racing"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Bavaria Champ Car Grand Prix",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Bavaria Champ Car Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2007-09-02",
+          "time": "12:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Justin Wilson",
+        "team": "RSPORTS"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Lexmark Indy 300",
+      "circuit": "Surfers Paradise Street Circuit",
+      "location": "Surfers Paradise",
+      "country": "AU",
+      "official_name": "Lexmark Indy 300",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2007-10-21",
+          "time": "04:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas/Lanigan Racing"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Gran Premio Tecate",
+      "circuit": "Autódromo Hermanos Rodríguez",
+      "location": "Mexico City",
+      "country": "MX",
+      "official_name": "Gran Premio Tecate",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2007-11-11",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Sébastien Bourdais",
+        "team": "Newman/Haas/Lanigan Racing"
+      }
+    }
+  ]
+}

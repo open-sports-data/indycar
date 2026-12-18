@@ -1,0 +1,363 @@
+{
+  "competition": "CART",
+  "season": "cart-1986",
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Dana 200",
+      "circuit": "Phoenix International Raceway",
+      "location": "Avondale",
+      "country": "US",
+      "official_name": "Dana 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1986-04-06",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Kevin Cogan",
+        "team": "Patrick Racing"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Toyota Grand Prix of Long Beach",
+      "circuit": "Streets of Long Beach",
+      "location": "Long Beach",
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1986-04-13",
+          "time": "21:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Michael Andretti",
+        "team": "Kraco Racing"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Indianapolis",
+      "country": "US",
+      "official_name": "Indianapolis 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1986-05-31",
+          "time": "16:00"
+        }
+      ],
+      "result": {
+        "winner": "Bobby Rahal",
+        "team": "Truesports"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Miller American 200",
+      "circuit": "Milwaukee Mile",
+      "location": "West Allis",
+      "country": "US",
+      "official_name": "Miller American 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1986-06-08",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Michael Andretti",
+        "team": "Kraco Racing"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Budweiser/G.I. Joe's 200",
+      "circuit": "Portland International Raceway",
+      "location": "Portland",
+      "country": "US",
+      "official_name": "Budweiser/G.I. Joe's 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1986-06-15",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Chase Grand Prix at the Meadowlands",
+      "circuit": "Meadowlands Sports Complex",
+      "location": "East Rutherford",
+      "country": "US",
+      "official_name": "Chase Grand Prix at the Meadowlands",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1986-06-29",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Danny Sullivan",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Budweiser Cleveland Grand Prix",
+      "circuit": "Burke Lakefront Airport",
+      "location": "Cleveland",
+      "country": "US",
+      "official_name": "Budweiser Cleveland Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1986-07-06",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Danny Sullivan",
+        "team": "Team Penske"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Molson Indy Toronto",
+      "circuit": "Streets of Toronto",
+      "location": "Toronto",
+      "country": "CA",
+      "official_name": "Molson Indy Toronto",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1986-07-20",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bobby Rahal",
+        "team": "Truesports"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Michigan 500",
+      "circuit": "Michigan International Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "Michigan 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1986-08-02",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Johnny Rutherford",
+        "team": "Alex Morales Motorsports"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Domino's Pizza 500",
+      "circuit": "Pocono International Raceway",
+      "location": "Long Pond",
+      "country": "US",
+      "official_name": "Domino's Pizza 500",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1986-08-17",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Newman/Haas Racing"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Escort Radar Warning 200",
+      "circuit": "Mid-Ohio Sports Car Course",
+      "location": "Lexington",
+      "country": "US",
+      "official_name": "Escort Radar Warning 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1986-08-31",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bobby Rahal",
+        "team": "Truesports"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Molson Indy Montreal",
+      "circuit": "Sanair Super Speedway",
+      "location": "Saint-Pie",
+      "country": "CA",
+      "official_name": "Molson Indy Montreal",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1986-09-07",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bobby Rahal",
+        "team": "Truesports"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Pepsi Cola 250",
+      "circuit": "Michigan International Speedway",
+      "location": "Brooklyn",
+      "country": "US",
+      "official_name": "Pepsi Cola 250",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1986-09-28",
+          "time": "17:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bobby Rahal",
+        "team": "Truesports"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Race For Life 200",
+      "circuit": "Road America",
+      "location": "Elkhart Lake",
+      "country": "US",
+      "official_name": "Race For Life 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1986-10-04",
+          "time": "19:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Emerson Fittipaldi",
+        "team": "Patrick Racing"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Nissan Monterey Grand Prix",
+      "circuit": "Laguna Seca Raceway",
+      "location": "Monterey",
+      "country": "US",
+      "official_name": "Nissan Monterey Grand Prix",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1986-10-12",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Bobby Rahal",
+        "team": "Truesports"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Circle K/Fiesta Bowl 200",
+      "circuit": "Phoenix International Raceway",
+      "location": "Avondale",
+      "country": "US",
+      "official_name": "Circle K/Fiesta Bowl 200",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1986-10-19",
+          "time": "20:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Michael Andretti",
+        "team": "Kraco Racing"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Nissan Indy Challenge",
+      "circuit": "Tamiami Park",
+      "location": "Miami",
+      "country": "US",
+      "official_name": "Nissan Indy Challenge",
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1986-11-09",
+          "time": "18:00",
+          "approx": true
+        }
+      ],
+      "result": {
+        "winner": "Al Unser Jr.",
+        "team": "Doug Shierson Racing"
+      }
+    }
+  ]
+}

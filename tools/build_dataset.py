@@ -6,8 +6,16 @@ results/<season>.json) from the qualifying sources:
     (CC BY-SA 4.0), one per season, 1996 -> current. The lineage is
     ONE competition (GP2->F2 precedent): the 1996 and 1996-97 Indy
     Racing League seasons, the 1998-2002 Indy Racing League and the
-    IndyCar Series from 2003. CART (1979-2007) is a separate series
-    and is NOT included.
+    IndyCar Series from 2003.
+  * CART (1979-2003) + Champ Car World Series (2004-2007): the
+    rival lineage that coexisted with the IRL and merged into it at
+    the 2008 reunification — compiled by build_cart_season() into
+    json/cart-<year>.json / json/champcar-<year>.json with their
+    own competition identities (Marc, 2026-12-18). Race start
+    times: the Indianapolis 500's documented 11:00 AM local start
+    is exact; every other race takes the era's standard weekday
+    slot, flagged approx (Marc's rule: a race is always a timed
+    event; see CART_TIME_PATTERNS and SOURCES.md).
   * Session times (2026 forward): own CC0 compilation of the
     official indycar.com Weekend Schedule PDFs (facts only: session
     names, days and start times, transcribed per round; the URL of
@@ -37,7 +45,7 @@ import subprocess
 import sys
 import urllib.parse
 import urllib.request
-from datetime import date, datetime, timezone
+from datetime import date, datetime, time, timezone
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -45,7 +53,9 @@ REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.expanduser("~/workspace/sportcal-sync"))
 import _history_parser as hp
+import _cart_parser as cp
 import _pdf_parser as pp
+import circuit_cities
 
 UA = {"User-Agent": "SportCal/1.0 (https://sportcal.github.io/; "
                     "contact via GitHub sportcal)"}
@@ -131,10 +141,176 @@ DISPLAY_BY_KIND = {
 COUNTRY_BY_LOCATION = [
     ("Japan", "JP"), ("Brazil", "BR"), ("Australia", "AU"),
     ("Ontario", "CA"), ("Alberta", "CA"), ("British Columbia", "CA"),
-    ("Quebec", "CA"), ("Québec", "CA"), ("Mexico", "MX"),
+    ("Quebec", "CA"), ("Québec", "CA"), ("Queensland", "AU"),
+    ("Canada", "CA"), ("Mexico", "MX"),
     ("Spain", "ES"), ("Barcelona", "ES"), ("Catalonia", "ES"),
-    ("China", "CN"),
+    ("China", "CN"), ("Germany", "DE"), ("United Kingdom", "GB"),
+    ("England", "GB"), ("Netherlands", "NL"), ("Belgium", "BE"),
 ]
+
+# ------------------------------------------------------------------
+# CART (1979-2003) + Champ Car World Series (2004-2007) — the rival
+# lineage that coexisted with the IRL 1996-2007 and merged into it
+# at the 2008 reunification (Marc, 2026-12-18: add it in full,
+# differentiated as its own championships until the merger).
+# Article titles are the season articles' canonical titles or the
+# redirect that lands on them (1992-1995 redirect to the same title
+# without "CART"). 2003 was sanctioned by CART under the "Champ Car
+# World Series" name; it is compiled as CART (the championship's
+# identity through 2003), Champ Car proper starts in 2004.
+CART_COMP = "CART"
+CHAMPCAR_COMP = "Champ Car World Series"
+CART_SEASON_ARTICLES = (
+    [("cart-1979", "1979 SCCA/CART Indy Car Series", 1979, CART_COMP)]
+    + [(f"cart-{y}", f"{y} CART PPG Indy Car World Series", y,
+        CART_COMP) for y in range(1980, 1996)]
+    + [("cart-1996", "1996 PPG Indy Car World Series", 1996, CART_COMP),
+       ("cart-1997", "1997 CART PPG World Series", 1997, CART_COMP)]
+    + [(f"cart-{y}", f"{y} CART FedEx Championship Series", y,
+        CART_COMP) for y in range(1998, 2003)]
+    + [("cart-2003", "2003 Champ Car World Series", 2003, CART_COMP)]
+    + [(f"champcar-{y}", f"{y} Champ Car World Series", y,
+        CHAMPCAR_COMP) for y in range(2004, 2008)])
+
+# Municipality (circuit_cities) -> IANA zone, for the local->UTC
+# conversion of CART/Champ Car race start times.
+TZ_BY_CITY = {
+    "Hampton": "America/New_York", "Miami": "America/New_York",
+    "Cleveland": "America/New_York", "Las Vegas": "America/Los_Angeles",
+    "Cicero": "America/Chicago", "Vancouver": "America/Vancouver",
+    "Denver": "America/Denver", "Rio de Janeiro": "America/Sao_Paulo",
+    "Klettwitz": "Europe/Berlin", "Monterrey": "America/Monterrey",
+    "Houston": "America/Chicago", "Homestead": "America/New_York",
+    "Monterey": "America/Los_Angeles",
+    "East Rutherford": "America/New_York",
+    "Brooklyn": "America/Detroit", "Ontario": "America/Los_Angeles",
+    "Nazareth": "America/New_York", "Long Pond": "America/New_York",
+    "Detroit": "America/Detroit", "Edmonton": "America/Edmonton",
+    "Rockingham": "Europe/London", "Saint-Pie": "America/Toronto",
+    "St. Petersburg": "America/New_York",
+    "Phoenix": "America/Phoenix", "Avondale": "America/Phoenix",
+    "San Jose": "America/Los_Angeles", "Toronto": "America/Toronto",
+    "Hamilton Township": "America/New_York",
+    "Speedway": "America/Indiana/Indianapolis",
+    "West Allis": "America/Chicago", "Fontana": "America/Los_Angeles",
+    "Fort Worth": "America/Chicago", "Lexington": "America/New_York",
+    "Elkhart Lake": "America/Chicago",
+    "Portland": "America/Los_Angeles",
+    "Watkins Glen": "America/New_York",
+    "Long Beach": "America/Los_Angeles",
+    "Mexico City": "America/Mexico_City",
+    "West Kingsdown": "Europe/London", "Montreal": "America/Toronto",
+    "Mont-Tremblant": "America/Toronto",
+    "Heusden-Zolder": "Europe/Brussels", "Madison": "America/Chicago",
+    "Loudon": "America/New_York", "Riverside": "America/Los_Angeles",
+    "Surfers Paradise": "Australia/Brisbane",
+    "Assen": "Europe/Amsterdam", "Motegi": "Asia/Tokyo",
+}
+
+# Approximate start-time patterns (Marc, 2026-12-18: a CART/Champ
+# Car race must ALWAYS be a timed event; documented exact time
+# first, otherwise an approximate marked as such — the MotoGP
+# 2002-2022 rule). No qualifying source publishes per-race start
+# times for this era, so every non-Indianapolis race takes the
+# era's standard local slot for its weekday and is flagged
+# approx=True; the basis is logged in the build report and in
+# sportcal-sync/indycar-cart-build/APPROX.md.
+CART_TIME_PATTERNS = {  # weekday (Mon=0) -> local start
+    CART_COMP: {6: "13:00", 5: "14:00"},       # Sun 13:00, Sat 14:00
+    CHAMPCAR_COMP: {6: "14:00", 5: "14:00"},   # Sun/Sat 14:00
+}
+CART_TIME_DEFAULT = {CART_COMP: "13:00", CHAMPCAR_COMP: "14:00"}
+# Documented night race: Houston 2006 was run on Saturday night
+# under lights at Reliant Park (the 2007 edition was a Sunday
+# afternoon race and takes the pattern).
+CART_NIGHT_RACES = {("champcar-2006", "Reliant Park"): "20:00"}
+# Indianapolis 500, CART era (1979-1995): the documented scheduled
+# start was 11:00 AM local every year (engines at 10:52 AM EST,
+# green flag 11:00 AM EST — the pre-2005 start time stated in the
+# "Indianapolis 500" article; Indianapolis did not observe DST, so
+# 11:00 local = 16:00 UTC). These are EXACT (approx stays unset).
+INDY500_LOCAL_START = "11:00"
+
+
+def cart_race_time(e, competition, label):
+    """(utc_date, utc_time, approx) for one CART/Champ Car round.
+
+    Mirrors _pdf_parser's convention: the stored date/time are the
+    UTC date/time of the start (the UTC date can differ from the
+    local race date for a night race)."""
+    d = date.fromisoformat(e["date"])
+    circuit = e["track"]
+    if circuit == "Indianapolis Motor Speedway":
+        local_hhmm, approx = INDY500_LOCAL_START, False
+    elif (label, circuit) in CART_NIGHT_RACES:
+        local_hhmm = CART_NIGHT_RACES[(label, circuit)]
+        approx = True
+    else:
+        local_hhmm = CART_TIME_PATTERNS[competition].get(
+            d.weekday(), CART_TIME_DEFAULT[competition])
+        approx = True
+    city = circuit_cities.city_of(circuit)
+    tz = TZ_BY_CITY.get(city or "")
+    if tz is None:
+        raise ValueError(f"no timezone for {circuit!r} (city {city!r})")
+    hh, mm = (int(p) for p in local_hhmm.split(":"))
+    local = datetime.combine(d, time(hh, mm), tzinfo=ZoneInfo(tz))
+    utc = local.astimezone(timezone.utc)
+    return utc.date().isoformat(), utc.strftime("%H:%M"), approx
+
+
+def build_cart_season(label, title, year, competition, wiki_dir):
+    """One CART/Champ Car season file. Schedule rows the article
+    itself labels "C" (cancelled) or "NC" (non-championship — the
+    Marlboro Challenge exhibitions and the 1981/82 Indianapolis
+    500s, which were USAC Gold Crown rounds, not CART rounds) are
+    excluded and returned in the dropped list; every kept round
+    must align to a winner or the build fails loudly."""
+    wt = fetch_wikitext(title, wiki_dir)
+    events = cp.parse_cart_schedule(wt, year)
+    if events is None:
+        raise ValueError(f"{label}: CART schedule parse failed")
+    dropped, kept = [], []
+    for e in events:
+        if e["label"] in ("C", "NC") or "(cancel" in e["name"].lower():
+            dropped.append(e)
+        else:
+            kept.append(e)
+    entries, cancelled = cp.parse_cart_results(wt)
+    cp.align_cart(kept, entries)
+    kept = suffix_double_headers(kept)
+    rounds = []
+    results_doc = {"competition": competition, "season": label,
+                   "license": "CC0-1.0", "rounds": []}
+    for e in kept:
+        res = e.get("result") or {}
+        winner = res.get("winner")
+        if not winner:
+            raise ValueError(
+                f"{label}: no winner aligned for {e['name']!r} "
+                f"({e['date']}) — refusing to drop a held race")
+        udate, utime, approx = cart_race_time(e, competition, label)
+        sess = {"session": "RACE", "display": "Race",
+                "date": udate, "time": utime}
+        if approx:
+            sess["approx"] = True
+        rnd = {"round": len(rounds) + 1,
+               "grand_prix": e["name"],
+               "circuit": e["track"],
+               "location": city_of(e["location"]),
+               "country": country_of(e["location"]),
+               "official_name": e["name"],
+               "sessions": [sess],
+               "result": {"winner": winner,
+                          "team": res.get("team", "")}}
+        rounds.append(rnd)
+        results_doc["rounds"].append(
+            {"round": rnd["round"], "grand_prix": e["name"],
+             "date": e["date"], "winner": winner,
+             "team": res.get("team", "")})
+    doc = {"competition": competition, "season": label,
+           "license": "CC0-1.0", "rounds": rounds}
+    return doc, results_doc, dropped, cancelled
 
 
 def country_of(location):
@@ -268,13 +444,45 @@ def add_2026_sessions(doc, pdf_dir):
     return doc
 
 
+def build_cart(wiki_dir):
+    """CART + Champ Car seasons only (files cart-*.json /
+    champcar-*.json); the IRL/IndyCar files are left untouched."""
+    total = 0
+    for label, title, year, competition in CART_SEASON_ARTICLES:
+        doc, results_doc, dropped, cancelled = build_cart_season(
+            label, title, year, competition, wiki_dir)
+        for sub, d in (("json", doc), ("results", results_doc)):
+            path = os.path.join(REPO, sub, f"{label}.json")
+            with open(path, "w", encoding="utf-8") as fh:
+                json.dump(d, fh, indent=2, ensure_ascii=False)
+                fh.write("\n")
+        total += len(doc["rounds"])
+        nexact = sum(1 for r in doc["rounds"]
+                     if not r["sessions"][0].get("approx"))
+        print(f"{label}: {len(doc['rounds'])} rounds "
+              f"({nexact} exact / {len(doc['rounds']) - nexact} "
+              f"approximate start times) -> json/{label}.json")
+        for e in dropped:
+            print(f"  dropped [{e['label']}] {e['date']} "
+                  f"{e['name']} ({e['track']})")
+        for name in cancelled:
+            print(f"  results-table cancelled row: {name}")
+    print(f"CART/Champ Car total: {total} rounds")
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--wiki-dir", default=None)
     ap.add_argument("--pdf-dir", default=None)
+    ap.add_argument("--cart-only", action="store_true",
+                    help="build only the CART/Champ Car season "
+                         "files (cart-*.json / champcar-*.json)")
     args = ap.parse_args()
     os.makedirs(os.path.join(REPO, "json"), exist_ok=True)
     os.makedirs(os.path.join(REPO, "results"), exist_ok=True)
+    if args.cart_only:
+        return build_cart(args.wiki_dir)
     for label, title, year, split in SEASON_ARTICLES:
         doc, results_doc = build_season(label, title, year, split,
                                         args.wiki_dir, args.pdf_dir)

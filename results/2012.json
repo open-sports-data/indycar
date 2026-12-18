@@ -8,105 +8,4484 @@
       "grand_prix": "Honda Grand Prix of St. Petersburg",
       "date": "2012-03-25",
       "winner": "Hélio Castroneves",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Ryan Hunter-Reay",
+              "number": 28,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "James Hinchcliffe",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Ryan Briscoe",
+              "number": 2,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Simon Pagenaud",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Will Power",
+              "number": 12,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "E. J. Viso",
+              "number": 5,
+              "nationality": "VE",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Charlie Kimball",
+              "number": 83,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Justin Wilson",
+              "number": 18,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Josef Newgarden",
+              "number": 67,
+              "nationality": "US",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Graham Rahal",
+              "number": 38,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Alex Tagliani",
+              "number": 98,
+              "nationality": "CA",
+              "team": "Team Barracuda&nbsp;– BHA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "Dreyer & Reinbold RacingPanther/Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Rubens Barrichello",
+              "number": 8,
+              "nationality": "BR",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Ed Carpenter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "J. R. Hildebrand",
+              "number": 4,
+              "nationality": "US",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Mike Conway",
+              "number": 14,
+              "nationality": "GB",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Sébastien Bourdais",
+              "number": 7,
+              "nationality": "FR",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Takuma Sato",
+              "number": 15,
+              "nationality": "JP",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Katherine Legge",
+              "number": 6,
+              "nationality": "GB",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Simona de Silvestro",
+              "number": 78,
+              "nationality": "CH",
+              "team": "Lotus–HVM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "KV Racing Technology with SH",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "James Jakes",
+              "number": 19,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 2,
       "grand_prix": "Honda Indy Grand Prix of Alabama",
       "date": "2012-04-01",
       "winner": "Will Power",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Will Power",
+              "number": 12,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Graham Rahal",
+              "number": 38,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Simon Pagenaud",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "James Hinchcliffe",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Mike Conway",
+              "number": 14,
+              "nationality": "GB",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Rubens Barrichello",
+              "number": 8,
+              "nationality": "BR",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Sébastien Bourdais",
+              "number": 7,
+              "nationality": "FR",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Ryan Hunter-Reay",
+              "number": 28,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "Dreyer & Reinbold RacingPanther/Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Ryan Briscoe",
+              "number": 2,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "J. R. Hildebrand",
+              "number": 4,
+              "nationality": "US",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "James Jakes",
+              "number": 19,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Josef Newgarden",
+              "number": 67,
+              "nationality": "US",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "E. J. Viso",
+              "number": 5,
+              "nationality": "VE",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Justin Wilson",
+              "number": 18,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "Simona de Silvestro",
+              "number": 78,
+              "nationality": "CH",
+              "team": "Lotus–HVM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 21,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "KV Racing Technology with SH",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 22,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Ed Carpenter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 23,
+              "driver": "Katherine Legge",
+              "number": 6,
+              "nationality": "GB",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 24,
+              "driver": "Takuma Sato",
+              "number": 15,
+              "nationality": "JP",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Charlie Kimball",
+              "number": 83,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Alex Tagliani",
+              "number": 98,
+              "nationality": "CA",
+              "team": "Team Barracuda&nbsp;– BHA",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 3,
       "grand_prix": "38th Toyota Grand Prix of Long Beach",
       "date": "2012-04-15",
       "winner": "Will Power",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Will Power",
+              "number": 12,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Simon Pagenaud",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "James Hinchcliffe",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "KV Racing Technology with SH",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "J. R. Hildebrand",
+              "number": 4,
+              "nationality": "US",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Ryan Hunter-Reay",
+              "number": 28,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Ryan Briscoe",
+              "number": 2,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Takuma Sato",
+              "number": 15,
+              "nationality": "JP",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Rubens Barrichello",
+              "number": 8,
+              "nationality": "BR",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Justin Wilson",
+              "number": 18,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "James Jakes",
+              "number": 19,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "E. J. Viso",
+              "number": 5,
+              "nationality": "VE",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Ed Carpenter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "Dreyer & Reinbold RacingPanther/Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Sébastien Bourdais",
+              "number": 7,
+              "nationality": "FR",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Charlie Kimball",
+              "number": 83,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Katherine Legge",
+              "number": 6,
+              "nationality": "GB",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "Simona de Silvestro",
+              "number": 78,
+              "nationality": "CH",
+              "team": "Lotus–HVM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Alex Tagliani",
+              "number": 98,
+              "nationality": "CA",
+              "team": "Team Barracuda&nbsp;– BHA",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Mike Conway",
+              "number": 14,
+              "nationality": "GB",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Graham Rahal",
+              "number": 38,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Josef Newgarden",
+              "number": 67,
+              "nationality": "US",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 4,
       "grand_prix": "Itaipava São Paulo Indy 300",
       "date": "2012-04-29",
       "winner": "Will Power",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Will Power",
+              "number": 12,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Ryan Hunter-Reay",
+              "number": 28,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Takuma Sato",
+              "number": 15,
+              "nationality": "JP",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "James Hinchcliffe",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "J. R. Hildebrand",
+              "number": 4,
+              "nationality": "US",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Charlie Kimball",
+              "number": 83,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "E. J. Viso",
+              "number": 5,
+              "nationality": "VE",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Rubens Barrichello",
+              "number": 8,
+              "nationality": "BR",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "Dreyer & Reinbold RacingPanther/Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Simon Pagenaud",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "KV Racing Technology with SH",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "James Jakes",
+              "number": 19,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Graham Rahal",
+              "number": 38,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Sébastien Bourdais",
+              "number": 7,
+              "nationality": "FR",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Mike Conway",
+              "number": 14,
+              "nationality": "GB",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "Ana Beatriz",
+              "number": 25,
+              "nationality": "BR",
+              "team": "Andretti Autosport / Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 21,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Ed Carpenter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 22,
+              "driver": "Justin Wilson",
+              "number": 18,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Josef Newgarden",
+              "number": 67,
+              "nationality": "US",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Simona de Silvestro",
+              "number": 78,
+              "nationality": "CH",
+              "team": "Lotus–HVM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Ryan Briscoe",
+              "number": 2,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Katherine Legge",
+              "number": 6,
+              "nationality": "GB",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 5,
       "grand_prix": "96th Indianapolis 500-Mile Race",
       "date": "2012-05-27",
       "winner": "Dario Franchitti",
-      "team": "Chip Ganassi Racing"
+      "team": "Chip Ganassi Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Dario Franchitti",
+              "number": 50,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": 54,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": 44,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "laps": 200,
+              "points": 42,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Oriol Servià",
+              "number": 55,
+              "nationality": "ES",
+              "team": "Panther/Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": 38,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Ryan Briscoe",
+              "number": 2,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "laps": 200,
+              "points": 45,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "James Hinchcliffe",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "laps": 200,
+              "points": 41,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Justin Wilson",
+              "number": 18,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": 30,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Charlie Kimball",
+              "number": 83,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": 28,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Townsend Bell",
+              "number": 60,
+              "nationality": "US",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "laps": 200,
+              "points": 26,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "laps": 200,
+              "points": 29,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Rubens Barrichello",
+              "number": 8,
+              "nationality": "BR",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "laps": 200,
+              "points": 23,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Alex Tagliani",
+              "number": 98,
+              "nationality": "CA",
+              "team": "Team Barracuda – BHA",
+              "team_nationality": null,
+              "laps": 200,
+              "points": 22,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Graham Rahal",
+              "number": 38,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": 21,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "J. R. Hildebrand",
+              "number": 4,
+              "nationality": "US",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": 20,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "James Jakes",
+              "number": 19,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": 19,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Simon Pagenaud",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "laps": 200,
+              "points": 18,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Takuma Sato",
+              "number": 15,
+              "nationality": "JP",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "laps": 199,
+              "points": 17,
+              "status": "Crash T1"
+            },
+            {
+              "pos": 18,
+              "driver": "E. J. Viso",
+              "number": 5,
+              "nationality": "VE",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "laps": 199,
+              "points": 18,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Michel Jourdain Jr.",
+              "number": 30,
+              "nationality": "MX",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "laps": 199,
+              "points": 16,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "Sébastien Bourdais",
+              "number": 7,
+              "nationality": "FR",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "laps": 199,
+              "points": 15,
+              "status": "finished"
+            },
+            {
+              "pos": 21,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Ed Carpenter Racing",
+              "team_nationality": null,
+              "laps": 199,
+              "points": 15,
+              "status": "finished"
+            },
+            {
+              "pos": 22,
+              "driver": "Katherine Legge",
+              "number": 6,
+              "nationality": "GB",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "laps": 199,
+              "points": 15,
+              "status": "finished"
+            },
+            {
+              "pos": 23,
+              "driver": "Ana Beatriz",
+              "number": 25,
+              "nationality": "BR",
+              "team": "Andretti Autosport/Conquest Racing",
+              "team_nationality": null,
+              "laps": 190,
+              "points": 16,
+              "status": "finished"
+            },
+            {
+              "pos": 24,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "laps": 187,
+              "points": 23,
+              "status": "Contact"
+            },
+            {
+              "pos": 25,
+              "driver": "Josef Newgarden",
+              "number": 67,
+              "nationality": "US",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "laps": 161,
+              "points": 18,
+              "status": "Mechanical"
+            },
+            {
+              "pos": 26,
+              "driver": "Sebastián Saavedra",
+              "number": 17,
+              "nationality": "CO",
+              "team": "Andretti Autosport/AFS Racing",
+              "team_nationality": null,
+              "laps": 143,
+              "points": 14,
+              "status": "Electrical"
+            },
+            {
+              "pos": 27,
+              "driver": "Ryan Hunter-Reay",
+              "number": 28,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "laps": 123,
+              "points": 22,
+              "status": "Suspension"
+            },
+            {
+              "pos": 28,
+              "driver": "Will Power",
+              "number": 12,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "laps": 79,
+              "points": 20,
+              "status": "Contact"
+            },
+            {
+              "pos": 29,
+              "driver": "Mike Conway",
+              "number": 14,
+              "nationality": "GB",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "laps": 78,
+              "points": 13,
+              "status": "Contact"
+            },
+            {
+              "pos": 30,
+              "driver": "Bryan Clauson",
+              "number": 39,
+              "nationality": "US",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "laps": 46,
+              "points": 13,
+              "status": "Mechanical"
+            },
+            {
+              "pos": 31,
+              "driver": "Wade Cunningham",
+              "number": 41,
+              "nationality": "NZ",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "laps": 42,
+              "points": 13,
+              "status": "Electrical"
+            },
+            {
+              "pos": 32,
+              "driver": "Simona de Silvestro",
+              "number": 78,
+              "nationality": "CH",
+              "team": "HVM Racing",
+              "team_nationality": null,
+              "laps": 10,
+              "points": 13,
+              "status": "Black Flagged"
+            },
+            {
+              "pos": 33,
+              "driver": "Jean Alesi",
+              "number": 64,
+              "nationality": "FR",
+              "team": "Fan Force United",
+              "team_nationality": null,
+              "laps": 9,
+              "points": 13,
+              "status": "Black Flagged"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 6,
       "grand_prix": "Chevrolet Detroit Belle Isle Grand Prix",
       "date": "2012-06-03",
       "winner": "Scott Dixon",
-      "team": "Chip Ganassi Racing"
+      "team": "Chip Ganassi Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Simon Pagenaud",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Will Power",
+              "number": 12,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "Dreyer & Reinbold RacingPanther/Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "KV Racing Technology with SH",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Ryan Hunter-Reay",
+              "number": 28,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Charlie Kimball",
+              "number": 83,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Mike Conway",
+              "number": 14,
+              "nationality": "GB",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Alex Tagliani",
+              "number": 98,
+              "nationality": "CA",
+              "team": "Team Barracuda&nbsp;– BHA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Ed Carpenter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Simona de Silvestro",
+              "number": 78,
+              "nationality": "CH",
+              "team": "Lotus–HVM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "J. R. Hildebrand",
+              "number": 4,
+              "nationality": "US",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Josef Newgarden",
+              "number": 67,
+              "nationality": "US",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Ryan Briscoe",
+              "number": 2,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "E. J. Viso",
+              "number": 5,
+              "nationality": "VE",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Graham Rahal",
+              "number": 38,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "Takuma Sato",
+              "number": 15,
+              "nationality": "JP",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "James Hinchcliffe",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Justin Wilson",
+              "number": 18,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "James Jakes",
+              "number": 19,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Sébastien Bourdais",
+              "number": 7,
+              "nationality": "FR",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Rubens Barrichello",
+              "number": 8,
+              "nationality": "BR",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 7,
       "grand_prix": "Firestone 550",
       "date": "2012-06-09",
       "winner": "Justin Wilson",
-      "team": "Dale Coyne Racing"
+      "team": "Dale Coyne Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Justin Wilson",
+              "number": 18,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Graham Rahal",
+              "number": 38,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Ryan Briscoe",
+              "number": 2,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "James Hinchcliffe",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "J. R. Hildebrand",
+              "number": 4,
+              "nationality": "US",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Simon Pagenaud",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Will Power",
+              "number": 12,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Alex Tagliani",
+              "number": 98,
+              "nationality": "CA",
+              "team": "Team Barracuda&nbsp;– BHA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "James Jakes",
+              "number": 19,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "KV Racing Technology with SH",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Ed Carpenter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Josef Newgarden",
+              "number": 67,
+              "nationality": "US",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Katherine Legge",
+              "number": 6,
+              "nationality": "GB",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Mike Conway",
+              "number": 14,
+              "nationality": "GB",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "E. J. Viso",
+              "number": 5,
+              "nationality": "VE",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "Dreyer & Reinbold RacingPanther/Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Ryan Hunter-Reay",
+              "number": 28,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Takuma Sato",
+              "number": 15,
+              "nationality": "JP",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Charlie Kimball",
+              "number": 83,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Rubens Barrichello",
+              "number": 8,
+              "nationality": "BR",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Simona de Silvestro",
+              "number": 78,
+              "nationality": "CH",
+              "team": "Lotus–HVM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 8,
       "grand_prix": "Milwaukee IndyFest",
       "date": "2012-06-16",
       "winner": "Ryan Hunter-Reay",
-      "team": "Andretti Autosport"
+      "team": "Andretti Autosport",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ryan Hunter-Reay",
+              "number": 28,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "KV Racing Technology with SH",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "James Hinchcliffe",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "Dreyer & Reinbold RacingPanther/Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "E. J. Viso",
+              "number": 5,
+              "nationality": "VE",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Alex Tagliani",
+              "number": 98,
+              "nationality": "CA",
+              "team": "Team Barracuda&nbsp;– BHA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Ed Carpenter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Graham Rahal",
+              "number": 38,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Rubens Barrichello",
+              "number": 8,
+              "nationality": "BR",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Will Power",
+              "number": 12,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Simon Pagenaud",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Ryan Briscoe",
+              "number": 2,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Mike Conway",
+              "number": 14,
+              "nationality": "GB",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Charlie Kimball",
+              "number": 83,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Katherine Legge",
+              "number": 6,
+              "nationality": "GB",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Takuma Sato",
+              "number": 15,
+              "nationality": "JP",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "James Jakes",
+              "number": 19,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "J. R. Hildebrand",
+              "number": 4,
+              "nationality": "US",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Justin Wilson",
+              "number": 18,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Simona de Silvestro",
+              "number": 78,
+              "nationality": "CH",
+              "team": "Lotus–HVM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Josef Newgarden",
+              "number": 67,
+              "nationality": "US",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 9,
       "grand_prix": "Iowa Corn Indy 250",
       "date": "2012-06-23",
       "winner": "Ryan Hunter-Reay",
-      "team": "Andretti Autosport"
+      "team": "Andretti Autosport",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ryan Hunter-Reay",
+              "number": 28,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "KV Racing Technology with SH",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Simon Pagenaud",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Rubens Barrichello",
+              "number": 8,
+              "nationality": "BR",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Ed Carpenter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Graham Rahal",
+              "number": 38,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Justin Wilson",
+              "number": 18,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Charlie Kimball",
+              "number": 83,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Takuma Sato",
+              "number": 15,
+              "nationality": "JP",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "James Jakes",
+              "number": 19,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Simona de Silvestro",
+              "number": 78,
+              "nationality": "CH",
+              "team": "Lotus–HVM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Katherine Legge",
+              "number": 6,
+              "nationality": "GB",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Alex Tagliani",
+              "number": 98,
+              "nationality": "CA",
+              "team": "Team Barracuda&nbsp;– BHA",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "James Hinchcliffe",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Ryan Briscoe",
+              "number": 2,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Josef Newgarden",
+              "number": 67,
+              "nationality": "US",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Mike Conway",
+              "number": 14,
+              "nationality": "GB",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "Dreyer & Reinbold RacingPanther/Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "J. R. Hildebrand",
+              "number": 4,
+              "nationality": "US",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Will Power",
+              "number": 12,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "E. J. Viso",
+              "number": 5,
+              "nationality": "VE",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 10,
       "grand_prix": "Honda Indy Toronto",
       "date": "2012-07-08",
       "winner": "Ryan Hunter-Reay",
-      "team": "Andretti Autosport"
+      "team": "Andretti Autosport",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ryan Hunter-Reay",
+              "number": 28,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Charlie Kimball",
+              "number": 83,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Mike Conway",
+              "number": 14,
+              "nationality": "GB",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "KV Racing Technology with SH",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "Dreyer & Reinbold RacingPanther/Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "J. R. Hildebrand",
+              "number": 4,
+              "nationality": "US",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "James Jakes",
+              "number": 19,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Takuma Sato",
+              "number": 15,
+              "nationality": "JP",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Alex Tagliani",
+              "number": 98,
+              "nationality": "CA",
+              "team": "Team Barracuda&nbsp;– BHA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Rubens Barrichello",
+              "number": 8,
+              "nationality": "BR",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Simon Pagenaud",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Josef Newgarden",
+              "number": 67,
+              "nationality": "US",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Sébastien Bourdais",
+              "number": 7,
+              "nationality": "FR",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Will Power",
+              "number": 12,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Ed Carpenter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Ryan Briscoe",
+              "number": 2,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "E. J. Viso",
+              "number": 5,
+              "nationality": "VE",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 21,
+              "driver": "Justin Wilson",
+              "number": 18,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "James Hinchcliffe",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Graham Rahal",
+              "number": 38,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Simona de Silvestro",
+              "number": 78,
+              "nationality": "CH",
+              "team": "Lotus–HVM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 11,
       "grand_prix": "Edmonton Indy",
       "date": "2012-07-22",
       "winner": "Hélio Castroneves",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Takuma Sato",
+              "number": 15,
+              "nationality": "JP",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Will Power",
+              "number": 12,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Graham Rahal",
+              "number": 38,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Alex Tagliani",
+              "number": 98,
+              "nationality": "CA",
+              "team": "Team Barracuda&nbsp;– BHA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Ryan Hunter-Reay",
+              "number": 28,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Ryan Briscoe",
+              "number": 2,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Justin Wilson",
+              "number": 18,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Mike Conway",
+              "number": 14,
+              "nationality": "GB",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "James Hinchcliffe",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Rubens Barrichello",
+              "number": 8,
+              "nationality": "BR",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Sébastien Bourdais",
+              "number": 7,
+              "nationality": "FR",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "E. J. Viso",
+              "number": 5,
+              "nationality": "VE",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Josef Newgarden",
+              "number": 67,
+              "nationality": "US",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "KV Racing Technology with SH",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Charlie Kimball",
+              "number": 83,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "Simon Pagenaud",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "J. R. Hildebrand",
+              "number": 4,
+              "nationality": "US",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 22,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Ed Carpenter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 23,
+              "driver": "Simona de Silvestro",
+              "number": 78,
+              "nationality": "CH",
+              "team": "Lotus–HVM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 24,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "Dreyer & Reinbold RacingPanther/Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "James Jakes",
+              "number": 19,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 12,
       "grand_prix": "Honda Indy 200 at Mid-Ohio",
       "date": "2012-08-05",
       "winner": "Scott Dixon",
-      "team": "Chip Ganassi Racing"
+      "team": "Chip Ganassi Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Will Power",
+              "number": 12,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Simon Pagenaud",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Sébastien Bourdais",
+              "number": 7,
+              "nationality": "FR",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "James Hinchcliffe",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "KV Racing Technology with SH",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Ryan Briscoe",
+              "number": 2,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "J. R. Hildebrand",
+              "number": 4,
+              "nationality": "US",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Alex Tagliani",
+              "number": 98,
+              "nationality": "CA",
+              "team": "Team Barracuda&nbsp;– BHA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Graham Rahal",
+              "number": 38,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Josef Newgarden",
+              "number": 67,
+              "nationality": "US",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Takuma Sato",
+              "number": 15,
+              "nationality": "JP",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Giorgio Pantano",
+              "number": 83,
+              "nationality": "IT",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Rubens Barrichello",
+              "number": 8,
+              "nationality": "BR",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Justin Wilson",
+              "number": 18,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "James Jakes",
+              "number": 19,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "E. J. Viso",
+              "number": 5,
+              "nationality": "VE",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 21,
+              "driver": "Mike Conway",
+              "number": 14,
+              "nationality": "GB",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 22,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Ed Carpenter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 23,
+              "driver": "Simona de Silvestro",
+              "number": 78,
+              "nationality": "CH",
+              "team": "Lotus–HVM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 24,
+              "driver": "Ryan Hunter-Reay",
+              "number": 28,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "Dreyer & Reinbold RacingPanther/Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 13,
       "grand_prix": "GoPro Indy Grand Prix of Sonoma",
       "date": "2012-08-26",
       "winner": "Ryan Briscoe",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ryan Briscoe",
+              "number": 2,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Will Power",
+              "number": 12,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Rubens Barrichello",
+              "number": 8,
+              "nationality": "BR",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Graham Rahal",
+              "number": 38,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Simon Pagenaud",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "J. R. Hildebrand",
+              "number": 4,
+              "nationality": "US",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Alex Tagliani",
+              "number": 98,
+              "nationality": "CA",
+              "team": "Team Barracuda&nbsp;– BHA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "KV Racing Technology with SH",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Justin Wilson",
+              "number": 18,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "James Jakes",
+              "number": 19,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Mike Conway",
+              "number": 14,
+              "nationality": "GB",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Sebastián Saavedra",
+              "number": 17,
+              "nationality": "CO",
+              "team": "AFS Racing / Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "E. J. Viso",
+              "number": 5,
+              "nationality": "VE",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Simona de Silvestro",
+              "number": 78,
+              "nationality": "CH",
+              "team": "Lotus–HVM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Ryan Hunter-Reay",
+              "number": 28,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "Dreyer & Reinbold RacingPanther/Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Ed Carpenter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 21,
+              "driver": "Charlie Kimball",
+              "number": 83,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 22,
+              "driver": "Sébastien Bourdais",
+              "number": 7,
+              "nationality": "FR",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Josef Newgarden",
+              "number": 67,
+              "nationality": "US",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Katherine Legge",
+              "number": 6,
+              "nationality": "GB",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "James Hinchcliffe",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Takuma Sato",
+              "number": 15,
+              "nationality": "JP",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 14,
       "grand_prix": "Grand Prix of Baltimore",
       "date": "2012-09-02",
       "winner": "Ryan Hunter-Reay",
-      "team": "Andretti Autosport"
+      "team": "Andretti Autosport",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ryan Hunter-Reay",
+              "number": 28,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Ryan Briscoe",
+              "number": 2,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Simon Pagenaud",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Rubens Barrichello",
+              "number": 8,
+              "nationality": "BR",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Will Power",
+              "number": 12,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "Dreyer & Reinbold RacingPanther/Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Alex Tagliani",
+              "number": 98,
+              "nationality": "CA",
+              "team": "Team Barracuda&nbsp;– BHA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "E. J. Viso",
+              "number": 5,
+              "nationality": "VE",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Graham Rahal",
+              "number": 38,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "J. R. Hildebrand",
+              "number": 4,
+              "nationality": "US",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "James Hinchcliffe",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Mike Conway",
+              "number": 14,
+              "nationality": "GB",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Justin Wilson",
+              "number": 18,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Charlie Kimball",
+              "number": 83,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Bruno Junqueira",
+              "number": 67,
+              "nationality": "BR",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "KV Racing Technology with SH",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Takuma Sato",
+              "number": 15,
+              "nationality": "JP",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Simona de Silvestro",
+              "number": 78,
+              "nationality": "CH",
+              "team": "Lotus–HVM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Sébastien Bourdais",
+              "number": 7,
+              "nationality": "FR",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "James Jakes",
+              "number": 19,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Ed Carpenter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 15,
       "grand_prix": "MAVTV 500 IndyCar World Championships",
       "date": "2012-09-15",
       "winner": "Ed Carpenter",
-      "team": "Ed Carpenter Racing"
+      "team": "Ed Carpenter Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Ed Carpenter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Ryan Hunter-Reay",
+              "number": 28,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Graham Rahal",
+              "number": 38,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Takuma Sato",
+              "number": 15,
+              "nationality": "JP",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Katherine Legge",
+              "number": 6,
+              "nationality": "GB",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Charlie Kimball",
+              "number": 83,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "J. R. Hildebrand",
+              "number": 4,
+              "nationality": "US",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "James Jakes",
+              "number": 19,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "James Hinchcliffe",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Wade Cunningham",
+              "number": 14,
+              "nationality": "NZ",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Simon Pagenaud",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Josef Newgarden",
+              "number": 67,
+              "nationality": "US",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Ryan Briscoe",
+              "number": 2,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "KV Racing Technology with SH",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "Dreyer & Reinbold RacingPanther/Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "Alex Tagliani",
+              "number": 98,
+              "nationality": "CA",
+              "team": "Team Barracuda&nbsp;– BHA",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Sebastián Saavedra",
+              "number": 17,
+              "nationality": "CO",
+              "team": "AFS Racing / Andretti Autosport",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Rubens Barrichello",
+              "number": 8,
+              "nationality": "BR",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Justin Wilson",
+              "number": 18,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Will Power",
+              "number": 12,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "E. J. Viso",
+              "number": 5,
+              "nationality": "VE",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Simona de Silvestro",
+              "number": 78,
+              "nationality": "CH",
+              "team": "Lotus–HVM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Ryan Hunter-Reay",
+              "number": 28,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": 468,
+              "champion": true
+            },
+            {
+              "pos": 2,
+              "driver": "Will Power",
+              "number": 12,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": 465,
+              "champion": false
+            },
+            {
+              "pos": 3,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": 435,
+              "champion": false
+            },
+            {
+              "pos": 4,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": 431,
+              "champion": false
+            },
+            {
+              "pos": 5,
+              "driver": "Simon Pagenaud",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "points": 387,
+              "champion": false
+            },
+            {
+              "pos": 6,
+              "driver": "Ryan Briscoe",
+              "number": 2,
+              "nationality": "AU",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": 370,
+              "champion": false
+            },
+            {
+              "pos": 7,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": 363,
+              "champion": false
+            },
+            {
+              "pos": 8,
+              "driver": "James Hinchcliffe",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": 358,
+              "champion": false
+            },
+            {
+              "pos": 9,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "KV Racing Technology with SH",
+              "team_nationality": null,
+              "points": 351,
+              "champion": false
+            },
+            {
+              "pos": 10,
+              "driver": "Graham Rahal",
+              "number": 38,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": 333,
+              "champion": false
+            },
+            {
+              "pos": 11,
+              "driver": "J. R. Hildebrand",
+              "number": 4,
+              "nationality": "US",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": 294,
+              "champion": false
+            },
+            {
+              "pos": 12,
+              "driver": "Rubens Barrichello",
+              "number": 8,
+              "nationality": "BR",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": 289,
+              "champion": false
+            },
+            {
+              "pos": 13,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "Dreyer & Reinbold RacingPanther/Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": 287,
+              "champion": false
+            },
+            {
+              "pos": 14,
+              "driver": "Takuma Sato",
+              "number": 15,
+              "nationality": "JP",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "points": 281,
+              "champion": false
+            },
+            {
+              "pos": 15,
+              "driver": "Justin Wilson",
+              "number": 18,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": 278,
+              "champion": false
+            },
+            {
+              "pos": 16,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Autosport",
+              "team_nationality": null,
+              "points": 278,
+              "champion": false
+            },
+            {
+              "pos": 17,
+              "driver": "Alex Tagliani",
+              "number": 98,
+              "nationality": "CA",
+              "team": "Team Barracuda&nbsp;– BHA",
+              "team_nationality": null,
+              "points": 272,
+              "champion": false
+            },
+            {
+              "pos": 18,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Ed Carpenter Racing",
+              "team_nationality": null,
+              "points": 261,
+              "champion": false
+            },
+            {
+              "pos": 19,
+              "driver": "Charlie Kimball",
+              "number": 83,
+              "nationality": "US",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": 260,
+              "champion": false
+            },
+            {
+              "pos": 20,
+              "driver": "E. J. Viso",
+              "number": 5,
+              "nationality": "VE",
+              "team": "KV Racing Technology",
+              "team_nationality": null,
+              "points": 244,
+              "champion": false
+            },
+            {
+              "pos": 21,
+              "driver": "Mike Conway",
+              "number": 14,
+              "nationality": "GB",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": 233,
+              "champion": false
+            },
+            {
+              "pos": 22,
+              "driver": "James Jakes",
+              "number": 19,
+              "nationality": "GB",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": 232,
+              "champion": false
+            },
+            {
+              "pos": 23,
+              "driver": "Josef Newgarden",
+              "number": 67,
+              "nationality": "US",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "points": 200,
+              "champion": false
+            },
+            {
+              "pos": 24,
+              "driver": "Simona de Silvestro",
+              "number": 78,
+              "nationality": "CH",
+              "team": "Lotus–HVM Racing",
+              "team_nationality": null,
+              "points": 182,
+              "champion": false
+            },
+            {
+              "pos": 25,
+              "driver": "Sébastien Bourdais",
+              "number": 7,
+              "nationality": "FR",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": 173,
+              "champion": false
+            },
+            {
+              "pos": 26,
+              "driver": "Katherine Legge",
+              "number": 6,
+              "nationality": "GB",
+              "team": "Dragon Racing",
+              "team_nationality": null,
+              "points": 137,
+              "champion": false
+            },
+            {
+              "pos": 27,
+              "driver": "Sebastián Saavedra",
+              "number": 17,
+              "nationality": "CO",
+              "team": "AFS Racing / Andretti Autosport",
+              "team_nationality": null,
+              "points": 41,
+              "champion": false
+            },
+            {
+              "pos": 28,
+              "driver": "Wade Cunningham",
+              "number": 14,
+              "nationality": "NZ",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": 29,
+              "champion": false
+            },
+            {
+              "pos": 29,
+              "driver": "Ana Beatriz",
+              "number": 25,
+              "nationality": "BR",
+              "team": "Andretti Autosport / Conquest Racing",
+              "team_nationality": null,
+              "points": 28,
+              "champion": false
+            },
+            {
+              "pos": 30,
+              "driver": "Townsend Bell",
+              "number": 99,
+              "nationality": "US",
+              "team": "Schmidt–Hamilton Motorsports",
+              "team_nationality": null,
+              "points": 26,
+              "champion": false
+            },
+            {
+              "pos": 31,
+              "driver": "Giorgio Pantano",
+              "number": 83,
+              "nationality": "IT",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": 16,
+              "champion": false
+            },
+            {
+              "pos": 32,
+              "driver": "Michel Jourdain Jr.",
+              "number": 30,
+              "nationality": "MX",
+              "team": "Rahal Letterman Lanigan Racing",
+              "team_nationality": null,
+              "points": 16,
+              "champion": false
+            },
+            {
+              "pos": 33,
+              "driver": "Bryan Clauson",
+              "number": 39,
+              "nationality": "US",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "points": 13,
+              "champion": false
+            },
+            {
+              "pos": 34,
+              "driver": "Jean Alesi",
+              "number": 64,
+              "nationality": "FR",
+              "team": "Lotus–Fan Force United",
+              "team_nationality": null,
+              "points": 13,
+              "champion": false
+            },
+            {
+              "pos": 35,
+              "driver": "Bruno Junqueira",
+              "number": 67,
+              "nationality": "BR",
+              "team": "Sarah Fisher Hartman Racing",
+              "team_nationality": null,
+              "points": 12,
+              "champion": false
+            }
+          ]
+        }
+      }
     }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/2012_IndyCar_Series",
+    "https://en.wikipedia.org/wiki/2012_Indianapolis_500"
   ]
 }

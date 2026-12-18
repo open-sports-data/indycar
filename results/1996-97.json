@@ -8,70 +8,3221 @@
       "grand_prix": "True Value 200",
       "date": "1996-08-18",
       "winner": "Scott Sharp",
-      "team": "A. J. Foyt Enterprises"
+      "team": "A. J. Foyt Enterprises",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Scott Sharp",
+              "number": 1,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Buzz Calkins",
+              "number": 12,
+              "nationality": "US",
+              "team": "Bradley Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Michele Alboreto",
+              "number": 33,
+              "nationality": "IT",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Mike Groff",
+              "number": 10,
+              "nationality": "US",
+              "team": "Byrd-Cunningham Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Davey Hamilton",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Roberto Guerrero",
+              "number": 21,
+              "nationality": "CO",
+              "team": "Pagan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Marco Greco",
+              "number": 40,
+              "nationality": "BR",
+              "team": "Arizona Motorsports Sinden Racing Services",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Stéphan Grégoire",
+              "number": 22,
+              "nationality": "FR",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Eliseo Salazar",
+              "number": 7,
+              "nationality": "CL",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "John Paul Jr.",
+              "number": 18,
+              "nationality": "US",
+              "team": "PDM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Tyce Carlson",
+              "number": 28,
+              "nationality": "US",
+              "team": "PDM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Tony Stewart",
+              "number": 2,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Arie Luyendyk",
+              "number": 5,
+              "nationality": "NL",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Richie Hearn",
+              "number": 4,
+              "nationality": "US",
+              "team": "Della Penna Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Team Cheever",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Stan Wattles",
+              "number": 30,
+              "nationality": "US",
+              "team": "McCormack Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "David Kudrave",
+              "number": 15,
+              "nationality": "US",
+              "team": "Tempero/Giuffre Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Brad Murphey",
+              "number": 9,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Buddy Lazier",
+              "number": 91,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Mark Dismore",
+              "number": 3,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Joe Gosek",
+              "number": 96,
+              "nationality": "US",
+              "team": "ABF Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Robbie Buhl",
+              "number": 54,
+              "nationality": "US",
+              "team": "Beck Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Jim Guthrie",
+              "number": 27,
+              "nationality": "US",
+              "team": "Blueprint Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 2,
       "grand_prix": "1996 Las Vegas 500K",
       "date": "1996-09-15",
       "winner": "Richie Hearn",
-      "team": "Della Penna Motorsports"
+      "team": "Della Penna Motorsports",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Richie Hearn",
+              "number": 4,
+              "nationality": "US",
+              "team": "Della Penna Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Michel Jourdain Jr.",
+              "number": 22,
+              "nationality": "MX",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Mike Groff",
+              "number": 10,
+              "nationality": "US",
+              "team": "Byrd-Cunningham Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Guerrero",
+              "number": 21,
+              "nationality": "CO",
+              "team": "Pagan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Michele Alboreto",
+              "number": 33,
+              "nationality": "IT",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Buzz Calkins",
+              "number": 12,
+              "nationality": "US",
+              "team": "Bradley Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Eliseo Salazar",
+              "number": 7,
+              "nationality": "CL",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Robbie Buhl",
+              "number": 54,
+              "nationality": "US",
+              "team": "Beck Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Marco Greco",
+              "number": 40,
+              "nationality": "BR",
+              "team": "Arizona Motorsports Sinden Racing Services",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Affonso Giaffone",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Davey Hamilton",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Johnny O'Connell",
+              "number": 6,
+              "nationality": "US",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Jim Guthrie",
+              "number": 27,
+              "nationality": "US",
+              "team": "Blueprint Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Robby Gordon",
+              "number": 50,
+              "nationality": "US",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "John Paul Jr.",
+              "number": 18,
+              "nationality": "US",
+              "team": "PDM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Scott Sharp",
+              "number": 1,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Mark Dismore",
+              "number": 3,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Stan Wattles",
+              "number": 30,
+              "nationality": "US",
+              "team": "McCormack Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Juan Carlos Carbonell",
+              "number": 15,
+              "nationality": "CL",
+              "team": "Tempero/Giuffre Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Arie Luyendyk",
+              "number": 5,
+              "nationality": "NL",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Tony Stewart",
+              "number": 2,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Johnny Unser",
+              "number": 64,
+              "nationality": "US",
+              "team": "Project Indy",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Tyce Carlson",
+              "number": 28,
+              "nationality": "US",
+              "team": "PDM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Buddy Lazier",
+              "number": 91,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Team Cheever",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Stéphan Grégoire",
+              "number": 8,
+              "nationality": "FR",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Brad Murphey",
+              "number": 9,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 28,
+              "driver": "Johnny Parsons",
+              "number": 16,
+              "nationality": "US",
+              "team": "Blueprint Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 3,
       "grand_prix": "Indy 200 at Walt Disney World",
       "date": "1997-01-25",
       "winner": "Eddie Cheever",
-      "team": "Team Cheever"
+      "team": "Team Cheever",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Team Cheever",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Mike Groff",
+              "number": 10,
+              "nationality": "US",
+              "team": "Byrd-Cunningham Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Scott Goodyear",
+              "number": 6,
+              "nationality": "CA",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Scott Sharp",
+              "number": 1,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Buddy Lazier",
+              "number": 91,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Jim Guthrie",
+              "number": 27,
+              "nationality": "US",
+              "team": "Blueprint Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Davey Hamilton",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Marco Greco",
+              "number": 22,
+              "nationality": "BR",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Fermín Vélez",
+              "number": 33,
+              "nationality": "ES",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Tony Stewart",
+              "number": 2,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 11,
+              "driver": "Buzz Calkins",
+              "number": 12,
+              "nationality": "US",
+              "team": "Bradley Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 12,
+              "driver": "Arie Luyendyk",
+              "number": 5,
+              "nationality": "NL",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Danny Ongais",
+              "number": 17,
+              "nationality": "US",
+              "team": "Chitwood Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Jeret Schroeder",
+              "number": 30,
+              "nationality": "US",
+              "team": "McCormack Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Dr. Jack Miller",
+              "number": 40,
+              "nationality": "US",
+              "team": "Arizona Motorsports Sinden Racing Services",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Jeff Ward",
+              "number": 4,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Roberto Guerrero",
+              "number": 21,
+              "nationality": "CO",
+              "team": "Pagan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "John Paul Jr.",
+              "number": 18,
+              "nationality": "US",
+              "team": "PDM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Stéphan Grégoire",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Chastain Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 4,
       "grand_prix": "Phoenix 200",
       "date": "1997-03-23",
       "winner": "Jim Guthrie",
-      "team": "Blueprint Racing"
+      "team": "Blueprint Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Jim Guthrie",
+              "number": 27,
+              "nationality": "US",
+              "team": "Blueprint Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Tony Stewart",
+              "number": 2,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Davey Hamilton",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Marco Greco",
+              "number": 22,
+              "nationality": "BR",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Stéphan Grégoire",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Chastain Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Mike Groff",
+              "number": 10,
+              "nationality": "US",
+              "team": "Byrd-Cunningham Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Roberto Guerrero",
+              "number": 21,
+              "nationality": "CO",
+              "team": "Pagan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Buzz Calkins",
+              "number": 12,
+              "nationality": "US",
+              "team": "Bradley Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "John Paul Jr.",
+              "number": 18,
+              "nationality": "US",
+              "team": "PDM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Sam Schmidt",
+              "number": 16,
+              "nationality": "US",
+              "team": "Blueprint Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 11,
+              "driver": "Kenny Bräck",
+              "number": 4,
+              "nationality": "SE",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 12,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Team Cheever",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Affonso Giaffone",
+              "number": 17,
+              "nationality": "BR",
+              "team": "Chitwood Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Fermín Vélez",
+              "number": 33,
+              "nationality": "ES",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Billy Roe",
+              "number": 50,
+              "nationality": "US",
+              "team": "EuroInternational",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Scott Sharp",
+              "number": 1,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Scott Goodyear",
+              "number": 6,
+              "nationality": "CA",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Robbie Buhl",
+              "number": 3,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Jeret Schroeder",
+              "number": 30,
+              "nationality": "US",
+              "team": "McCormack Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Dr. Jack Miller",
+              "number": 40,
+              "nationality": "US",
+              "team": "Arizona Motorsports Sinden Racing Services",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Buddy Lazier",
+              "number": 91,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Arie Luyendyk",
+              "number": 5,
+              "nationality": "NL",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 5,
       "grand_prix": "81st Indianapolis 500",
       "date": "1997-05-26",
       "winner": "Arie Luyendyk",
-      "team": "Treadway Racing"
+      "team": "Treadway Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Arie Luyendyk",
+              "number": 5,
+              "nationality": "NL",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Scott Goodyear",
+              "number": 6,
+              "nationality": "CA",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Jeff Ward",
+              "number": 52,
+              "nationality": "US",
+              "team": "Team Cheever",
+              "team_nationality": null,
+              "laps": 200,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Buddy Lazier",
+              "number": 91,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Tony Stewart",
+              "number": 2,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "laps": 200,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Davey Hamilton",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "laps": 199,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Billy Boat",
+              "number": 11,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "laps": 199,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Robbie Buhl",
+              "number": 3,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "laps": 199,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Robbie Groff",
+              "number": 30,
+              "nationality": "US",
+              "team": "McCormack Motorsports",
+              "team_nationality": null,
+              "laps": 197,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Fermín Vélez",
+              "number": 33,
+              "nationality": "ES",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "laps": 195,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Buzz Calkins",
+              "number": 12,
+              "nationality": "US",
+              "team": "Bradley Motorsports",
+              "team_nationality": null,
+              "laps": 188,
+              "points": null,
+              "status": "Half shaft"
+            },
+            {
+              "pos": 12,
+              "driver": "Mike Groff",
+              "number": 10,
+              "nationality": "US",
+              "team": "Byrd-Cunningham Racing",
+              "team_nationality": null,
+              "laps": 188,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Lyn St. James",
+              "number": 90,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "laps": 186,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 14,
+              "driver": "Steve Kinser",
+              "number": 44,
+              "nationality": "US",
+              "team": "Sinden Racing Services",
+              "team_nationality": null,
+              "laps": 185,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 15,
+              "driver": "Dennis Vitolo",
+              "number": 54,
+              "nationality": "US",
+              "team": "Beck Motorsports",
+              "team_nationality": null,
+              "laps": 173,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Marco Greco",
+              "number": 22,
+              "nationality": "BR",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "laps": 166,
+              "points": null,
+              "status": "Gearbox"
+            },
+            {
+              "pos": 17,
+              "driver": "Vincenzo Sospiri",
+              "number": 8,
+              "nationality": "IT",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "laps": 163,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Johnny Unser",
+              "number": 9,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "laps": 158,
+              "points": null,
+              "status": "Oil pressure"
+            },
+            {
+              "pos": 19,
+              "driver": "Tyce Carlson",
+              "number": 18,
+              "nationality": "US",
+              "team": "PDM Racing",
+              "team_nationality": null,
+              "laps": 156,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 20,
+              "driver": "Jack Miller",
+              "number": null,
+              "nationality": "US",
+              "team": "Arizona Motorsports",
+              "team_nationality": null,
+              "laps": 131,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 21,
+              "driver": "Paul Durant",
+              "number": 1,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "laps": 111,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 22,
+              "driver": "Billy Roe",
+              "number": 50,
+              "nationality": "US",
+              "team": "EuroInternational",
+              "team_nationality": null,
+              "laps": 110,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 23,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Team Cheever",
+              "team_nationality": null,
+              "laps": 84,
+              "points": null,
+              "status": "Timing chain"
+            },
+            {
+              "pos": 24,
+              "driver": "Eliseo Salazar",
+              "number": 7,
+              "nationality": "CL",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "laps": 70,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 25,
+              "driver": "Greg Ray",
+              "number": 97,
+              "nationality": "US",
+              "team": "Knapp Motorsports",
+              "team_nationality": null,
+              "laps": 48,
+              "points": null,
+              "status": "Water pump"
+            },
+            {
+              "pos": 26,
+              "driver": "Jim Guthrie",
+              "number": 27,
+              "nationality": "US",
+              "team": "Blueprint Racing",
+              "team_nationality": null,
+              "laps": 43,
+              "points": null,
+              "status": "Engine"
+            },
+            {
+              "pos": 27,
+              "driver": "Roberto Guerrero",
+              "number": 21,
+              "nationality": "CO",
+              "team": "Pagan Racing",
+              "team_nationality": null,
+              "laps": 25,
+              "points": null,
+              "status": "Steering"
+            },
+            {
+              "pos": 28,
+              "driver": "Mark Dismore",
+              "number": 28,
+              "nationality": "US",
+              "team": "Kelley Racing - PDM",
+              "team_nationality": null,
+              "laps": 24,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 29,
+              "driver": "Robby Gordon",
+              "number": 42,
+              "nationality": "US",
+              "team": "Team SABCO",
+              "team_nationality": null,
+              "laps": 19,
+              "points": null,
+              "status": "Fire"
+            },
+            {
+              "pos": 30,
+              "driver": "Claude Bourbonnais",
+              "number": 72,
+              "nationality": "CA",
+              "team": "Blueprint Racing",
+              "team_nationality": null,
+              "laps": 9,
+              "points": null,
+              "status": "Engine"
+            },
+            {
+              "pos": 31,
+              "driver": "Stéphan Grégoire",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Chastain Motorsports",
+              "team_nationality": null,
+              "laps": 0,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 32,
+              "driver": "Affonso Giaffone",
+              "number": 17,
+              "nationality": "BR",
+              "team": "Chitwood Motorsports",
+              "team_nationality": null,
+              "laps": 0,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 33,
+              "driver": "Kenny Bräck",
+              "number": 4,
+              "nationality": "SE",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "laps": 0,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 34,
+              "driver": "Sam Schmidt",
+              "number": 16,
+              "nationality": "US",
+              "team": "Blueprint Racing",
+              "team_nationality": null,
+              "laps": 0,
+              "points": null,
+              "status": "Engine"
+            },
+            {
+              "pos": 35,
+              "driver": "Alessandro Zampedri",
+              "number": 34,
+              "nationality": "IT",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "laps": 0,
+              "points": null,
+              "status": "Oil leak"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 6,
       "grand_prix": "True Value 500",
       "date": "1997-06-07",
       "winner": "Arie Luyendyk",
-      "team": "Treadway Racing"
+      "team": "Treadway Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Arie Luyendyk",
+              "number": 5,
+              "nationality": "NL",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Billy Boat",
+              "number": 1,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Davey Hamilton",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Scott Goodyear",
+              "number": 6,
+              "nationality": "CA",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Tony Stewart",
+              "number": 2,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 6,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Team Cheever",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Eliseo Salazar",
+              "number": 7,
+              "nationality": "CL",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Greg Ray",
+              "number": 97,
+              "nationality": "US",
+              "team": "Knapp Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Vincenzo Sospiri",
+              "number": 8,
+              "nationality": "IT",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Johnny Unser",
+              "number": 10,
+              "nationality": "US",
+              "team": "Byrd-Cunningham Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Mark Dismore",
+              "number": 28,
+              "nationality": "US",
+              "team": "Kelley Racing – PDM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Alessandro Zampedri",
+              "number": 34,
+              "nationality": "IT",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Roberto Guerrero",
+              "number": 21,
+              "nationality": "CO",
+              "team": "Pagan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Tyce Carlson",
+              "number": 18,
+              "nationality": "US",
+              "team": "PDM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Robbie Groff",
+              "number": 30,
+              "nationality": "US",
+              "team": "McCormack Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Robbie Buhl",
+              "number": 3,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Buddy Lazier",
+              "number": 91,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Kenny Bräck",
+              "number": 4,
+              "nationality": "SE",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Buzz Calkins",
+              "number": 12,
+              "nationality": "US",
+              "team": "Bradley Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Affonso Giaffone",
+              "number": 17,
+              "nationality": "BR",
+              "team": "Chitwood Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Jim Guthrie",
+              "number": 27,
+              "nationality": "US",
+              "team": "Blueprint Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Allen May",
+              "number": 44,
+              "nationality": "US",
+              "team": "Arizona Motorsports Sinden Racing Services",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Sam Schmidt",
+              "number": 16,
+              "nationality": "US",
+              "team": "Blueprint Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Dr. Jack Miller",
+              "number": 40,
+              "nationality": "US",
+              "team": "Arizona Motorsports Sinden Racing Services",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Fermín Vélez",
+              "number": 33,
+              "nationality": "ES",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Marco Greco",
+              "number": 22,
+              "nationality": "BR",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 7,
       "grand_prix": "Samsonite 200",
       "date": "1997-06-29",
       "winner": "Tony Stewart",
-      "team": "Team Menard"
+      "team": "Team Menard",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tony Stewart",
+              "number": 2,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Stéphan Grégoire",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Chastain Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Davey Hamilton",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Team Cheever",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Buzz Calkins",
+              "number": 12,
+              "nationality": "US",
+              "team": "Bradley Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Vincenzo Sospiri",
+              "number": 22,
+              "nationality": "IT",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Scott Goodyear",
+              "number": 6,
+              "nationality": "CA",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Buddy Lazier",
+              "number": 91,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Affonso Giaffone",
+              "number": 17,
+              "nationality": "BR",
+              "team": "Chitwood Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Robbie Groff",
+              "number": 30,
+              "nationality": "US",
+              "team": "McCormack Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 11,
+              "driver": "Mark Dismore",
+              "number": 28,
+              "nationality": "US",
+              "team": "Kelley Racing – PDM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Eliseo Salazar",
+              "number": 7,
+              "nationality": "CL",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Marco Greco",
+              "number": 70,
+              "nationality": "BR",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Kenny Bräck",
+              "number": 4,
+              "nationality": "SE",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Arie Luyendyk",
+              "number": 5,
+              "nationality": "NL",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Dr. Jack Miller",
+              "number": 40,
+              "nationality": "US",
+              "team": "Arizona Motorsports Sinden Racing Services",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Greg Ray",
+              "number": 97,
+              "nationality": "US",
+              "team": "Knapp Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Roberto Guerrero",
+              "number": 21,
+              "nationality": "CO",
+              "team": "Pagan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Billy Boat",
+              "number": 18,
+              "nationality": "US",
+              "team": "PDM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Jimmy Kite",
+              "number": 33,
+              "nationality": "US",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Johnny Unser",
+              "number": 10,
+              "nationality": "US",
+              "team": "Byrd-Cunningham Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 22,
+              "driver": "Scott Sharp",
+              "number": 1,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 8,
       "grand_prix": "VisionAire 500",
       "date": "1997-07-27",
       "winner": "Buddy Lazier",
-      "team": "Hemelgarn Racing"
+      "team": "Hemelgarn Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Buddy Lazier",
+              "number": 91,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Billy Boat",
+              "number": 1,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Scott Goodyear",
+              "number": 6,
+              "nationality": "CA",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Affonso Giaffone",
+              "number": 17,
+              "nationality": "BR",
+              "team": "Chitwood Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Kenny Bräck",
+              "number": 4,
+              "nationality": "SE",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Team Cheever",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Tony Stewart",
+              "number": 2,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Stéphan Grégoire",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Chastain Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Marco Greco",
+              "number": 70,
+              "nationality": "BR",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Eliseo Salazar",
+              "number": 7,
+              "nationality": "CL",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "John Paul Jr.",
+              "number": 18,
+              "nationality": "US",
+              "team": "PDM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Jim Guthrie",
+              "number": 27,
+              "nationality": "US",
+              "team": "Blueprint Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Robbie Groff",
+              "number": 30,
+              "nationality": "US",
+              "team": "McCormack Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Mike Groff",
+              "number": 10,
+              "nationality": "US",
+              "team": "Byrd-Cunningham Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Jimmy Kite",
+              "number": 33,
+              "nationality": "US",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Davey Hamilton",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Roberto Guerrero",
+              "number": 21,
+              "nationality": "CO",
+              "team": "Pagan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Sam Schmidt",
+              "number": 99,
+              "nationality": "US",
+              "team": "LP Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Mark Dismore",
+              "number": 28,
+              "nationality": "US",
+              "team": "Kelley Racing – PDM",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Vincenzo Sospiri",
+              "number": 22,
+              "nationality": "IT",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Arie Luyendyk",
+              "number": 5,
+              "nationality": "NL",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Greg Ray",
+              "number": 97,
+              "nationality": "US",
+              "team": "Knapp Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Dr. Jack Miller",
+              "number": 40,
+              "nationality": "US",
+              "team": "Arizona Motorsports Sinden Racing Services",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 9,
       "grand_prix": "Pennzoil 200",
       "date": "1997-08-17",
       "winner": "Robbie Buhl",
-      "team": "Team Menard"
+      "team": "Team Menard",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Robbie Buhl",
+              "number": 3,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Vincenzo Sospiri",
+              "number": 22,
+              "nationality": "IT",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Arie Luyendyk",
+              "number": 5,
+              "nationality": "NL",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Eliseo Salazar",
+              "number": 7,
+              "nationality": "CL",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Kenny Bräck",
+              "number": 4,
+              "nationality": "SE",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Roberto Guerrero",
+              "number": 21,
+              "nationality": "CO",
+              "team": "Pagan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "John Paul Jr.",
+              "number": 18,
+              "nationality": "US",
+              "team": "PDM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Billy Boat",
+              "number": 1,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Team Cheever",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 10,
+              "driver": "Robbie Groff",
+              "number": 30,
+              "nationality": "US",
+              "team": "McCormack Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Mark Dismore",
+              "number": 28,
+              "nationality": "US",
+              "team": "Kelley Racing – PDM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Buddy Lazier",
+              "number": 91,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Johnny Unser",
+              "number": 10,
+              "nationality": "US",
+              "team": "Byrd-Cunningham Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Tony Stewart",
+              "number": 2,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Stéphan Grégoire",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Chastain Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Scott Goodyear",
+              "number": 6,
+              "nationality": "CA",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Davey Hamilton",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Affonso Giaffone",
+              "number": 17,
+              "nationality": "BR",
+              "team": "Chitwood Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Dr. Jack Miller",
+              "number": 40,
+              "nationality": "US",
+              "team": "Arizona Motorsports Sinden Racing Services",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Marco Greco",
+              "number": 70,
+              "nationality": "BR",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Buzz Calkins",
+              "number": 12,
+              "nationality": "US",
+              "team": "Bradley Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Sam Schmidt",
+              "number": 99,
+              "nationality": "US",
+              "team": "LP Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Jimmy Kite",
+              "number": 33,
+              "nationality": "US",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Jim Guthrie",
+              "number": 27,
+              "nationality": "US",
+              "team": "Blueprint Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 10,
       "grand_prix": "1997 Las Vegas 500K",
       "date": "1997-10-11",
       "winner": "Eliseo Salazar",
-      "team": "Team Scandia"
+      "team": "Team Scandia",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Eliseo Salazar",
+              "number": 7,
+              "nationality": "CL",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Scott Goodyear",
+              "number": 6,
+              "nationality": "CA",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Robbie Buhl",
+              "number": 3,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Jim Guthrie",
+              "number": 27,
+              "nationality": "US",
+              "team": "Blueprint Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Mark Dismore",
+              "number": 28,
+              "nationality": "US",
+              "team": "Kelley Racing – PDM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Jimmy Kite",
+              "number": 33,
+              "nationality": "US",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Davey Hamilton",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Stan Wattles",
+              "number": 19,
+              "nationality": "US",
+              "team": "Metro Racing Systems",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Stéphan Grégoire",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Chastain Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Marco Greco",
+              "number": 70,
+              "nationality": "BR",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Tony Stewart",
+              "number": 2,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "John Paul Jr.",
+              "number": 18,
+              "nationality": "US",
+              "team": "PDM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Billy Roe",
+              "number": 24,
+              "nationality": "US",
+              "team": "Roe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Roberto Guerrero",
+              "number": 21,
+              "nationality": "CO",
+              "team": "Pagan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Affonso Giaffone",
+              "number": 17,
+              "nationality": "BR",
+              "team": "Chitwood Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Mike Shank",
+              "number": 23,
+              "nationality": "US",
+              "team": "Nienhouse Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Jeff Ward",
+              "number": 35,
+              "nationality": "US",
+              "team": "ISM Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Robbie Groff",
+              "number": 30,
+              "nationality": "US",
+              "team": "McCormack Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Johnny Unser",
+              "number": 9,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "Kenny Bräck",
+              "number": 4,
+              "nationality": "SE",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Team Cheever",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 22,
+              "driver": "Vincenzo Sospiri",
+              "number": 22,
+              "nationality": "IT",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Billy Boat",
+              "number": 1,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Tyce Carlson",
+              "number": 95,
+              "nationality": "US",
+              "team": "IZ Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Arie Luyendyk",
+              "number": 5,
+              "nationality": "NL",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Paul Durant",
+              "number": 10,
+              "nationality": "US",
+              "team": "Byrd-Cunningham Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Sam Schmidt",
+              "number": 99,
+              "nationality": "US",
+              "team": "LP Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 28,
+              "driver": "Buzz Calkins",
+              "number": 12,
+              "nationality": "US",
+              "team": "Bradley Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 29,
+              "driver": "Dr. Jack Miller",
+              "number": 40,
+              "nationality": "US",
+              "team": "Arizona Motorsports Sinden Racing Services",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 30,
+              "driver": "Greg Ray",
+              "number": 97,
+              "nationality": "US",
+              "team": "Knapp Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 31,
+              "driver": "Buddy Lazier",
+              "number": 91,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Tony Stewart",
+              "number": 2,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "points": 278,
+              "champion": true
+            },
+            {
+              "pos": 2,
+              "driver": "Davey Hamilton",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": 272,
+              "champion": false
+            },
+            {
+              "pos": 3,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Team Cheever",
+              "team_nationality": null,
+              "points": 230,
+              "champion": false
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Greco",
+              "number": 70,
+              "nationality": "BR",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": 230,
+              "champion": false
+            },
+            {
+              "pos": 5,
+              "driver": "Scott Goodyear",
+              "number": 6,
+              "nationality": "CA",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": 226,
+              "champion": false
+            },
+            {
+              "pos": 6,
+              "driver": "Arie Luyendyk",
+              "number": 5,
+              "nationality": "NL",
+              "team": "Treadway Racing",
+              "team_nationality": null,
+              "points": 223,
+              "champion": false
+            },
+            {
+              "pos": 7,
+              "driver": "Roberto Guerrero",
+              "number": 21,
+              "nationality": "CO",
+              "team": "Pagan Racing",
+              "team_nationality": null,
+              "points": 221,
+              "champion": false
+            },
+            {
+              "pos": 8,
+              "driver": "Buddy Lazier",
+              "number": 91,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": 209,
+              "champion": false
+            },
+            {
+              "pos": 9,
+              "driver": "Eliseo Salazar",
+              "number": 7,
+              "nationality": "CL",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": 208,
+              "champion": false
+            },
+            {
+              "pos": 10,
+              "driver": "Buzz Calkins",
+              "number": 12,
+              "nationality": "US",
+              "team": "Bradley Motorsports",
+              "team_nationality": null,
+              "points": 204,
+              "champion": false
+            },
+            {
+              "pos": 11,
+              "driver": "Stéphan Grégoire",
+              "number": 77,
+              "nationality": "FR",
+              "team": "Chastain Motorsports",
+              "team_nationality": null,
+              "points": 192,
+              "champion": false
+            },
+            {
+              "pos": 12,
+              "driver": "Jim Guthrie",
+              "number": 27,
+              "nationality": "US",
+              "team": "Blueprint Racing",
+              "team_nationality": null,
+              "points": 186,
+              "champion": false
+            },
+            {
+              "pos": 13,
+              "driver": "Robbie Buhl",
+              "number": 3,
+              "nationality": "US",
+              "team": "Team Menard",
+              "team_nationality": null,
+              "points": 170,
+              "champion": false
+            },
+            {
+              "pos": 14,
+              "driver": "Mike Groff",
+              "number": 10,
+              "nationality": "US",
+              "team": "Byrd-Cunningham Racing",
+              "team_nationality": null,
+              "points": 169,
+              "champion": false
+            },
+            {
+              "pos": 15,
+              "driver": "John Paul Jr.",
+              "number": 18,
+              "nationality": "US",
+              "team": "PDM Racing",
+              "team_nationality": null,
+              "points": 163,
+              "champion": false
+            },
+            {
+              "pos": 16,
+              "driver": "Affonso Giaffone",
+              "number": 17,
+              "nationality": "BR",
+              "team": "Chitwood Motorsports",
+              "team_nationality": null,
+              "points": 159,
+              "champion": false
+            },
+            {
+              "pos": 17,
+              "driver": "Mark Dismore",
+              "number": 28,
+              "nationality": "US",
+              "team": "Kelley Racing – PDM",
+              "team_nationality": null,
+              "points": 158,
+              "champion": false
+            },
+            {
+              "pos": 18,
+              "driver": "Billy Boat",
+              "number": 1,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": 151,
+              "champion": false
+            },
+            {
+              "pos": 19,
+              "driver": "Kenny Bräck",
+              "number": 4,
+              "nationality": "SE",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": 139,
+              "champion": false
+            },
+            {
+              "pos": 20,
+              "driver": "Robbie Groff",
+              "number": 30,
+              "nationality": "US",
+              "team": "McCormack Motorsports",
+              "team_nationality": null,
+              "points": 135,
+              "champion": false
+            },
+            {
+              "pos": 21,
+              "driver": "Vincenzo Sospiri",
+              "number": 22,
+              "nationality": "IT",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": 134,
+              "champion": false
+            },
+            {
+              "pos": 22,
+              "driver": "Scott Sharp",
+              "number": 1,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": 119,
+              "champion": false
+            },
+            {
+              "pos": 23,
+              "driver": "Dr. Jack Miller",
+              "number": 40,
+              "nationality": "US",
+              "team": "Arizona Motorsports Sinden Racing Services",
+              "team_nationality": null,
+              "points": 114,
+              "champion": false
+            },
+            {
+              "pos": 24,
+              "driver": "Johnny Unser",
+              "number": 9,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": 107,
+              "champion": false
+            },
+            {
+              "pos": 25,
+              "driver": "Tyce Carlson",
+              "number": 95,
+              "nationality": "US",
+              "team": "IZ Racing",
+              "team_nationality": null,
+              "points": 84,
+              "champion": false
+            },
+            {
+              "pos": 26,
+              "driver": "Fermín Vélez",
+              "number": 33,
+              "nationality": "ES",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": 82,
+              "champion": false
+            },
+            {
+              "pos": 27,
+              "driver": "Jimmy Kite",
+              "number": 33,
+              "nationality": "US",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": 76,
+              "champion": false
+            },
+            {
+              "pos": 27,
+              "driver": "Sam Schmidt",
+              "number": 99,
+              "nationality": "US",
+              "team": "LP Racing",
+              "team_nationality": null,
+              "points": 76,
+              "champion": false
+            },
+            {
+              "pos": 29,
+              "driver": "Greg Ray",
+              "number": 97,
+              "nationality": "US",
+              "team": "Knapp Motorsports",
+              "team_nationality": null,
+              "points": 73,
+              "champion": false
+            },
+            {
+              "pos": 30,
+              "driver": "Jeff Ward",
+              "number": 35,
+              "nationality": "US",
+              "team": "ISM Racing",
+              "team_nationality": null,
+              "points": 69,
+              "champion": false
+            },
+            {
+              "pos": 31,
+              "driver": "Stan Wattles",
+              "number": 19,
+              "nationality": "US",
+              "team": "Metro Racing Systems",
+              "team_nationality": null,
+              "points": 63,
+              "champion": false
+            },
+            {
+              "pos": 32,
+              "driver": "Michele Alboreto",
+              "number": 33,
+              "nationality": "IT",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": 62,
+              "champion": false
+            },
+            {
+              "pos": 33,
+              "driver": "Richie Hearn",
+              "number": 4,
+              "nationality": "US",
+              "team": "Della Penna Motorsports",
+              "team_nationality": null,
+              "points": 59,
+              "champion": false
+            },
+            {
+              "pos": 34,
+              "driver": "Billy Roe",
+              "number": 24,
+              "nationality": "US",
+              "team": "Roe Racing",
+              "team_nationality": null,
+              "points": 55,
+              "champion": false
+            },
+            {
+              "pos": 35,
+              "driver": "Jeret Schroeder",
+              "number": 30,
+              "nationality": "US",
+              "team": "McCormack Motorsports",
+              "team_nationality": null,
+              "points": 37,
+              "champion": false
+            },
+            {
+              "pos": 36,
+              "driver": "Michel Jourdain Jr.",
+              "number": 22,
+              "nationality": "MX",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": 33,
+              "champion": false
+            },
+            {
+              "pos": 37,
+              "driver": "Robby Gordon",
+              "number": 42,
+              "nationality": "US",
+              "team": "Team SABCO",
+              "team_nationality": null,
+              "points": 27,
+              "champion": false
+            },
+            {
+              "pos": 38,
+              "driver": "Brad Murphey",
+              "number": 9,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": 25,
+              "champion": false
+            },
+            {
+              "pos": 39,
+              "driver": "Alessandro Zampedri",
+              "number": 34,
+              "nationality": "IT",
+              "team": "Team Scandia",
+              "team_nationality": null,
+              "points": 24,
+              "champion": false
+            },
+            {
+              "pos": 40,
+              "driver": "Johnny O'Connell",
+              "number": 1,
+              "nationality": "US",
+              "team": "A. J. Foyt Enterprises",
+              "team_nationality": null,
+              "points": 23,
+              "champion": false
+            },
+            {
+              "pos": 40,
+              "driver": "Paul Durant",
+              "number": 10,
+              "nationality": "US",
+              "team": "Byrd-Cunningham Racing",
+              "team_nationality": null,
+              "points": 23,
+              "champion": false
+            },
+            {
+              "pos": 42,
+              "driver": "Danny Ongais",
+              "number": 17,
+              "nationality": "US",
+              "team": "Chitwood Motorsports",
+              "team_nationality": null,
+              "points": 22,
+              "champion": false
+            },
+            {
+              "pos": 42,
+              "driver": "Lyn St. James",
+              "number": 90,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": 22,
+              "champion": false
+            },
+            {
+              "pos": 44,
+              "driver": "Steve Kinser",
+              "number": 44,
+              "nationality": "US",
+              "team": "Arizona Motorsports Sinden Racing Services",
+              "team_nationality": null,
+              "points": 21,
+              "champion": false
+            },
+            {
+              "pos": 45,
+              "driver": "Dennis Vitolo",
+              "number": 54,
+              "nationality": "US",
+              "team": "Beck Motorsports",
+              "team_nationality": null,
+              "points": 20,
+              "champion": false
+            },
+            {
+              "pos": 46,
+              "driver": "Mike Shank",
+              "number": 23,
+              "nationality": "US",
+              "team": "Nienhouse Motorsports",
+              "team_nationality": null,
+              "points": 19,
+              "champion": false
+            },
+            {
+              "pos": 47,
+              "driver": "David Kudrave",
+              "number": 15,
+              "nationality": "US",
+              "team": "Tempero/Giuffre Racing",
+              "team_nationality": null,
+              "points": 18,
+              "champion": false
+            },
+            {
+              "pos": 48,
+              "driver": "Juan Carlos Carbonell",
+              "number": 15,
+              "nationality": "CL",
+              "team": "Tempero/Giuffre Racing",
+              "team_nationality": null,
+              "points": 16,
+              "champion": false
+            },
+            {
+              "pos": 49,
+              "driver": "Joe Gosek",
+              "number": 96,
+              "nationality": "US",
+              "team": "ABF Motorsports",
+              "team_nationality": null,
+              "points": 14,
+              "champion": false
+            },
+            {
+              "pos": 50,
+              "driver": "Allen May",
+              "number": 44,
+              "nationality": "US",
+              "team": "Arizona Motorsports Sinden Racing Services",
+              "team_nationality": null,
+              "points": 13,
+              "champion": false
+            },
+            {
+              "pos": 51,
+              "driver": "Johnny Parsons",
+              "number": 16,
+              "nationality": "US",
+              "team": "Blueprint Racing",
+              "team_nationality": null,
+              "points": 7,
+              "champion": false
+            },
+            {
+              "pos": 52,
+              "driver": "Claude Bourbonnais",
+              "number": 72,
+              "nationality": "CA",
+              "team": "Blueprint Racing",
+              "team_nationality": null,
+              "points": 5,
+              "champion": false
+            }
+          ]
+        }
+      }
     }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/1996–97_Indy_Racing_League",
+    "https://en.wikipedia.org/wiki/1997_Indianapolis_500"
   ]
 }

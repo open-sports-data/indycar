@@ -8,98 +8,3371 @@
       "grand_prix": "Toyota Indy 300",
       "date": "2006-03-26",
       "winner": "Dan Wheldon",
-      "team": "Chip Ganassi Racing"
+      "team": "Chip Ganassi Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Dan Wheldon",
+              "number": 10,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Sam Hornish Jr.",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Dario Franchitti",
+              "number": 27,
+              "nationality": "GB",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Kosuke Matsuura",
+              "number": 55,
+              "nationality": "JP",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Scott Sharp",
+              "number": 8,
+              "nationality": "US",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Felipe Giaffone",
+              "number": 14,
+              "nationality": "BR",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Tomas Scheckter",
+              "number": 2,
+              "nationality": "ZA",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Cheever Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 12,
+              "driver": "P. J. Chesson",
+              "number": 91,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Bryan Herta",
+              "number": 7,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Buddy Lazier",
+              "number": 5,
+              "nationality": "US",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Vítor Meira",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 2,
       "grand_prix": "Honda Grand Prix of St. Petersburg",
       "date": "2006-04-02",
       "winner": "Hélio Castroneves",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Bryan Herta",
+              "number": 7,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Vítor Meira",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Danica Patrick",
+              "number": 16,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Kosuke Matsuura",
+              "number": 55,
+              "nationality": "JP",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Sam Hornish Jr.",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Felipe Giaffone",
+              "number": 14,
+              "nationality": "BR",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Scott Sharp",
+              "number": 8,
+              "nationality": "US",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Cheever Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Tomas Scheckter",
+              "number": 2,
+              "nationality": "ZA",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Buddy Rice",
+              "number": 15,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Buddy Lazier",
+              "number": 5,
+              "nationality": "US",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Dan Wheldon",
+              "number": 10,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "P. J. Chesson",
+              "number": 91,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Roberto Moreno",
+              "number": 20,
+              "nationality": "BR",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Dario Franchitti",
+              "number": 27,
+              "nationality": "GB",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 3,
       "grand_prix": "Indy Japan 300",
       "date": "2006-04-22",
       "winner": "Hélio Castroneves",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Dan Wheldon",
+              "number": 10,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Sam Hornish Jr.",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Buddy Rice",
+              "number": 15,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Bryan Herta",
+              "number": 7,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Kosuke Matsuura",
+              "number": 55,
+              "nationality": "JP",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Danica Patrick",
+              "number": 16,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Vítor Meira",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Dario Franchitti",
+              "number": 27,
+              "nationality": "GB",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Tomas Scheckter",
+              "number": 2,
+              "nationality": "ZA",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Buddy Lazier",
+              "number": 5,
+              "nationality": "US",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Felipe Giaffone",
+              "number": 14,
+              "nationality": "BR",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Scott Sharp",
+              "number": 8,
+              "nationality": "US",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "P. J. Chesson",
+              "number": 91,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Jeff Simmons",
+              "number": 17,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Tomáš Enge",
+              "number": 51,
+              "nationality": "CZ",
+              "team": "Cheever Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 4,
       "grand_prix": "Indianapolis 500",
       "date": "2006-05-28",
       "winner": "Sam Hornish Jr.",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sam Hornish Jr.",
+              "number": 6,
+              "nationality": "US",
+              "team": "Marlboro Team Penske",
+              "team_nationality": null,
+              "laps": 200,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Michael Andretti",
+              "number": 1,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Dan Wheldon",
+              "number": 10,
+              "nationality": "GB",
+              "team": "Target Chip Ganassi Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Target Chip Ganassi Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Dario Franchitti",
+              "number": 27,
+              "nationality": "GB",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Danica Patrick",
+              "number": 16,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Scott Sharp",
+              "number": 8,
+              "nationality": "US",
+              "team": "Delphi Fernández Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Vítor Meira",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "laps": 200,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "laps": 199,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Buddy Lazier",
+              "number": 5,
+              "nationality": "US",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "laps": 199,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Cheever Racing",
+              "team_nationality": null,
+              "laps": 198,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Max Papis",
+              "number": 52,
+              "nationality": "IT",
+              "team": "Cheever Racing",
+              "team_nationality": null,
+              "laps": 197,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Kosuke Matsuura",
+              "number": 55,
+              "nationality": "JP",
+              "team": "Super Aguri Fernández Racing",
+              "team_nationality": null,
+              "laps": 196,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Roger Yasukawa",
+              "number": 12,
+              "nationality": "US",
+              "team": "Playa Del Racing",
+              "team_nationality": null,
+              "laps": 194,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Jaques Lazier",
+              "number": 21,
+              "nationality": "US",
+              "team": "Playa Del Racing",
+              "team_nationality": null,
+              "laps": 193,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Airton Daré",
+              "number": 88,
+              "nationality": "BR",
+              "team": "Sam Schmidt Motorsports",
+              "team_nationality": null,
+              "laps": 193,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "P. J. Jones",
+              "number": 98,
+              "nationality": "US",
+              "team": "Team Leader Motorsports",
+              "team_nationality": null,
+              "laps": 189,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "Bryan Herta",
+              "number": 7,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "laps": 188,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 21,
+              "driver": "Felipe Giaffone",
+              "number": 14,
+              "nationality": "BR",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "laps": 177,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 22,
+              "driver": "Townsend Bell",
+              "number": 90,
+              "nationality": "US",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "laps": 161,
+              "points": null,
+              "status": "Suspension"
+            },
+            {
+              "pos": 23,
+              "driver": "Jeff Simmons",
+              "number": 17,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "laps": 152,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 24,
+              "driver": "Al Unser Jr.",
+              "number": 31,
+              "nationality": "US",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "laps": 145,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 25,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Marlboro Team Penske",
+              "team_nationality": null,
+              "laps": 109,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 26,
+              "driver": "Buddy Rice",
+              "number": 15,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "laps": 108,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 27,
+              "driver": "Tomas Scheckter",
+              "number": 2,
+              "nationality": "ZA",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "laps": 65,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 28,
+              "driver": "Arie Luyendyk Jr.",
+              "number": 61,
+              "nationality": "NL",
+              "team": "Luyendyk Racing",
+              "team_nationality": null,
+              "laps": 54,
+              "points": null,
+              "status": "Handling"
+            },
+            {
+              "pos": 29,
+              "driver": "Stéphan Grégoire",
+              "number": 97,
+              "nationality": "FR",
+              "team": "Team Leader Motorsports",
+              "team_nationality": null,
+              "laps": 49,
+              "points": null,
+              "status": "Handling"
+            },
+            {
+              "pos": 30,
+              "driver": "Larry Foyt",
+              "number": 41,
+              "nationality": "US",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "laps": 43,
+              "points": null,
+              "status": "Handling"
+            },
+            {
+              "pos": 31,
+              "driver": "Thiago Medeiros",
+              "number": 18,
+              "nationality": "BR",
+              "team": "PDM Racing",
+              "team_nationality": null,
+              "laps": 24,
+              "points": null,
+              "status": "Electrical"
+            },
+            {
+              "pos": 32,
+              "driver": "Jeff Bucknum",
+              "number": 14,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "laps": 1,
+              "points": null,
+              "status": "Accident"
+            },
+            {
+              "pos": 33,
+              "driver": "P. J. Chesson",
+              "number": 91,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "laps": 1,
+              "points": null,
+              "status": "Accident"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 5,
       "grand_prix": "Watkins Glen Indy Grand Prix",
       "date": "2006-06-04",
       "winner": "Scott Dixon",
-      "team": "Chip Ganassi Racing"
+      "team": "Chip Ganassi Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Vítor Meira",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Ryan Briscoe",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Buddy Rice",
+              "number": 15,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Felipe Giaffone",
+              "number": 14,
+              "nationality": "BR",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Danica Patrick",
+              "number": 16,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Scott Sharp",
+              "number": 8,
+              "nationality": "US",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Tomas Scheckter",
+              "number": 2,
+              "nationality": "ZA",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Sam Hornish Jr.",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Bryan Herta",
+              "number": 7,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Dario Franchitti",
+              "number": 27,
+              "nationality": "GB",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Dan Wheldon",
+              "number": 10,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Cheever Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Kosuke Matsuura",
+              "number": 55,
+              "nationality": "JP",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Jeff Simmons",
+              "number": 17,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 6,
       "grand_prix": "Bombardier Learjet 500",
       "date": "2006-06-10",
       "winner": "Hélio Castroneves",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Dan Wheldon",
+              "number": 10,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Sam Hornish Jr.",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Scott Sharp",
+              "number": 8,
+              "nationality": "US",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Vítor Meira",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Kosuke Matsuura",
+              "number": 55,
+              "nationality": "JP",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Tomas Scheckter",
+              "number": 2,
+              "nationality": "ZA",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Bryan Herta",
+              "number": 7,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Danica Patrick",
+              "number": 16,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Dario Franchitti",
+              "number": 27,
+              "nationality": "GB",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Jeff Simmons",
+              "number": 17,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Felipe Giaffone",
+              "number": 14,
+              "nationality": "BR",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Cheever Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Buddy Rice",
+              "number": 15,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Buddy Lazier",
+              "number": 5,
+              "nationality": "US",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 7,
       "grand_prix": "SunTrust Indy Challenge",
       "date": "2006-06-24",
       "winner": "Sam Hornish Jr.",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sam Hornish Jr.",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Vítor Meira",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Dario Franchitti",
+              "number": 27,
+              "nationality": "GB",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Scott Sharp",
+              "number": 8,
+              "nationality": "US",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Bryan Herta",
+              "number": 7,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Tomas Scheckter",
+              "number": 2,
+              "nationality": "ZA",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Dan Wheldon",
+              "number": 10,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Kosuke Matsuura",
+              "number": 55,
+              "nationality": "JP",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Buddy Rice",
+              "number": 15,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Cheever Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Danica Patrick",
+              "number": 16,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Buddy Lazier",
+              "number": 5,
+              "nationality": "US",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Felipe Giaffone",
+              "number": 14,
+              "nationality": "BR",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Jeff Simmons",
+              "number": 17,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 8,
       "grand_prix": "Kansas Lottery Indy 300",
       "date": "2006-07-02",
       "winner": "Sam Hornish Jr.",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sam Hornish Jr.",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Dan Wheldon",
+              "number": 10,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Vítor Meira",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Tomas Scheckter",
+              "number": 2,
+              "nationality": "ZA",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Kosuke Matsuura",
+              "number": 55,
+              "nationality": "JP",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Jeff Simmons",
+              "number": 17,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Danica Patrick",
+              "number": 16,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Dario Franchitti",
+              "number": 27,
+              "nationality": "GB",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Bryan Herta",
+              "number": 7,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Cheever Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Buddy Lazier",
+              "number": 5,
+              "nationality": "US",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Buddy Rice",
+              "number": 15,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Scott Sharp",
+              "number": 8,
+              "nationality": "US",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Felipe Giaffone",
+              "number": 14,
+              "nationality": "BR",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 9,
       "grand_prix": "Firestone Indy 200",
       "date": "2006-07-15",
       "winner": "Scott Dixon",
-      "team": "Chip Ganassi Racing"
+      "team": "Chip Ganassi Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Dan Wheldon",
+              "number": 10,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Vítor Meira",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Danica Patrick",
+              "number": 16,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Dario Franchitti",
+              "number": 27,
+              "nationality": "GB",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Jeff Simmons",
+              "number": 17,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Ryan Briscoe",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Bryan Herta",
+              "number": 7,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Kosuke Matsuura",
+              "number": 55,
+              "nationality": "JP",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Sam Hornish Jr.",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Tomas Scheckter",
+              "number": 2,
+              "nationality": "ZA",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Buddy Rice",
+              "number": 15,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Scott Sharp",
+              "number": 8,
+              "nationality": "US",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Jeff Bucknum",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 10,
       "grand_prix": "ABC Supply / A. J. Foyt Indy 225",
       "date": "2006-07-23",
       "winner": "Tony Kanaan",
-      "team": "Andretti Green Racing"
+      "team": "Andretti Green Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Sam Hornish Jr.",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Tomas Scheckter",
+              "number": 2,
+              "nationality": "ZA",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Danica Patrick",
+              "number": 16,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Dario Franchitti",
+              "number": 27,
+              "nationality": "GB",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Bryan Herta",
+              "number": 7,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Dan Wheldon",
+              "number": 10,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Jeff Simmons",
+              "number": 17,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Buddy Rice",
+              "number": 15,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Scott Sharp",
+              "number": 8,
+              "nationality": "US",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Jeff Bucknum",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Vítor Meira",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Kosuke Matsuura",
+              "number": 55,
+              "nationality": "JP",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Ryan Briscoe",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 11,
       "grand_prix": "Firestone Indy 400",
       "date": "2006-07-30",
       "winner": "Hélio Castroneves",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Vítor Meira",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Dan Wheldon",
+              "number": 10,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Tomas Scheckter",
+              "number": 2,
+              "nationality": "ZA",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Scott Sharp",
+              "number": 8,
+              "nationality": "US",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Kosuke Matsuura",
+              "number": 55,
+              "nationality": "JP",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Jeff Simmons",
+              "number": 17,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Bryan Herta",
+              "number": 7,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Dario Franchitti",
+              "number": 27,
+              "nationality": "GB",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Buddy Rice",
+              "number": 15,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Jeff Bucknum",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Buddy Lazier",
+              "number": 5,
+              "nationality": "US",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Danica Patrick",
+              "number": 16,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Marty Roth",
+              "number": 25,
+              "nationality": "CA",
+              "team": "Roth Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Sam Hornish Jr.",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 12,
       "grand_prix": "Meijer Indy 300",
       "date": "2006-08-13",
       "winner": "Sam Hornish Jr.",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sam Hornish Jr.",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Dan Wheldon",
+              "number": 10,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Vítor Meira",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Tomas Scheckter",
+              "number": 2,
+              "nationality": "ZA",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Danica Patrick",
+              "number": 16,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Dario Franchitti",
+              "number": 27,
+              "nationality": "GB",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Bryan Herta",
+              "number": 7,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Sarah Fisher",
+              "number": 5,
+              "nationality": "US",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Jeff Bucknum",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Jeff Simmons",
+              "number": 17,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Buddy Rice",
+              "number": 15,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Scott Sharp",
+              "number": 8,
+              "nationality": "US",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Marty Roth",
+              "number": 25,
+              "nationality": "CA",
+              "team": "Roth Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Kosuke Matsuura",
+              "number": 55,
+              "nationality": "JP",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 13,
       "grand_prix": "Indy Grand Prix of Sonoma",
       "date": "2006-08-27",
       "winner": "Marco Andretti",
-      "team": "Andretti Green Racing"
+      "team": "Andretti Green Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Dario Franchitti",
+              "number": 27,
+              "nationality": "GB",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Vítor Meira",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Dan Wheldon",
+              "number": 10,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Jeff Simmons",
+              "number": 17,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Danica Patrick",
+              "number": 16,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Sam Hornish Jr.",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Bryan Herta",
+              "number": 7,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Kosuke Matsuura",
+              "number": 55,
+              "nationality": "JP",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Scott Sharp",
+              "number": 8,
+              "nationality": "US",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Buddy Rice",
+              "number": 15,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Ryan Briscoe",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Tomas Scheckter",
+              "number": 2,
+              "nationality": "ZA",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Jeff Bucknum",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 14,
       "grand_prix": "Peak Antifreeze Indy 300",
       "date": "2006-09-10",
       "winner": "Dan Wheldon",
-      "team": "Chip Ganassi Racing"
+      "team": "Chip Ganassi Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Dan Wheldon",
+              "number": 10,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Sam Hornish Jr.",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Vítor Meira",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Jeff Simmons",
+              "number": 17,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Scott Sharp",
+              "number": 8,
+              "nationality": "US",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Tomas Scheckter",
+              "number": 2,
+              "nationality": "ZA",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Kosuke Matsuura",
+              "number": 55,
+              "nationality": "JP",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Danica Patrick",
+              "number": 16,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Buddy Rice",
+              "number": 15,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "A. J. Foyt IV",
+              "number": 27,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Bryan Herta",
+              "number": 7,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Sarah Fisher",
+              "number": 5,
+              "nationality": "US",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Jeff Bucknum",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Marty Roth",
+              "number": 25,
+              "nationality": "CA",
+              "team": "Roth Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Sam Hornish Jr.",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": 475,
+              "champion": true
+            },
+            {
+              "pos": 2,
+              "driver": "Dan Wheldon",
+              "number": 10,
+              "nationality": "GB",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": 475,
+              "champion": false
+            },
+            {
+              "pos": 3,
+              "driver": "Hélio Castroneves",
+              "number": 3,
+              "nationality": "BR",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": 473,
+              "champion": false
+            },
+            {
+              "pos": 4,
+              "driver": "Scott Dixon",
+              "number": 9,
+              "nationality": "NZ",
+              "team": "Chip Ganassi Racing",
+              "team_nationality": null,
+              "points": 460,
+              "champion": false
+            },
+            {
+              "pos": 5,
+              "driver": "Vítor Meira",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Panther Racing",
+              "team_nationality": null,
+              "points": 411,
+              "champion": false
+            },
+            {
+              "pos": 6,
+              "driver": "Tony Kanaan",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": 384,
+              "champion": false
+            },
+            {
+              "pos": 7,
+              "driver": "Marco Andretti",
+              "number": 26,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": 325,
+              "champion": false
+            },
+            {
+              "pos": 8,
+              "driver": "Dario Franchitti",
+              "number": 27,
+              "nationality": "GB",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": 311,
+              "champion": false
+            },
+            {
+              "pos": 9,
+              "driver": "Danica Patrick",
+              "number": 16,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": 302,
+              "champion": false
+            },
+            {
+              "pos": 10,
+              "driver": "Tomas Scheckter",
+              "number": 2,
+              "nationality": "ZA",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": 298,
+              "champion": false
+            },
+            {
+              "pos": 11,
+              "driver": "Bryan Herta",
+              "number": 7,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": 289,
+              "champion": false
+            },
+            {
+              "pos": 12,
+              "driver": "Scott Sharp",
+              "number": 8,
+              "nationality": "US",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": 287,
+              "champion": false
+            },
+            {
+              "pos": 13,
+              "driver": "Kosuke Matsuura",
+              "number": 55,
+              "nationality": "JP",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": 273,
+              "champion": false
+            },
+            {
+              "pos": 14,
+              "driver": "Ed Carpenter",
+              "number": 20,
+              "nationality": "US",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": 252,
+              "champion": false
+            },
+            {
+              "pos": 15,
+              "driver": "Buddy Rice",
+              "number": 15,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": 234,
+              "champion": false
+            },
+            {
+              "pos": 16,
+              "driver": "Jeff Simmons",
+              "number": 17,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": 217,
+              "champion": false
+            },
+            {
+              "pos": 17,
+              "driver": "Felipe Giaffone",
+              "number": 14,
+              "nationality": "BR",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "points": 142,
+              "champion": false
+            },
+            {
+              "pos": 18,
+              "driver": "Buddy Lazier",
+              "number": 5,
+              "nationality": "US",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": 122,
+              "champion": false
+            },
+            {
+              "pos": 19,
+              "driver": "Eddie Cheever",
+              "number": 51,
+              "nationality": "US",
+              "team": "Cheever Racing",
+              "team_nationality": null,
+              "points": 114,
+              "champion": false
+            },
+            {
+              "pos": 20,
+              "driver": "Jeff Bucknum",
+              "number": 14,
+              "nationality": "US",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "points": 97,
+              "champion": false
+            },
+            {
+              "pos": 21,
+              "driver": "Ryan Briscoe",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": 83,
+              "champion": false
+            },
+            {
+              "pos": 22,
+              "driver": "P. J. Chesson",
+              "number": 91,
+              "nationality": "US",
+              "team": "Hemelgarn Racing",
+              "team_nationality": null,
+              "points": 54,
+              "champion": false
+            },
+            {
+              "pos": 23,
+              "driver": "Marty Roth",
+              "number": 25,
+              "nationality": "CA",
+              "team": "Roth Racing",
+              "team_nationality": null,
+              "points": 36,
+              "champion": false
+            },
+            {
+              "pos": 24,
+              "driver": "Michael Andretti",
+              "number": 1,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": 35,
+              "champion": false
+            },
+            {
+              "pos": 25,
+              "driver": "Sarah Fisher",
+              "number": 5,
+              "nationality": "US",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": 32,
+              "champion": false
+            },
+            {
+              "pos": 26,
+              "driver": "A. J. Foyt IV",
+              "number": 27,
+              "nationality": "US",
+              "team": "Andretti Green Racing",
+              "team_nationality": null,
+              "points": 16,
+              "champion": false
+            },
+            {
+              "pos": 27,
+              "driver": "Max Papis",
+              "number": 52,
+              "nationality": "IT",
+              "team": "Cheever Racing",
+              "team_nationality": null,
+              "points": 16,
+              "champion": false
+            },
+            {
+              "pos": 28,
+              "driver": "Roger Yasukawa",
+              "number": 12,
+              "nationality": "US",
+              "team": "Playa del Racing",
+              "team_nationality": null,
+              "points": 14,
+              "champion": false
+            },
+            {
+              "pos": 29,
+              "driver": "Jaques Lazier",
+              "number": 21,
+              "nationality": "US",
+              "team": "Playa del Racing",
+              "team_nationality": null,
+              "points": 13,
+              "champion": false
+            },
+            {
+              "pos": 30,
+              "driver": "Roberto Moreno",
+              "number": 20,
+              "nationality": "BR",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": 12,
+              "champion": false
+            },
+            {
+              "pos": 31,
+              "driver": "Airton Daré",
+              "number": 88,
+              "nationality": "BR",
+              "team": "Sam Schmidt Motorsports",
+              "team_nationality": null,
+              "points": 12,
+              "champion": false
+            },
+            {
+              "pos": 32,
+              "driver": "Tomáš Enge",
+              "number": 51,
+              "nationality": "CZ",
+              "team": "Cheever Racing",
+              "team_nationality": null,
+              "points": 12,
+              "champion": false
+            },
+            {
+              "pos": 33,
+              "driver": "P. J. Jones",
+              "number": 98,
+              "nationality": "US",
+              "team": "Curb-Agajanian-Beck Motorsports",
+              "team_nationality": null,
+              "points": 12,
+              "champion": false
+            },
+            {
+              "pos": 34,
+              "driver": "Townsend Bell",
+              "number": 90,
+              "nationality": "US",
+              "team": "Vision Racing",
+              "team_nationality": null,
+              "points": 12,
+              "champion": false
+            },
+            {
+              "pos": 35,
+              "driver": "Al Unser Jr.",
+              "number": 31,
+              "nationality": "US",
+              "team": "Dreyer & Reinbold Racing",
+              "team_nationality": null,
+              "points": 12,
+              "champion": false
+            },
+            {
+              "pos": 36,
+              "driver": "Arie Luyendyk Jr.",
+              "number": 61,
+              "nationality": "NL",
+              "team": "Luyendyk Racing",
+              "team_nationality": null,
+              "points": 10,
+              "champion": false
+            },
+            {
+              "pos": 37,
+              "driver": "Stéphan Grégoire",
+              "number": 97,
+              "nationality": "FR",
+              "team": "Team Leader-Curb-Agajanian-Beck Motorsports",
+              "team_nationality": null,
+              "points": 10,
+              "champion": false
+            },
+            {
+              "pos": 38,
+              "driver": "Larry Foyt",
+              "number": 41,
+              "nationality": "US",
+              "team": "A. J. Foyt Racing",
+              "team_nationality": null,
+              "points": 10,
+              "champion": false
+            },
+            {
+              "pos": 39,
+              "driver": "Thiago Medeiros",
+              "number": 18,
+              "nationality": "BR",
+              "team": "PDM Racing",
+              "team_nationality": null,
+              "points": 10,
+              "champion": false
+            },
+            {
+              "pos": 40,
+              "driver": "Paul Dana",
+              "number": 17,
+              "nationality": "US",
+              "team": "Rahal Letterman Racing",
+              "team_nationality": null,
+              "points": 6,
+              "champion": false
+            }
+          ]
+        }
+      }
     }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/2006_IndyCar_Series",
+    "https://en.wikipedia.org/wiki/2006_Indianapolis_500"
   ]
 }

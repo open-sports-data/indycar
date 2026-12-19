@@ -8,126 +8,3929 @@
       "grand_prix": "Grand Prix of St. Petersburg",
       "date": "2003-02-23",
       "winner": "Paul Tracy",
-      "team": "Team Player's"
+      "team": "Team Player's",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Joël Camathias",
+              "number": 19,
+              "nationality": "CH",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Patrick Lemarié",
+              "number": 27,
+              "nationality": "FR",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Roberto González",
+              "number": 4,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 2,
       "grand_prix": "Tecate/Telmex Grand Prix",
       "date": "2003-03-23",
       "winner": "Paul Tracy",
-      "team": "Team Player's"
+      "team": "Team Player's",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Alex Yoong",
+              "number": 11,
+              "nationality": "MY",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Patrick Lemarié",
+              "number": 27,
+              "nationality": "FR",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Joël Camathias",
+              "number": 19,
+              "nationality": "CH",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 3,
       "grand_prix": "Toyota Grand Prix of Long Beach",
       "date": "2003-04-13",
       "winner": "Paul Tracy",
-      "team": "Team Player's"
+      "team": "Team Player's",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Patrick Lemarié",
+              "number": 27,
+              "nationality": "FR",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Joël Camathias",
+              "number": 19,
+              "nationality": "CH",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Alex Yoong",
+              "number": 11,
+              "nationality": "MY",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 4,
       "grand_prix": "London Champ Car Trophy",
       "date": "2003-05-05",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Patrick Lemarié",
+              "number": 27,
+              "nationality": "FR",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Joël Camathias",
+              "number": 19,
+              "nationality": "CH",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Alex Yoong",
+              "number": 11,
+              "nationality": "MY",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 5,
       "grand_prix": "German 500",
       "date": "2003-05-11",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Joël Camathias",
+              "number": 19,
+              "nationality": "CH",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Alex Yoong",
+              "number": 11,
+              "nationality": "MY",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Patrick Lemarié",
+              "number": 27,
+              "nationality": "FR",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 6,
       "grand_prix": "Milwaukee Mile Centennial 250",
       "date": "2003-05-31",
       "winner": "Michel Jourdain Jr.",
-      "team": "Team Rahal"
+      "team": "Team Rahal",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Gualter Salles",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Joël Camathias",
+              "number": 19,
+              "nationality": "CH",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Patrick Lemarié",
+              "number": 27,
+              "nationality": "FR",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 7,
       "grand_prix": "Grand Prix of Monterey",
       "date": "2003-06-15",
       "winner": "Patrick Carpentier",
-      "team": "Team Player's"
+      "team": "Team Player's",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Bryan Herta",
+              "number": 27,
+              "nationality": "US",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Joël Camathias",
+              "number": 19,
+              "nationality": "CH",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Geoff Boss",
+              "number": 11,
+              "nationality": "US",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 8,
       "grand_prix": "G.I. Joe's 200",
       "date": "2003-06-22",
       "winner": "Adrián Fernández",
-      "team": "Fernández Racing"
+      "team": "Fernández Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Geoff Boss",
+              "number": 11,
+              "nationality": "US",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Max Papis",
+              "number": 27,
+              "nationality": "IT",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Gualter Salles",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 9,
       "grand_prix": "Cleveland Grand Prix",
       "date": "2003-07-05",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Max Papis",
+              "number": 27,
+              "nationality": "IT",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Geoff Boss",
+              "number": 11,
+              "nationality": "US",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Gualter Salles",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 10,
       "grand_prix": "Molson Indy Toronto",
       "date": "2003-07-13",
       "winner": "Paul Tracy",
-      "team": "Team Player's"
+      "team": "Team Player's",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Geoff Boss",
+              "number": 11,
+              "nationality": "US",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Max Papis",
+              "number": 27,
+              "nationality": "IT",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Alex Sperafico",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 11,
       "grand_prix": "Molson Indy Vancouver",
       "date": "2003-07-27",
       "winner": "Paul Tracy",
-      "team": "Team Player's"
+      "team": "Team Player's",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Max Papis",
+              "number": 27,
+              "nationality": "IT",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Gualter Salles",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Geoff Boss",
+              "number": 11,
+              "nationality": "US",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 12,
       "grand_prix": "Mario Andretti Grand Prix at Road America",
       "date": "2003-08-03",
       "winner": "Bruno Junqueira",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Max Papis",
+              "number": 27,
+              "nationality": "IT",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Gualter Salles",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Geoff Boss",
+              "number": 11,
+              "nationality": "US",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 13,
       "grand_prix": "Champ Car Grand Prix of Mid-Ohio",
       "date": "2003-08-10",
       "winner": "Paul Tracy",
-      "team": "Team Player's"
+      "team": "Team Player's",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Max Papis",
+              "number": 27,
+              "nationality": "IT",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Geoff Boss",
+              "number": 11,
+              "nationality": "US",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Gualter Salles",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 14,
       "grand_prix": "Molson Indy Montreal",
       "date": "2003-08-24",
       "winner": "Michel Jourdain Jr.",
-      "team": "Team Rahal"
+      "team": "Team Rahal",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Max Papis",
+              "number": 27,
+              "nationality": "IT",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Gualter Salles",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Geoff Boss",
+              "number": 11,
+              "nationality": "US",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 15,
       "grand_prix": "Centrix Financial Grand Prix of Denver",
       "date": "2003-08-31",
       "winner": "Bruno Junqueira",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Geoff Boss",
+              "number": 11,
+              "nationality": "US",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Mika Salo",
+              "number": 27,
+              "nationality": "FI",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Gualter Salles",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 16,
       "grand_prix": "Grand Prix Americas",
       "date": "2003-09-28",
       "winner": "Mario Domínguez",
-      "team": "Herdez Competition"
+      "team": "Herdez Competition",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Mika Salo",
+              "number": 27,
+              "nationality": "FI",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Geoff Boss",
+              "number": 11,
+              "nationality": "US",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Alex Sperafico",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 17,
       "grand_prix": "Gran Premio Telmex-Gigante",
       "date": "2003-10-12",
       "winner": "Paul Tracy",
-      "team": "Team Player's"
+      "team": "Team Player's",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Mika Salo",
+              "number": 27,
+              "nationality": "FI",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Roberto González",
+              "number": 4,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Gualter Salles",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Luis Díaz",
+              "number": 25,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Geoff Boss",
+              "number": 11,
+              "nationality": "US",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 18,
       "grand_prix": "Lexmark Indy 300",
       "date": "2003-10-26",
       "winner": "Ryan Hunter-Reay",
-      "team": "American Spirit Team Johansson"
+      "team": "American Spirit Team Johansson",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Gualter Salles",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Geoff Boss",
+              "number": 11,
+              "nationality": "US",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Mika Salo",
+              "number": 27,
+              "nationality": "FI",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": 226,
+              "champion": true
+            },
+            {
+              "pos": 2,
+              "driver": "Bruno Junqueira",
+              "number": 1,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": 199,
+              "champion": false
+            },
+            {
+              "pos": 3,
+              "driver": "Michel Jourdain Jr.",
+              "number": 9,
+              "nationality": "MX",
+              "team": "Team Rahal",
+              "team_nationality": null,
+              "points": 195,
+              "champion": false
+            },
+            {
+              "pos": 4,
+              "driver": "Sébastien Bourdais",
+              "number": 2,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": 159,
+              "champion": false
+            },
+            {
+              "pos": 5,
+              "driver": "Patrick Carpentier",
+              "number": 32,
+              "nationality": "CA",
+              "team": "Team Player's",
+              "team_nationality": null,
+              "points": 146,
+              "champion": false
+            },
+            {
+              "pos": 6,
+              "driver": "Mario Domínguez",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": 118,
+              "champion": false
+            },
+            {
+              "pos": 7,
+              "driver": "Oriol Servià",
+              "number": 20,
+              "nationality": "ES",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": 108,
+              "champion": false
+            },
+            {
+              "pos": 8,
+              "driver": "Adrián Fernández",
+              "number": 51,
+              "nationality": "MX",
+              "team": "Fernández Racing",
+              "team_nationality": null,
+              "points": 105,
+              "champion": false
+            },
+            {
+              "pos": 9,
+              "driver": "Darren Manning",
+              "number": 15,
+              "nationality": "UK",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": 103,
+              "champion": false
+            },
+            {
+              "pos": 10,
+              "driver": "Alex Tagliani",
+              "number": 33,
+              "nationality": "CA",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": 97,
+              "champion": false
+            },
+            {
+              "pos": 11,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": 72,
+              "champion": false
+            },
+            {
+              "pos": 12,
+              "driver": "Mário Haberfeld",
+              "number": 34,
+              "nationality": "BR",
+              "team": "Mi-Jack Conquest Racing",
+              "team_nationality": null,
+              "points": 71,
+              "champion": false
+            },
+            {
+              "pos": 13,
+              "driver": "Roberto Moreno",
+              "number": 4,
+              "nationality": "BR",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": 67,
+              "champion": false
+            },
+            {
+              "pos": 14,
+              "driver": "Ryan Hunter-Reay",
+              "number": 31,
+              "nationality": "US",
+              "team": "American Spirit Team Johansson",
+              "team_nationality": null,
+              "points": 64,
+              "champion": false
+            },
+            {
+              "pos": 15,
+              "driver": "Tiago Monteiro",
+              "number": 7,
+              "nationality": "PT",
+              "team": "Fittipaldi-Dingman Racing",
+              "team_nationality": null,
+              "points": 29,
+              "champion": false
+            },
+            {
+              "pos": 16,
+              "driver": "Mika Salo",
+              "number": 27,
+              "nationality": "FI",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": 26,
+              "champion": false
+            },
+            {
+              "pos": 17,
+              "driver": "Max Papis",
+              "number": 27,
+              "nationality": "IT",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": 25,
+              "champion": false
+            },
+            {
+              "pos": 18,
+              "driver": "Rodolfo Lavín",
+              "number": 5,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": 17,
+              "champion": false
+            },
+            {
+              "pos": 19,
+              "driver": "Gualter Salles",
+              "number": 11,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": 11,
+              "champion": false
+            },
+            {
+              "pos": 20,
+              "driver": "Geoff Boss",
+              "number": 11,
+              "nationality": "US",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": 8,
+              "champion": false
+            },
+            {
+              "pos": 21,
+              "driver": "Patrick Lemarié",
+              "number": 27,
+              "nationality": "FR",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": 8,
+              "champion": false
+            },
+            {
+              "pos": 22,
+              "driver": "Joël Camathias",
+              "number": 19,
+              "nationality": "CH",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": 6,
+              "champion": false
+            },
+            {
+              "pos": 23,
+              "driver": "Alex Yoong",
+              "number": 11,
+              "nationality": "MY",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": 4,
+              "champion": false
+            },
+            {
+              "pos": 24,
+              "driver": "Roberto González",
+              "number": 4,
+              "nationality": "MX",
+              "team": "Herdez Competition",
+              "team_nationality": null,
+              "points": 3,
+              "champion": false
+            },
+            {
+              "pos": 25,
+              "driver": "Bryan Herta",
+              "number": 27,
+              "nationality": "US",
+              "team": "PK Racing",
+              "team_nationality": null,
+              "points": 2,
+              "champion": false
+            },
+            {
+              "pos": 26,
+              "driver": "Alex Sperafico",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 27,
+              "driver": "Luis Díaz",
+              "number": 25,
+              "nationality": "MX",
+              "team": "Walker Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            }
+          ]
+        }
+      }
     }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/2003_Champ_Car_season"
   ]
 }

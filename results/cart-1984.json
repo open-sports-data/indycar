@@ -8,28 +8,1162 @@
       "grand_prix": "Toyota Grand Prix of Long Beach",
       "date": "1984-04-01",
       "winner": "Mario Andretti",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mario Andretti",
+              "number": 3,
+              "nationality": "US",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Geoff Brabham",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Tom Sneva",
+              "number": null,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Jim Crawford",
+              "number": 78,
+              "nationality": "UK",
+              "team": "Ed Wachs Motor Sports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Emerson Fittipaldi",
+              "number": 47,
+              "nationality": "BR",
+              "team": "GTS Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Jacques Villeneuve Sr.",
+              "number": 76,
+              "nationality": "CA",
+              "team": "Canadian Tire Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Derek Daly",
+              "number": null,
+              "nationality": "IE",
+              "team": "Provimi Veal Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Pete Halsmer",
+              "number": 11,
+              "nationality": "US",
+              "team": "Arciero Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "John Morton",
+              "number": 85,
+              "nationality": "US",
+              "team": "Jet Engineering",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Michael Andretti",
+              "number": 99,
+              "nationality": "US",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Ed Pimm",
+              "number": 64,
+              "nationality": "US",
+              "team": "Jet Engineering",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Howdy Holmes",
+              "number": 41,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Bobby Rahal",
+              "number": 5,
+              "nationality": "US",
+              "team": "Truesports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Al Holbert",
+              "number": 21,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Mike Chandler",
+              "number": 88,
+              "nationality": "US",
+              "team": "Curb-All American Racers",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Al Unser Jr.",
+              "number": 7,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Teo Fabi",
+              "number": 33,
+              "nationality": "IT",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Dick Simon",
+              "number": 22,
+              "nationality": "US",
+              "team": "Dick Simon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "John Paul Jr.",
+              "number": null,
+              "nationality": "US",
+              "team": "VDS Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Rick Mears",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Al Unser",
+              "number": null,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Josele Garza",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Machinists Union Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Danny Sullivan",
+              "number": 30,
+              "nationality": "US",
+              "team": "Doug Shierson Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Chip Ganassi",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Roberto Guerrero",
+              "number": 9,
+              "nationality": "CO",
+              "team": "Bignotti-Cotter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Bruno Giacomelli",
+              "number": null,
+              "nationality": "IT",
+              "team": "Theodore Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 28,
+              "driver": "Kevin Cogan",
+              "number": 98,
+              "nationality": "US",
+              "team": "Ligier-Curb",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 2,
       "grand_prix": "Dana Jimmy Bryan 150",
       "date": "1984-04-15",
       "winner": "Tom Sneva",
-      "team": "Mayer Racing"
+      "team": "Mayer Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tom Sneva",
+              "number": null,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Howdy Holmes",
+              "number": 41,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Michael Andretti",
+              "number": 99,
+              "nationality": "US",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Dick Simon",
+              "number": 22,
+              "nationality": "US",
+              "team": "Dick Simon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Danny Sullivan",
+              "number": 30,
+              "nationality": "US",
+              "team": "Doug Shierson Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Bobby Rahal",
+              "number": 5,
+              "nationality": "US",
+              "team": "Truesports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Kevin Cogan",
+              "number": 33,
+              "nationality": "US",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Chris Kneifel",
+              "number": 72,
+              "nationality": "US",
+              "team": "Primus Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Chip Ganassi",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Emerson Fittipaldi",
+              "number": 47,
+              "nationality": "BR",
+              "team": "GTS Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Jacques Villeneuve Sr.",
+              "number": 76,
+              "nationality": "CA",
+              "team": "Canadian Tire Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Pete Halsmer",
+              "number": 11,
+              "nationality": "US",
+              "team": "Arciero Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Derek Daly",
+              "number": null,
+              "nationality": "IE",
+              "team": "Provimi Veal Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Geoff Brabham",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Johnny Parsons",
+              "number": 59,
+              "nationality": "US",
+              "team": "McCray Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Rick Mears",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Teo Fabi",
+              "number": 33,
+              "nationality": "IT",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Mario Andretti",
+              "number": 3,
+              "nationality": "US",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Al Unser",
+              "number": null,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Tony Bettenhausen Jr.",
+              "number": 16,
+              "nationality": "US",
+              "team": "Provimi Veal Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Al Holbert",
+              "number": 21,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Roberto Guerrero",
+              "number": 9,
+              "nationality": "CO",
+              "team": "Bignotti-Cotter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Al Unser Jr.",
+              "number": 7,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Roger Mears",
+              "number": 70,
+              "nationality": "US",
+              "team": "American Dream Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 3,
       "grand_prix": "Indianapolis 500",
       "date": "1984-05-27",
       "winner": "Rick Mears",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Rick Mears",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Roberto Guerrero",
+              "number": 9,
+              "nationality": "CO",
+              "team": "Bignotti-Cotter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Al Unser",
+              "number": null,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Al Holbert",
+              "number": 21,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Michael Andretti",
+              "number": 99,
+              "nationality": "US",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "A. J. Foyt",
+              "number": 14,
+              "nationality": "US",
+              "team": "Gilmore Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Bobby Rahal",
+              "number": 5,
+              "nationality": "US",
+              "team": "Truesports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Herm Johnson",
+              "number": 28,
+              "nationality": "US",
+              "team": "Menard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Josele Garza",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Machinists Union Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "George Snider",
+              "number": 4,
+              "nationality": "US",
+              "team": "Gilmore Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Dennis Firestone",
+              "number": 50,
+              "nationality": "AU",
+              "team": "Purcell Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Howdy Holmes",
+              "number": 41,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Tom Gloy",
+              "number": 77,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Chris Kneifel",
+              "number": 72,
+              "nationality": "US",
+              "team": "Primus Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Tom Sneva",
+              "number": null,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Mario Andretti",
+              "number": 3,
+              "nationality": "US",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Scott Brayton",
+              "number": 37,
+              "nationality": "US",
+              "team": "Brayton Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Pancho Carter",
+              "number": 10,
+              "nationality": "US",
+              "team": "American Dream Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Kevin Cogan",
+              "number": 98,
+              "nationality": "US",
+              "team": "Curb-All American Racers",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Al Unser Jr.",
+              "number": 7,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Johnny Rutherford",
+              "number": 84,
+              "nationality": "US",
+              "team": "Gilmore Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Dick Simon",
+              "number": 22,
+              "nationality": "US",
+              "team": "Dick Simon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 24,
+              "driver": "Teo Fabi",
+              "number": 33,
+              "nationality": "IT",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Tony Bettenhausen Jr.",
+              "number": 16,
+              "nationality": "US",
+              "team": "Provimi Veal Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Derek Daly",
+              "number": null,
+              "nationality": "IE",
+              "team": "Provimi Veal Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 28,
+              "driver": "Chip Ganassi",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 29,
+              "driver": "Danny Sullivan",
+              "number": 30,
+              "nationality": "US",
+              "team": "Doug Shierson Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 30,
+              "driver": "Patrick Bedard",
+              "number": 35,
+              "nationality": "US",
+              "team": "Brayton Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 31,
+              "driver": "Spike Gehlhausen",
+              "number": 57,
+              "nationality": "US",
+              "team": "Indy Auto Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 32,
+              "driver": "Emerson Fittipaldi",
+              "number": 47,
+              "nationality": "BR",
+              "team": "GTS Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 33,
+              "driver": "Geoff Brabham",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 4,
       "grand_prix": "Dana Rex Mays Classic",
       "date": "1984-06-03",
       "winner": "Tom Sneva",
-      "team": "Mayer Racing"
+      "team": "Mayer Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tom Sneva",
+              "number": null,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Rick Mears",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Al Unser Jr.",
+              "number": 7,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Michael Andretti",
+              "number": 99,
+              "nationality": "US",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Al Unser",
+              "number": null,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Howdy Holmes",
+              "number": 41,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Mario Andretti",
+              "number": 3,
+              "nationality": "US",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Kevin Cogan",
+              "number": 98,
+              "nationality": "US",
+              "team": "Curb-All American Racers",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Chip Ganassi",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Teo Fabi",
+              "number": 33,
+              "nationality": "IT",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Dick Simon",
+              "number": 22,
+              "nationality": "US",
+              "team": "Dick Simon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Bobby Rahal",
+              "number": 5,
+              "nationality": "US",
+              "team": "Truesports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Gary Bettenhausen",
+              "number": 82,
+              "nationality": "US",
+              "team": "HR Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Danny Sullivan",
+              "number": 30,
+              "nationality": "US",
+              "team": "Doug Shierson Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Geoff Brabham",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Herm Johnson",
+              "number": 28,
+              "nationality": "US",
+              "team": "Menard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Ed Pimm",
+              "number": 64,
+              "nationality": "US",
+              "team": "Jet Engineering",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "Al Holbert",
+              "number": 21,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Roberto Guerrero",
+              "number": 9,
+              "nationality": "CO",
+              "team": "Bignotti-Cotter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Scott Brayton",
+              "number": 37,
+              "nationality": "US",
+              "team": "Brayton Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Chris Kneifel",
+              "number": 72,
+              "nationality": "US",
+              "team": "Primus Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Stan Fox",
+              "number": 24,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 5,
@@ -43,14 +1177,586 @@
       "grand_prix": "Meadowlands Grand Prix",
       "date": "1984-07-01",
       "winner": "Mario Andretti",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mario Andretti",
+              "number": 3,
+              "nationality": "US",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Danny Sullivan",
+              "number": 30,
+              "nationality": "US",
+              "team": "Doug Shierson Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Geoff Brabham",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Al Unser Jr.",
+              "number": 7,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Al Holbert",
+              "number": 21,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Tom Sneva",
+              "number": null,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Emerson Fittipaldi",
+              "number": 82,
+              "nationality": "BR",
+              "team": "HR Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Al Unser",
+              "number": null,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Chip Ganassi",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Rick Mears",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Bobby Rahal",
+              "number": 5,
+              "nationality": "US",
+              "team": "Truesports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Michael Andretti",
+              "number": 99,
+              "nationality": "US",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Scott Brayton",
+              "number": 37,
+              "nationality": "US",
+              "team": "Brayton Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Jacques Villeneuve Sr.",
+              "number": 76,
+              "nationality": "CA",
+              "team": "Canadian Tire Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Tom Gloy",
+              "number": 77,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Howdy Holmes",
+              "number": 41,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Derek Daly",
+              "number": null,
+              "nationality": "IE",
+              "team": "Provimi Veal Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Kevin Cogan",
+              "number": 98,
+              "nationality": "US",
+              "team": "Curb-All American Racers",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Jim Crawford",
+              "number": 78,
+              "nationality": "UK",
+              "team": "Ed Wachs Motor Sports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Ed Pimm",
+              "number": 64,
+              "nationality": "US",
+              "team": "Jet Engineering",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Josele Garza",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Machinists Union Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Dick Simon",
+              "number": 22,
+              "nationality": "US",
+              "team": "Dick Simon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Roberto Guerrero",
+              "number": 9,
+              "nationality": "CO",
+              "team": "Bignotti-Cotter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Pete Halsmer",
+              "number": 11,
+              "nationality": "US",
+              "team": "Arciero Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Teo Fabi",
+              "number": 33,
+              "nationality": "IT",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 28,
+              "driver": "Kenny Acheson",
+              "number": 47,
+              "nationality": "UK",
+              "team": "GTS Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 7,
       "grand_prix": "Budweiser Cleveland Grand Prix",
       "date": "1984-07-08",
       "winner": "Danny Sullivan",
-      "team": "Doug Shierson Racing"
+      "team": "Doug Shierson Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Danny Sullivan",
+              "number": 30,
+              "nationality": "US",
+              "team": "Doug Shierson Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Chip Ganassi",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Michael Andretti",
+              "number": 99,
+              "nationality": "US",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Rick Mears",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Roberto Guerrero",
+              "number": 9,
+              "nationality": "CO",
+              "team": "Bignotti-Cotter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Derek Daly",
+              "number": null,
+              "nationality": "IE",
+              "team": "Provimi Veal Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Al Holbert",
+              "number": 21,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Geoff Brabham",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Jacques Villeneuve Sr.",
+              "number": 76,
+              "nationality": "CA",
+              "team": "Canadian Tire Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Al Unser",
+              "number": null,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Scott Brayton",
+              "number": 37,
+              "nationality": "US",
+              "team": "Brayton Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Howdy Holmes",
+              "number": 41,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Teo Fabi",
+              "number": 33,
+              "nationality": "IT",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Bobby Rahal",
+              "number": 5,
+              "nationality": "US",
+              "team": "Truesports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Chris Kneifel",
+              "number": 72,
+              "nationality": "US",
+              "team": "Primus Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Steve Chassey",
+              "number": 56,
+              "nationality": "US",
+              "team": "Gohr Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Josele Garza",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Machinists Union Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Tom Sneva",
+              "number": null,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Emerson Fittipaldi",
+              "number": 82,
+              "nationality": "BR",
+              "team": "HR Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Mario Andretti",
+              "number": 3,
+              "nationality": "US",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Kevin Cogan",
+              "number": 98,
+              "nationality": "US",
+              "team": "Curb-All American Racers",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Tom Gloy",
+              "number": 77,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Al Unser Jr.",
+              "number": 7,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Graham McRae",
+              "number": 36,
+              "nationality": "NZ",
+              "team": "Pace Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Randy Lewis",
+              "number": 59,
+              "nationality": "US",
+              "team": "McCray Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Dick Ferguson",
+              "number": null,
+              "nationality": "US",
+              "team": "Hess Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 28,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 8,
@@ -64,7 +1770,273 @@
       "grand_prix": "Provimi Veal 200",
       "date": "1984-08-05",
       "winner": "Mario Andretti",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mario Andretti",
+              "number": 3,
+              "nationality": "US",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Bobby Rahal",
+              "number": 5,
+              "nationality": "US",
+              "team": "Truesports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Al Unser",
+              "number": null,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Rick Mears",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Geoff Brabham",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "John Paul Jr.",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Josele Garza",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Machinists Union Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Arie Luyendyk",
+              "number": 16,
+              "nationality": "NL",
+              "team": "Provimi Veal Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Kevin Cogan",
+              "number": 33,
+              "nationality": "US",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Roberto Guerrero",
+              "number": 9,
+              "nationality": "CO",
+              "team": "Bignotti-Cotter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Scott Brayton",
+              "number": 37,
+              "nationality": "US",
+              "team": "Brayton Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Al Unser Jr.",
+              "number": 7,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Howdy Holmes",
+              "number": 41,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Dick Simon",
+              "number": 22,
+              "nationality": "US",
+              "team": "Dick Simon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Michael Andretti",
+              "number": 99,
+              "nationality": "US",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Dennis Firestone",
+              "number": 36,
+              "nationality": "AU",
+              "team": "Pace Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Derek Daly",
+              "number": null,
+              "nationality": "IE",
+              "team": "Provimi Veal Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Danny Sullivan",
+              "number": 30,
+              "nationality": "US",
+              "team": "Doug Shierson Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Tom Sneva",
+              "number": null,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Dick Ferguson",
+              "number": null,
+              "nationality": "US",
+              "team": "Hess Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Al Holbert",
+              "number": 21,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Ludwig Heimrath Jr.",
+              "number": 76,
+              "nationality": "CA",
+              "team": "Canadian Tire Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Steve Chassey",
+              "number": 56,
+              "nationality": "US",
+              "team": "Gohr Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Chris Kneifel",
+              "number": 72,
+              "nationality": "US",
+              "team": "Primus Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Ed Pimm",
+              "number": 98,
+              "nationality": "US",
+              "team": "Curb-All American Racers",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 10,
@@ -78,7 +2050,293 @@
       "grand_prix": "Escort Radar Warning 200",
       "date": "1984-09-02",
       "winner": "Mario Andretti",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mario Andretti",
+              "number": 3,
+              "nationality": "US",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Bobby Rahal",
+              "number": 5,
+              "nationality": "US",
+              "team": "Truesports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Danny Sullivan",
+              "number": 30,
+              "nationality": "US",
+              "team": "Doug Shierson Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Emerson Fittipaldi",
+              "number": 40,
+              "nationality": "BR",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Rick Mears",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Howdy Holmes",
+              "number": 41,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Tom Sneva",
+              "number": null,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Al Unser",
+              "number": null,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "John Paul Jr.",
+              "number": null,
+              "nationality": "US",
+              "team": "VDS Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Josele Garza",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Machinists Union Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Scott Brayton",
+              "number": 37,
+              "nationality": "US",
+              "team": "Brayton Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Pete Halsmer",
+              "number": 11,
+              "nationality": "US",
+              "team": "Arciero Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Dale Coyne",
+              "number": 45,
+              "nationality": "US",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Roberto Guerrero",
+              "number": 9,
+              "nationality": "CO",
+              "team": "Bignotti-Cotter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Michael Andretti",
+              "number": 99,
+              "nationality": "US",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Al Holbert",
+              "number": 21,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Derek Daly",
+              "number": 16,
+              "nationality": "IE",
+              "team": "Provimi Veal Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Al Unser Jr.",
+              "number": 7,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Peter Kuhn",
+              "number": 59,
+              "nationality": "US",
+              "team": "McCray Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Geoff Brabham",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Ed Pimm",
+              "number": 98,
+              "nationality": "US",
+              "team": "Curb-All American Racers",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Herm Johnson",
+              "number": 36,
+              "nationality": "US",
+              "team": "Pace Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Dick Simon",
+              "number": 22,
+              "nationality": "US",
+              "team": "Dick Simon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Corrado Fabi",
+              "number": 33,
+              "nationality": "IT",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "John Morton",
+              "number": 64,
+              "nationality": "US",
+              "team": "Jet Engineering",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Dick Ferguson",
+              "number": null,
+              "nationality": "US",
+              "team": "Hess Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 28,
+              "driver": "Steve Chassey",
+              "number": 56,
+              "nationality": "US",
+              "team": "Gohr Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 12,
@@ -92,28 +2350,1677 @@
       "grand_prix": "Detroit News Grand Prix",
       "date": "1984-09-24",
       "winner": "Mario Andretti",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mario Andretti",
+              "number": 3,
+              "nationality": "US",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Tom Sneva",
+              "number": null,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Al Unser",
+              "number": null,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Bobby Rahal",
+              "number": 5,
+              "nationality": "US",
+              "team": "Truesports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Al Unser Jr.",
+              "number": 7,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Michael Andretti",
+              "number": 99,
+              "nationality": "US",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Howdy Holmes",
+              "number": 41,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Danny Sullivan",
+              "number": 30,
+              "nationality": "US",
+              "team": "Doug Shierson Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Josele Garza",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Machinists Union Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Geoff Brabham",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Emerson Fittipaldi",
+              "number": 40,
+              "nationality": "BR",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Al Holbert",
+              "number": 21,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Johnny Rutherford",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Dick Simon",
+              "number": 22,
+              "nationality": "US",
+              "team": "Dick Simon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Peter Kuhn",
+              "number": 59,
+              "nationality": "US",
+              "team": "McCray Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Chet Fillip",
+              "number": 38,
+              "nationality": "US",
+              "team": "VDS Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Pete Halsmer",
+              "number": 11,
+              "nationality": "US",
+              "team": "Arciero Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Ed Pimm",
+              "number": 98,
+              "nationality": "US",
+              "team": "Curb-All American Racers",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Steve Chassey",
+              "number": 56,
+              "nationality": "US",
+              "team": "Gohr Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Derek Daly",
+              "number": null,
+              "nationality": "IE",
+              "team": "Provimi Veal Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "John Paul Jr.",
+              "number": null,
+              "nationality": "US",
+              "team": "VDS Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Roberto Guerrero",
+              "number": 9,
+              "nationality": "CO",
+              "team": "Bignotti-Cotter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Jerry Karl",
+              "number": 62,
+              "nationality": "US",
+              "team": "Renaissance Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 14,
       "grand_prix": "Stroh's 150/Bobby Ball Memorial",
       "date": "1984-10-14",
       "winner": "Bobby Rahal",
-      "team": "Truesports"
+      "team": "Truesports",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bobby Rahal",
+              "number": 5,
+              "nationality": "US",
+              "team": "Truesports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Al Unser Jr.",
+              "number": 7,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Michael Andretti",
+              "number": 99,
+              "nationality": "US",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Tom Sneva",
+              "number": null,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Corrado Fabi",
+              "number": 33,
+              "nationality": "IT",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Pancho Carter",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Josele Garza",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Machinists Union Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Jacques Villeneuve Sr.",
+              "number": 76,
+              "nationality": "CA",
+              "team": "Canadian Tire Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Ed Pimm",
+              "number": 98,
+              "nationality": "US",
+              "team": "Curb-All American Racers",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Johnny Rutherford",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Mario Andretti",
+              "number": 3,
+              "nationality": "US",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "A. J. Foyt",
+              "number": 14,
+              "nationality": "US",
+              "team": "Gilmore Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Mike Nish",
+              "number": 23,
+              "nationality": "US",
+              "team": "Dick Simon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Geoff Brabham",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Al Unser",
+              "number": null,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Pete Halsmer",
+              "number": 11,
+              "nationality": "US",
+              "team": "Arciero Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Howdy Holmes",
+              "number": 41,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Danny Sullivan",
+              "number": 30,
+              "nationality": "US",
+              "team": "Doug Shierson Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Dick Simon",
+              "number": 22,
+              "nationality": "US",
+              "team": "Dick Simon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Al Holbert",
+              "number": 21,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Scott Brayton",
+              "number": 37,
+              "nationality": "US",
+              "team": "Brayton Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Roberto Guerrero",
+              "number": 9,
+              "nationality": "CO",
+              "team": "Bignotti-Cotter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 15,
       "grand_prix": "Quinn's Cooler 300k",
       "date": "1984-10-21",
       "winner": "Bobby Rahal",
-      "team": "Truesports"
+      "team": "Truesports",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bobby Rahal",
+              "number": 5,
+              "nationality": "US",
+              "team": "Truesports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Mario Andretti",
+              "number": 3,
+              "nationality": "US",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Michael Andretti",
+              "number": 99,
+              "nationality": "US",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Al Unser Jr.",
+              "number": 7,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Geoff Brabham",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Al Unser",
+              "number": null,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Roberto Guerrero",
+              "number": 9,
+              "nationality": "CO",
+              "team": "Bignotti-Cotter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Bruno Giacomelli",
+              "number": 40,
+              "nationality": "IT",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Danny Sullivan",
+              "number": 30,
+              "nationality": "US",
+              "team": "Doug Shierson Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Tom Sneva",
+              "number": null,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "John Paul Jr.",
+              "number": null,
+              "nationality": "US",
+              "team": "Provimi Veal Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Ed Pimm",
+              "number": 98,
+              "nationality": "US",
+              "team": "Curb-All American Racers",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Josele Garza",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Machinists Union Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Dick Simon",
+              "number": 22,
+              "nationality": "US",
+              "team": "Dick Simon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Scott Brayton",
+              "number": 37,
+              "nationality": "US",
+              "team": "Brayton Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Steve Chassey",
+              "number": 56,
+              "nationality": "US",
+              "team": "Gohr Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "John Morton",
+              "number": 64,
+              "nationality": "US",
+              "team": "Jet Engineering",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Mike Thackwell",
+              "number": 6,
+              "nationality": "NZ",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Randy Lewis",
+              "number": 34,
+              "nationality": "US",
+              "team": "Wysard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Howdy Holmes",
+              "number": 41,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Al Holbert",
+              "number": 21,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Jim Crawford",
+              "number": 82,
+              "nationality": "UK",
+              "team": "HR Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Jacques Villeneuve Sr.",
+              "number": 76,
+              "nationality": "CA",
+              "team": "Canadian Tire Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Peter Kuhn",
+              "number": 59,
+              "nationality": "US",
+              "team": "McCray Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Pete Halsmer",
+              "number": 11,
+              "nationality": "US",
+              "team": "Arciero Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Dick Ferguson",
+              "number": null,
+              "nationality": "US",
+              "team": "Hess Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 16,
       "grand_prix": "Caesars Palace Grand Prix",
       "date": "1984-11-11",
       "winner": "Tom Sneva",
-      "team": "Mayer Racing"
+      "team": "Mayer Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tom Sneva",
+              "number": null,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Mario Andretti",
+              "number": 3,
+              "nationality": "US",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "John Paul Jr.",
+              "number": null,
+              "nationality": "US",
+              "team": "Provimi Veal Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Al Unser Jr.",
+              "number": 7,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Geoff Brabham",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Roberto Guerrero",
+              "number": 9,
+              "nationality": "CO",
+              "team": "Bignotti-Cotter Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Bobby Rahal",
+              "number": 5,
+              "nationality": "US",
+              "team": "Truesports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Scott Brayton",
+              "number": 37,
+              "nationality": "US",
+              "team": "Brayton Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Pete Halsmer",
+              "number": 11,
+              "nationality": "US",
+              "team": "Arciero Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Josele Garza",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Machinists Union Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Pancho Carter",
+              "number": 77,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "John Morton",
+              "number": 64,
+              "nationality": "US",
+              "team": "Jet Engineering",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Emerson Fittipaldi",
+              "number": 40,
+              "nationality": "BR",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Al Unser",
+              "number": null,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Jacques Villeneuve Sr.",
+              "number": 76,
+              "nationality": "CA",
+              "team": "Canadian Tire Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Howdy Holmes",
+              "number": 41,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Danny Sullivan",
+              "number": 30,
+              "nationality": "US",
+              "team": "Doug Shierson Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Ed Pimm",
+              "number": 98,
+              "nationality": "US",
+              "team": "Curb-All American Racers",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Mike Thackwell",
+              "number": 6,
+              "nationality": "NZ",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Dennis Firestone",
+              "number": 36,
+              "nationality": "AU",
+              "team": "Pace Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "A. J. Foyt",
+              "number": 14,
+              "nationality": "US",
+              "team": "Gilmore Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Randy Lewis",
+              "number": 34,
+              "nationality": "US",
+              "team": "Wysard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Michael Andretti",
+              "number": 99,
+              "nationality": "US",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Corrado Fabi",
+              "number": 33,
+              "nationality": "IT",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Mario Andretti",
+              "number": 3,
+              "nationality": "US",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": 176,
+              "champion": true
+            },
+            {
+              "pos": 2,
+              "driver": "Tom Sneva",
+              "number": null,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": 163,
+              "champion": false
+            },
+            {
+              "pos": 3,
+              "driver": "Bobby Rahal",
+              "number": 5,
+              "nationality": "US",
+              "team": "Truesports",
+              "team_nationality": null,
+              "points": 137,
+              "champion": false
+            },
+            {
+              "pos": 4,
+              "driver": "Danny Sullivan",
+              "number": 30,
+              "nationality": "US",
+              "team": "Doug Shierson Racing",
+              "team_nationality": null,
+              "points": 110,
+              "champion": false
+            },
+            {
+              "pos": 5,
+              "driver": "Rick Mears",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": 110,
+              "champion": false
+            },
+            {
+              "pos": 6,
+              "driver": "Al Unser Jr.",
+              "number": 7,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": 103,
+              "champion": false
+            },
+            {
+              "pos": 7,
+              "driver": "Michael Andretti",
+              "number": 99,
+              "nationality": "US",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": 102,
+              "champion": false
+            },
+            {
+              "pos": 8,
+              "driver": "Geoff Brabham",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Kraco Racing",
+              "team_nationality": null,
+              "points": 87,
+              "champion": false
+            },
+            {
+              "pos": 9,
+              "driver": "Al Unser",
+              "number": null,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": 76,
+              "champion": false
+            },
+            {
+              "pos": 10,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": 53,
+              "champion": false
+            },
+            {
+              "pos": 11,
+              "driver": "Roberto Guerrero",
+              "number": 9,
+              "nationality": "CO",
+              "team": "Bignotti-Cotter Racing",
+              "team_nationality": null,
+              "points": 52,
+              "champion": false
+            },
+            {
+              "pos": 12,
+              "driver": "Howdy Holmes",
+              "number": 41,
+              "nationality": "US",
+              "team": "Mayer Racing",
+              "team_nationality": null,
+              "points": 44,
+              "champion": false
+            },
+            {
+              "pos": 13,
+              "driver": "Josele Garza",
+              "number": 55,
+              "nationality": "MX",
+              "team": "Machinists Union Racing",
+              "team_nationality": null,
+              "points": 42,
+              "champion": false
+            },
+            {
+              "pos": 14,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": 39,
+              "champion": false
+            },
+            {
+              "pos": 15,
+              "driver": "Emerson Fittipaldi",
+              "number": 40,
+              "nationality": "BR",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": 30,
+              "champion": false
+            },
+            {
+              "pos": 16,
+              "driver": "Jacques Villeneuve Sr.",
+              "number": 76,
+              "nationality": "CA",
+              "team": "Canadian Tire Racing",
+              "team_nationality": null,
+              "points": 30,
+              "champion": false
+            },
+            {
+              "pos": 17,
+              "driver": "John Paul Jr.",
+              "number": null,
+              "nationality": "US",
+              "team": "Provimi Veal Racing",
+              "team_nationality": null,
+              "points": 28,
+              "champion": false
+            },
+            {
+              "pos": 18,
+              "driver": "Al Holbert",
+              "number": 21,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": 28,
+              "champion": false
+            },
+            {
+              "pos": 19,
+              "driver": "Derek Daly",
+              "number": 16,
+              "nationality": "IE",
+              "team": "Provimi Veal Racing",
+              "team_nationality": null,
+              "points": 26,
+              "champion": false
+            },
+            {
+              "pos": 20,
+              "driver": "Chip Ganassi",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": 24,
+              "champion": false
+            },
+            {
+              "pos": 21,
+              "driver": "Pancho Carter",
+              "number": 77,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": 22,
+              "champion": false
+            },
+            {
+              "pos": 22,
+              "driver": "Johnny Rutherford",
+              "number": 6,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": 20,
+              "champion": false
+            },
+            {
+              "pos": 23,
+              "driver": "Scott Brayton",
+              "number": 37,
+              "nationality": "US",
+              "team": "Brayton Racing",
+              "team_nationality": null,
+              "points": 19,
+              "champion": false
+            },
+            {
+              "pos": 24,
+              "driver": "Kevin Cogan",
+              "number": 33,
+              "nationality": "US",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": 17,
+              "champion": false
+            },
+            {
+              "pos": 25,
+              "driver": "Teo Fabi",
+              "number": 33,
+              "nationality": "IT",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": 15,
+              "champion": false
+            },
+            {
+              "pos": 26,
+              "driver": "Dick Simon",
+              "number": 22,
+              "nationality": "US",
+              "team": "Dick Simon Racing",
+              "team_nationality": null,
+              "points": 15,
+              "champion": false
+            },
+            {
+              "pos": 27,
+              "driver": "Jim Crawford",
+              "number": 78,
+              "nationality": "UK",
+              "team": "Ed Wachs Motor Sports",
+              "team_nationality": null,
+              "points": 12,
+              "champion": false
+            },
+            {
+              "pos": 28,
+              "driver": "Corrado Fabi",
+              "number": 33,
+              "nationality": "IT",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": 11,
+              "champion": false
+            },
+            {
+              "pos": 29,
+              "driver": "Pete Halsmer",
+              "number": 11,
+              "nationality": "US",
+              "team": "Arciero Racing",
+              "team_nationality": null,
+              "points": 9,
+              "champion": false
+            },
+            {
+              "pos": 30,
+              "driver": "Chris Kneifel",
+              "number": 72,
+              "nationality": "US",
+              "team": "Primus Racing",
+              "team_nationality": null,
+              "points": 9,
+              "champion": false
+            },
+            {
+              "pos": 31,
+              "driver": "A. J. Foyt",
+              "number": 14,
+              "nationality": "US",
+              "team": "Gilmore Racing",
+              "team_nationality": null,
+              "points": 8,
+              "champion": false
+            },
+            {
+              "pos": 32,
+              "driver": "Herm Johnson",
+              "number": 28,
+              "nationality": "US",
+              "team": "Menard Racing",
+              "team_nationality": null,
+              "points": 5,
+              "champion": false
+            },
+            {
+              "pos": 33,
+              "driver": "Bruno Giacomelli",
+              "number": 40,
+              "nationality": "IT",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": 5,
+              "champion": false
+            },
+            {
+              "pos": 34,
+              "driver": "Arie Luyendyk",
+              "number": 16,
+              "nationality": "NL",
+              "team": "Provimi Veal Racing",
+              "team_nationality": null,
+              "points": 5,
+              "champion": false
+            },
+            {
+              "pos": 35,
+              "driver": "John Morton",
+              "number": 64,
+              "nationality": "US",
+              "team": "Jet Engineering",
+              "team_nationality": null,
+              "points": 5,
+              "champion": false
+            },
+            {
+              "pos": 36,
+              "driver": "Ed Pimm",
+              "number": 98,
+              "nationality": "US",
+              "team": "Curb-All American Racers",
+              "team_nationality": null,
+              "points": 5,
+              "champion": false
+            },
+            {
+              "pos": 37,
+              "driver": "Gary Bettenhausen",
+              "number": 24,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": 3,
+              "champion": false
+            },
+            {
+              "pos": 38,
+              "driver": "George Snider",
+              "number": 4,
+              "nationality": "US",
+              "team": "Gilmore Racing",
+              "team_nationality": null,
+              "points": 2,
+              "champion": false
+            },
+            {
+              "pos": 39,
+              "driver": "Dennis Firestone",
+              "number": 36,
+              "nationality": "AU",
+              "team": "Pace Racing",
+              "team_nationality": null,
+              "points": 1,
+              "champion": false
+            },
+            {
+              "pos": 40,
+              "driver": "Tom Gloy",
+              "number": 77,
+              "nationality": "US",
+              "team": "Galles Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 41,
+              "driver": "Bill Alsup",
+              "number": 27,
+              "nationality": "US",
+              "team": "Alsup Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 42,
+              "driver": "Dale Coyne",
+              "number": 45,
+              "nationality": "US",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 43,
+              "driver": "Tony Bettenhausen Jr.",
+              "number": 16,
+              "nationality": "US",
+              "team": "Provimi Veal Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 44,
+              "driver": "Chet Fillip",
+              "number": 38,
+              "nationality": "US",
+              "team": "VDS Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 45,
+              "driver": "Mike Nish",
+              "number": 23,
+              "nationality": "US",
+              "team": "Dick Simon Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 46,
+              "driver": "Steve Chassey",
+              "number": 56,
+              "nationality": "US",
+              "team": "Gohr Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 47,
+              "driver": "Peter Kuhn",
+              "number": 59,
+              "nationality": "US",
+              "team": "McCray Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 48,
+              "driver": "Mike Chandler",
+              "number": 88,
+              "nationality": "US",
+              "team": "Curb-All American Racers",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 49,
+              "driver": "Johnny Parsons",
+              "number": 34,
+              "nationality": "US",
+              "team": "Wysard Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 50,
+              "driver": "Mike Thackwell",
+              "number": 6,
+              "nationality": "NZ",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 51,
+              "driver": "Randy Lewis",
+              "number": 34,
+              "nationality": "US",
+              "team": "Wysard Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 52,
+              "driver": "Dick Ferguson",
+              "number": null,
+              "nationality": "US",
+              "team": "Hess Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 53,
+              "driver": "Stan Fox",
+              "number": 24,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 54,
+              "driver": "Ludwig Heimrath Jr.",
+              "number": 76,
+              "nationality": "CA",
+              "team": "Canadian Tire Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 55,
+              "driver": "Jerry Karl",
+              "number": 59,
+              "nationality": "US",
+              "team": "McCray Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 56,
+              "driver": "Spike Gehlhausen",
+              "number": 57,
+              "nationality": "US",
+              "team": "Indy Auto Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 57,
+              "driver": "Graham McRae",
+              "number": 36,
+              "nationality": "NZ",
+              "team": "Pace Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 58,
+              "driver": "Roger Mears",
+              "number": 70,
+              "nationality": "US",
+              "team": "American Dream Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 59,
+              "driver": "José Romero",
+              "number": 47,
+              "nationality": "ES",
+              "team": "GTS Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 60,
+              "driver": "Kenny Acheson",
+              "number": 33,
+              "nationality": "UK",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 61,
+              "driver": "Phil Krueger",
+              "number": null,
+              "nationality": "US",
+              "team": "Ellme Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 62,
+              "driver": "Patrick Bedard",
+              "number": 35,
+              "nationality": "US",
+              "team": "Brayton Racing",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            }
+          ]
+        }
+      }
     }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/1984_CART_PPG_Indy_Car_World_Series"
   ]
 }

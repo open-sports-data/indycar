@@ -8,98 +8,2847 @@
       "grand_prix": "Toyota Grand Prix of Long Beach",
       "date": "2006-04-09",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "UK",
+              "team": "RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Alex Tagliani",
+              "number": 15,
+              "nationality": "CA",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Mario Domínguez",
+              "number": 19,
+              "nationality": "MX",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Cristiano da Matta",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Andrew Ranger",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Jan Heylen",
+              "number": 11,
+              "nationality": "BE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Katherine Legge",
+              "number": 20,
+              "nationality": "UK",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Antônio Pizzonia",
+              "number": 8,
+              "nationality": "BR",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Dan Clarke",
+              "number": 14,
+              "nationality": "UK",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Charles Zwolsman Jr.",
+              "number": 34,
+              "nationality": "NL",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Nelson Philippe",
+              "number": 4,
+              "nationality": "FR",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Bruno Junqueira",
+              "number": 2,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "A. J. Allmendinger",
+              "number": 7,
+              "nationality": "US",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Oriol Servià",
+              "number": 6,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 2,
       "grand_prix": "Grand Prix of Houston",
       "date": "2006-05-13",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Mario Domínguez",
+              "number": 19,
+              "nationality": "MX",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Nelson Philippe",
+              "number": 4,
+              "nationality": "FR",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "UK",
+              "team": "RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Andrew Ranger",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "A. J. Allmendinger",
+              "number": 7,
+              "nationality": "US",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Cristiano da Matta",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Bruno Junqueira",
+              "number": 2,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Alex Tagliani",
+              "number": 15,
+              "nationality": "CA",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 12,
+              "driver": "Oriol Servià",
+              "number": 6,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Jan Heylen",
+              "number": 11,
+              "nationality": "BE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Katherine Legge",
+              "number": 20,
+              "nationality": "UK",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Charles Zwolsman Jr.",
+              "number": 34,
+              "nationality": "NL",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Dan Clarke",
+              "number": 14,
+              "nationality": "UK",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Nicky Pastorelli",
+              "number": 8,
+              "nationality": "NL",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 3,
       "grand_prix": "Tecate Grand Prix of Monterrey",
       "date": "2006-05-21",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "UK",
+              "team": "RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "A. J. Allmendinger",
+              "number": 7,
+              "nationality": "US",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Alex Tagliani",
+              "number": 15,
+              "nationality": "CA",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Mario Domínguez",
+              "number": 19,
+              "nationality": "MX",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Andrew Ranger",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Oriol Servià",
+              "number": 6,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Cristiano da Matta",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Bruno Junqueira",
+              "number": 2,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Charles Zwolsman Jr.",
+              "number": 34,
+              "nationality": "NL",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Dan Clarke",
+              "number": 14,
+              "nationality": "UK",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Katherine Legge",
+              "number": 20,
+              "nationality": "UK",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Nicky Pastorelli",
+              "number": 8,
+              "nationality": "NL",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Jan Heylen",
+              "number": 11,
+              "nationality": "BE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Nelson Philippe",
+              "number": 4,
+              "nationality": "FR",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 4,
       "grand_prix": "Time Warner Cable Road Runner 225",
       "date": "2006-06-04",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "UK",
+              "team": "RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Nelson Philippe",
+              "number": 4,
+              "nationality": "FR",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "A. J. Allmendinger",
+              "number": 7,
+              "nationality": "US",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Oriol Servià",
+              "number": 6,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Katherine Legge",
+              "number": 20,
+              "nationality": "UK",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Andrew Ranger",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Dan Clarke",
+              "number": 14,
+              "nationality": "UK",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Charles Zwolsman Jr.",
+              "number": 34,
+              "nationality": "NL",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Nicky Pastorelli",
+              "number": 8,
+              "nationality": "NL",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 12,
+              "driver": "Jan Heylen",
+              "number": 11,
+              "nationality": "BE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Cristiano da Matta",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Mario Domínguez",
+              "number": 19,
+              "nationality": "MX",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Bruno Junqueira",
+              "number": 2,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 5,
       "grand_prix": "Grand Prix of Portland",
       "date": "2006-06-18",
       "winner": "A. J. Allmendinger",
-      "team": "Forsythe Racing"
+      "team": "Forsythe Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "A. J. Allmendinger",
+              "number": 7,
+              "nationality": "US",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "UK",
+              "team": "RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Bruno Junqueira",
+              "number": 2,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Cristiano da Matta",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Dan Clarke",
+              "number": 14,
+              "nationality": "UK",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Nelson Philippe",
+              "number": 4,
+              "nationality": "FR",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Andrew Ranger",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Oriol Servià",
+              "number": 6,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Alex Tagliani",
+              "number": 15,
+              "nationality": "CA",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Charles Zwolsman Jr.",
+              "number": 34,
+              "nationality": "NL",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Katherine Legge",
+              "number": 20,
+              "nationality": "UK",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Mario Domínguez",
+              "number": 19,
+              "nationality": "MX",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Jan Heylen",
+              "number": 11,
+              "nationality": "BE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Tõnis Kasemets",
+              "number": 18,
+              "nationality": "EE",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Nicky Pastorelli",
+              "number": 8,
+              "nationality": "NL",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 6,
       "grand_prix": "Champ Car Grand Prix of Cleveland",
       "date": "2006-06-25",
       "winner": "A. J. Allmendinger",
-      "team": "Forsythe Racing"
+      "team": "Forsythe Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "A. J. Allmendinger",
+              "number": 7,
+              "nationality": "US",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Bruno Junqueira",
+              "number": 2,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Oriol Servià",
+              "number": 6,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Alex Tagliani",
+              "number": 15,
+              "nationality": "CA",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Jan Heylen",
+              "number": 11,
+              "nationality": "BE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Mario Domínguez",
+              "number": 19,
+              "nationality": "MX",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 7,
+              "driver": "Dan Clarke",
+              "number": 14,
+              "nationality": "UK",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 8,
+              "driver": "Katherine Legge",
+              "number": 20,
+              "nationality": "UK",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Nelson Philippe",
+              "number": 4,
+              "nationality": "FR",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Andrew Ranger",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Tõnis Kasemets",
+              "number": 18,
+              "nationality": "EE",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "UK",
+              "team": "RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Cristiano da Matta",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Charles Zwolsman Jr.",
+              "number": 34,
+              "nationality": "NL",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Nicky Pastorelli",
+              "number": 8,
+              "nationality": "NL",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 7,
       "grand_prix": "Molson Grand Prix of Toronto",
       "date": "2006-07-09",
       "winner": "A. J. Allmendinger",
-      "team": "Forsythe Racing"
+      "team": "Forsythe Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "A. J. Allmendinger",
+              "number": 7,
+              "nationality": "US",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "UK",
+              "team": "RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Cristiano da Matta",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Alex Tagliani",
+              "number": 15,
+              "nationality": "CA",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Bruno Junqueira",
+              "number": 2,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Charles Zwolsman Jr.",
+              "number": 34,
+              "nationality": "NL",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Andrew Ranger",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Mario Domínguez",
+              "number": 19,
+              "nationality": "MX",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Oriol Servià",
+              "number": 6,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Nelson Philippe",
+              "number": 4,
+              "nationality": "FR",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Katherine Legge",
+              "number": 20,
+              "nationality": "UK",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Tõnis Kasemets",
+              "number": 18,
+              "nationality": "EE",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Jan Heylen",
+              "number": 11,
+              "nationality": "BE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Dan Clarke",
+              "number": 14,
+              "nationality": "UK",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 8,
       "grand_prix": "West Edmonton Mall Grand Prix",
       "date": "2006-07-23",
       "winner": "Justin Wilson",
-      "team": "RuSPORT"
+      "team": "RuSPORT",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "UK",
+              "team": "RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "A. J. Allmendinger",
+              "number": 7,
+              "nationality": "US",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Oriol Servià",
+              "number": 6,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Andrew Ranger",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Mario Domínguez",
+              "number": 19,
+              "nationality": "MX",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Dan Clarke",
+              "number": 14,
+              "nationality": "UK",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Charles Zwolsman Jr.",
+              "number": 34,
+              "nationality": "NL",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Tõnis Kasemets",
+              "number": 18,
+              "nationality": "EE",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Alex Tagliani",
+              "number": 15,
+              "nationality": "CA",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Katherine Legge",
+              "number": 20,
+              "nationality": "UK",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Nelson Philippe",
+              "number": 4,
+              "nationality": "FR",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Bruno Junqueira",
+              "number": 2,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Jan Heylen",
+              "number": 11,
+              "nationality": "BE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Nicky Pastorelli",
+              "number": 8,
+              "nationality": "NL",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Cristiano da Matta",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 9,
       "grand_prix": "Canary Foundation Grand Prix of San José",
       "date": "2006-07-30",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Cristiano da Matta",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "UK",
+              "team": "RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Nelson Philippe",
+              "number": 4,
+              "nationality": "FR",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Mario Domínguez",
+              "number": 19,
+              "nationality": "MX",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "A. J. Allmendinger",
+              "number": 7,
+              "nationality": "US",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Oriol Servià",
+              "number": 6,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Charles Zwolsman Jr.",
+              "number": 34,
+              "nationality": "NL",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Nicky Pastorelli",
+              "number": 8,
+              "nationality": "NL",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Jan Heylen",
+              "number": 11,
+              "nationality": "BE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Katherine Legge",
+              "number": 20,
+              "nationality": "UK",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Andrew Ranger",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Alex Tagliani",
+              "number": 15,
+              "nationality": "CA",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Dan Clarke",
+              "number": 14,
+              "nationality": "UK",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Bruno Junqueira",
+              "number": 2,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 10,
       "grand_prix": "Grand Prix of Denver",
       "date": "2006-08-13",
       "winner": "A. J. Allmendinger",
-      "team": "Forsythe Racing"
+      "team": "Forsythe Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "A. J. Allmendinger",
+              "number": 7,
+              "nationality": "US",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Bruno Junqueira",
+              "number": 2,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Dan Clarke",
+              "number": 14,
+              "nationality": "UK",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Nelson Philippe",
+              "number": 4,
+              "nationality": "FR",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 7,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 8,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "UK",
+              "team": "RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Katherine Legge",
+              "number": 20,
+              "nationality": "UK",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Charles Zwolsman Jr.",
+              "number": 34,
+              "nationality": "NL",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Jan Heylen",
+              "number": 11,
+              "nationality": "BE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Nicky Pastorelli",
+              "number": 8,
+              "nationality": "NL",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Mario Domínguez",
+              "number": 19,
+              "nationality": "MX",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Andrew Ranger",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Oriol Servià",
+              "number": 6,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Alex Tagliani",
+              "number": 15,
+              "nationality": "CA",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 11,
       "grand_prix": "Champ Car Grand Prix de Montréal",
       "date": "2006-08-27",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Nelson Philippe",
+              "number": 4,
+              "nationality": "FR",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Dan Clarke",
+              "number": 14,
+              "nationality": "UK",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Nicky Pastorelli",
+              "number": 8,
+              "nationality": "NL",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Alex Tagliani",
+              "number": 15,
+              "nationality": "CA",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Charles Zwolsman Jr.",
+              "number": 34,
+              "nationality": "NL",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Jan Heylen",
+              "number": 11,
+              "nationality": "BE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Mario Domínguez",
+              "number": 19,
+              "nationality": "MX",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Antônio Pizzonia",
+              "number": 8,
+              "nationality": "BR",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Bruno Junqueira",
+              "number": 2,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Katherine Legge",
+              "number": 20,
+              "nationality": "UK",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "UK",
+              "team": "RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Andrew Ranger",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Oriol Servià",
+              "number": 6,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "A. J. Allmendinger",
+              "number": 7,
+              "nationality": "US",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 12,
       "grand_prix": "Grand Prix of Road America",
       "date": "2006-09-24",
       "winner": "A. J. Allmendinger",
-      "team": "Forsythe Racing"
+      "team": "Forsythe Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "A. J. Allmendinger",
+              "number": 7,
+              "nationality": "US",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Bruno Junqueira",
+              "number": 2,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Oriol Servià",
+              "number": 6,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "UK",
+              "team": "RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Dan Clarke",
+              "number": 14,
+              "nationality": "UK",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Charles Zwolsman Jr.",
+              "number": 34,
+              "nationality": "NL",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Andrew Ranger",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Jan Heylen",
+              "number": 11,
+              "nationality": "BE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Alex Tagliani",
+              "number": 15,
+              "nationality": "CA",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Mario Domínguez",
+              "number": 19,
+              "nationality": "MX",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Nelson Philippe",
+              "number": 4,
+              "nationality": "FR",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Juan Cáceres",
+              "number": 19,
+              "nationality": "UY",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Katherine Legge",
+              "number": 20,
+              "nationality": "UK",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Tõnis Kasemets",
+              "number": 18,
+              "nationality": "EE",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 13,
       "grand_prix": "Lexmark Indy 300",
       "date": "2006-10-22",
       "winner": "Nelson Philippe",
-      "team": "CTE Racing - HVM"
+      "team": "CTE Racing - HVM",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Nelson Philippe",
+              "number": 4,
+              "nationality": "FR",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Mario Domínguez",
+              "number": 19,
+              "nationality": "MX",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Alex Tagliani",
+              "number": 15,
+              "nationality": "CA",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Andrew Ranger",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Bruno Junqueira",
+              "number": 2,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Charles Zwolsman Jr.",
+              "number": 34,
+              "nationality": "NL",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Andreas Wirth",
+              "number": 19,
+              "nationality": "DE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Antônio Pizzonia",
+              "number": 8,
+              "nationality": "BR",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Ryan Briscoe",
+              "number": 10,
+              "nationality": "AU",
+              "team": "RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Oriol Servià",
+              "number": 6,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Jan Heylen",
+              "number": 11,
+              "nationality": "BE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Katherine Legge",
+              "number": 20,
+              "nationality": "UK",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "A. J. Allmendinger",
+              "number": 7,
+              "nationality": "US",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Dan Clarke",
+              "number": 14,
+              "nationality": "UK",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 14,
       "grand_prix": "Gran Premio Telmex",
       "date": "2006-11-12",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "UK",
+              "team": "RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Bruno Junqueira",
+              "number": 2,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Alex Tagliani",
+              "number": 15,
+              "nationality": "CA",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Oriol Servià",
+              "number": 6,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Nelson Philippe",
+              "number": 4,
+              "nationality": "FR",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Andrew Ranger",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "David Martínez",
+              "number": 3,
+              "nationality": "MX",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Buddy Rice",
+              "number": 7,
+              "nationality": "US",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Charles Zwolsman Jr.",
+              "number": 34,
+              "nationality": "NL",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Antônio Pizzonia",
+              "number": 8,
+              "nationality": "BR",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Jan Heylen",
+              "number": 11,
+              "nationality": "BE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Ryan Briscoe",
+              "number": 10,
+              "nationality": "AU",
+              "team": "RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Andreas Wirth",
+              "number": 19,
+              "nationality": "DE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Katherine Legge",
+              "number": 20,
+              "nationality": "UK",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Mario Domínguez",
+              "number": 19,
+              "nationality": "MX",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Dan Clarke",
+              "number": 14,
+              "nationality": "UK",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": 387,
+              "champion": true
+            },
+            {
+              "pos": 2,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "UK",
+              "team": "RuSPORT",
+              "team_nationality": null,
+              "points": 298,
+              "champion": false
+            },
+            {
+              "pos": 3,
+              "driver": "A. J. Allmendinger",
+              "number": 7,
+              "nationality": "US",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": 285,
+              "champion": false
+            },
+            {
+              "pos": 4,
+              "driver": "Nelson Philippe",
+              "number": 4,
+              "nationality": "FR",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": 231,
+              "champion": false
+            },
+            {
+              "pos": 5,
+              "driver": "Bruno Junqueira",
+              "number": 2,
+              "nationality": "BR",
+              "team": "Newman/Haas Racing",
+              "team_nationality": null,
+              "points": 219,
+              "champion": false
+            },
+            {
+              "pos": 6,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": 213,
+              "champion": false
+            },
+            {
+              "pos": 7,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": 209,
+              "champion": false
+            },
+            {
+              "pos": 8,
+              "driver": "Alex Tagliani",
+              "number": 15,
+              "nationality": "CA",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": 205,
+              "champion": false
+            },
+            {
+              "pos": 9,
+              "driver": "Mario Domínguez",
+              "number": 19,
+              "nationality": "MX",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": 202,
+              "champion": false
+            },
+            {
+              "pos": 10,
+              "driver": "Andrew Ranger",
+              "number": 27,
+              "nationality": "CA",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": 200,
+              "champion": false
+            },
+            {
+              "pos": 11,
+              "driver": "Oriol Servià",
+              "number": 6,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": 197,
+              "champion": false
+            },
+            {
+              "pos": 12,
+              "driver": "Dan Clarke",
+              "number": 14,
+              "nationality": "UK",
+              "team": "CTE Racing - HVM",
+              "team_nationality": null,
+              "points": 175,
+              "champion": false
+            },
+            {
+              "pos": 13,
+              "driver": "Charles Zwolsman Jr.",
+              "number": 34,
+              "nationality": "NL",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": 162,
+              "champion": false
+            },
+            {
+              "pos": 14,
+              "driver": "Jan Heylen",
+              "number": 11,
+              "nationality": "BE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": 140,
+              "champion": false
+            },
+            {
+              "pos": 15,
+              "driver": "Cristiano da Matta",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": 134,
+              "champion": false
+            },
+            {
+              "pos": 16,
+              "driver": "Katherine Legge",
+              "number": 20,
+              "nationality": "UK",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": 133,
+              "champion": false
+            },
+            {
+              "pos": 17,
+              "driver": "Nicky Pastorelli",
+              "number": 8,
+              "nationality": "NL",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": 73,
+              "champion": false
+            },
+            {
+              "pos": 18,
+              "driver": "Antônio Pizzonia",
+              "number": 8,
+              "nationality": "BR",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": 43,
+              "champion": false
+            },
+            {
+              "pos": 19,
+              "driver": "Tõnis Kasemets",
+              "number": 18,
+              "nationality": "EE",
+              "team": "Rocketsports Racing",
+              "team_nationality": null,
+              "points": 34,
+              "champion": false
+            },
+            {
+              "pos": 20,
+              "driver": "Andreas Wirth",
+              "number": 19,
+              "nationality": "DE",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": 19,
+              "champion": false
+            },
+            {
+              "pos": 21,
+              "driver": "Ryan Briscoe",
+              "number": 10,
+              "nationality": "AU",
+              "team": "RuSPORT",
+              "team_nationality": null,
+              "points": 17,
+              "champion": false
+            },
+            {
+              "pos": 22,
+              "driver": "David Martínez",
+              "number": 3,
+              "nationality": "MX",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": 13,
+              "champion": false
+            },
+            {
+              "pos": 23,
+              "driver": "Buddy Rice",
+              "number": 7,
+              "nationality": "US",
+              "team": "Forsythe Championship Racing",
+              "team_nationality": null,
+              "points": 11,
+              "champion": false
+            },
+            {
+              "pos": 24,
+              "driver": "Jimmy Vasser",
+              "number": 12,
+              "nationality": "US",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": 7,
+              "champion": false
+            },
+            {
+              "pos": 25,
+              "driver": "Juan Cáceres",
+              "number": 19,
+              "nationality": "UY",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": 6,
+              "champion": false
+            }
+          ]
+        }
+      }
     }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/2006_Champ_Car_World_Series"
   ]
 }

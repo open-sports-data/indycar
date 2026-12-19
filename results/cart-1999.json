@@ -8,140 +8,5916 @@
       "grand_prix": "Marlboro Grand Prix of Miami, presented by Toyota",
       "date": "1999-03-21",
       "winner": "Greg Moore",
-      "team": "Forsythe Racing"
+      "team": "Forsythe Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Mark Blundell",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Christian Fittipaldi",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "P. J. Jones",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Alex Barron",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Dennis Vitolo",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Adrián Fernández",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Luiz Garcia Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Naoki Hattori",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Raul Boesel",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 2,
       "grand_prix": "Firestone Firehawk 500K",
       "date": "1999-04-10",
       "winner": "Adrián Fernández",
-      "team": "Patrick Racing"
+      "team": "Patrick Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Adrián Fernández",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Christian Fittipaldi",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Tarso Marques",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "P. J. Jones",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Alex Barron",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Luiz Garcia Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Shigeaki Hattori",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Mark Blundell",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 3,
       "grand_prix": "Toyota Grand Prix of Long Beach",
       "date": "1999-04-18",
       "winner": "Juan Pablo Montoya",
-      "team": "Chip Ganassi Racing"
+      "team": "Chip Ganassi Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Adrián Fernández",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Christian Fittipaldi",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "P. J. Jones",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Mark Blundell",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Alex Barron",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Luiz Garcia Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Tarso Marques",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Shigeaki Hattori",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Gualter Salles",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 4,
       "grand_prix": "Bosch Spark Plug Grand Prix",
       "date": "1999-05-02",
       "winner": "Juan Pablo Montoya",
-      "team": "Chip Ganassi Racing"
+      "team": "Chip Ganassi Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "P. J. Jones",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Adrián Fernández",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Christian Fittipaldi",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Alex Barron",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Mark Blundell",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 5,
       "grand_prix": "Telemar Rio 200",
       "date": "1999-05-15",
       "winner": "Juan Pablo Montoya",
-      "team": "Chip Ganassi Racing"
+      "team": "Chip Ganassi Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Christian Fittipaldi",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "P. J. Jones",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Tarso Marques",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Roberto Moreno",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Gualter Salles",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Luiz Garcia Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Adrián Fernández",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Alex Barron",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 6,
       "grand_prix": "Motorola 300",
       "date": "1999-05-29",
       "winner": "Michael Andretti",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Moreno",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "P. J. Jones",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Christian Fittipaldi",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Shigeaki Hattori",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Alex Barron",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Adrián Fernández",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Dennis Vitolo",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Tarso Marques",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 7,
       "grand_prix": "Miller Lite 225",
       "date": "1999-06-06",
       "winner": "Paul Tracy",
-      "team": "Team KOOL Green"
+      "team": "Team KOOL Green",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Adrián Fernández",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Christian Fittipaldi",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Roberto Moreno",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Alex Barron",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "P. J. Jones",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 21,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 22,
+              "driver": "Dennis Vitolo",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 23,
+              "driver": "Shigeaki Hattori",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 8,
       "grand_prix": "Budweiser/G. I. Joe's 200",
       "date": "1999-06-20",
       "winner": "Gil de Ferran",
-      "team": "Walker Racing"
+      "team": "Walker Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Adrián Fernández",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Roberto Moreno",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Christian Fittipaldi",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Tarso Marques",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Memo Gidley",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 21,
+              "driver": "P. J. Jones",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 22,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 23,
+              "driver": "Luiz Garcia Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 24,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Gualter Salles",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 28,
+              "driver": "Shigeaki Hattori",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 9,
       "grand_prix": "Medic Drug Grand Prix of Cleveland",
       "date": "1999-06-27",
       "winner": "Juan Pablo Montoya",
-      "team": "Chip Ganassi Racing"
+      "team": "Chip Ganassi Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Roberto Moreno",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Memo Gidley",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Christian Fittipaldi",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Gualter Salles",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Luiz Garcia Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "P. J. Jones",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Adrián Fernández",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Tarso Marques",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 10,
       "grand_prix": "Texaco/Havoline 200",
       "date": "1999-07-11",
       "winner": "Christian Fittipaldi",
-      "team": "Newman/Haas Racing"
+      "team": "Newman/Haas Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Christian Fittipaldi",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Adrián Fernández",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "P. J. Jones",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Roberto Moreno",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Gualter Salles",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Luiz Garcia Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Memo Gidley",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 11,
       "grand_prix": "Molson Indy Toronto",
       "date": "1999-07-18",
       "winner": "Dario Franchitti",
-      "team": "Team KOOL Green"
+      "team": "Team KOOL Green",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Christian Fittipaldi",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Moreno",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Adrián Fernández",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "P. J. Jones",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Memo Gidley",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Dennis Vitolo",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Shigeaki Hattori",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Gualter Salles",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 12,
       "grand_prix": "U.S. 500",
       "date": "1999-07-25",
       "winner": "Tony Kanaan",
-      "team": "Forsythe Racing"
+      "team": "Forsythe Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Adrián Fernández",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Christian Fittipaldi",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Dennis Vitolo",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Gualter Salles",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "P. J. Jones",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Alex Barron",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Roberto Moreno",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 13,
       "grand_prix": "Tenneco Automotive Grand Prix of Detroit",
       "date": "1999-08-08",
       "winner": "Dario Franchitti",
-      "team": "Team KOOL Green"
+      "team": "Team KOOL Green",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Mark Blundell",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Gualter Salles",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Gonzalo Rodríguez",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Roberto Moreno",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Naoki Hattori",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Jan Magnussen",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Memo Gidley",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 14,
       "grand_prix": "Miller Lite 200",
       "date": "1999-08-15",
       "winner": "Juan Pablo Montoya",
-      "team": "Chip Ganassi Racing"
+      "team": "Chip Ganassi Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Mark Blundell",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Jan Magnussen",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "P. J. Jones",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Roberto Moreno",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Gualter Salles",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Naoki Hattori",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Memo Gidley",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Luiz Garcia Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 15,
       "grand_prix": "Target Grand Prix of Chicago",
       "date": "1999-08-22",
       "winner": "Juan Pablo Montoya",
-      "team": "Chip Ganassi Racing"
+      "team": "Chip Ganassi Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "P. J. Jones",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Roberto Moreno",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Raul Boesel",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Dennis Vitolo",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Shigeaki Hattori",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Mark Blundell",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Jan Magnussen",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 16,
       "grand_prix": "Molson Indy Vancouver",
       "date": "1999-09-05",
       "winner": "Juan Pablo Montoya",
-      "team": "Chip Ganassi Racing"
+      "team": "Chip Ganassi Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Jan Magnussen",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Andrea Montermini",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Memo Gidley",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Roberto Moreno",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Luiz Garcia Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Mark Blundell",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "P. J. Jones",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Naoki Hattori",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 17,
       "grand_prix": "Honda Grand Prix of Monterey, featuring The Shell 300",
       "date": "1999-09-12",
       "winner": "Bryan Herta",
-      "team": "Team Rahal"
+      "team": "Team Rahal",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Roberto Moreno",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Adrián Fernández",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Mark Blundell",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Memo Gidley",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Naoki Hattori",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Luiz Garcia Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Jan Magnussen",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Andrea Montermini",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 18,
       "grand_prix": "Texaco Grand Prix of Houston",
       "date": "1999-09-26",
       "winner": "Paul Tracy",
-      "team": "Team KOOL Green"
+      "team": "Team KOOL Green",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Christian Fittipaldi",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Adrián Fernández",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Jan Magnussen",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Memo Gidley",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Naoki Hattori",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Andrea Montermini",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Mark Blundell",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 19,
       "grand_prix": "Honda Indy 300",
       "date": "1999-10-17",
       "winner": "Dario Franchitti",
-      "team": "Team KOOL Green"
+      "team": "Team KOOL Green",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Adrián Fernández",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Gualter Salles",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Jan Magnussen",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Memo Gidley",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Andrea Montermini",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Mark Blundell",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Naoki Hattori",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Christian Fittipaldi",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 20,
       "grand_prix": "Marlboro 500",
       "date": "1999-10-31",
       "winner": "Adrián Fernández",
-      "team": "Patrick Racing"
+      "team": "Patrick Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Adrián Fernández",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Christian Fittipaldi",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "P. J. Jones",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Dennis Vitolo",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Mark Blundell",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Raul Boesel",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Naoki Hattori",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Alex Barron",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Juan Pablo Montoya",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 212,
+              "champion": true
+            },
+            {
+              "pos": 2,
+              "driver": "Dario Franchitti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 212,
+              "champion": false
+            },
+            {
+              "pos": 3,
+              "driver": "Paul Tracy",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 161,
+              "champion": false
+            },
+            {
+              "pos": 4,
+              "driver": "Michael Andretti",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 151,
+              "champion": false
+            },
+            {
+              "pos": 5,
+              "driver": "Max Papis",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 150,
+              "champion": false
+            },
+            {
+              "pos": 6,
+              "driver": "Adrián Fernández",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 140,
+              "champion": false
+            },
+            {
+              "pos": 7,
+              "driver": "Christian Fittipaldi",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 121,
+              "champion": false
+            },
+            {
+              "pos": 8,
+              "driver": "Gil de Ferran",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 108,
+              "champion": false
+            },
+            {
+              "pos": 9,
+              "driver": "Jimmy Vasser",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 104,
+              "champion": false
+            },
+            {
+              "pos": 10,
+              "driver": "Greg Moore",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 97,
+              "champion": false
+            },
+            {
+              "pos": 11,
+              "driver": "Tony Kanaan",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 85,
+              "champion": false
+            },
+            {
+              "pos": 12,
+              "driver": "Bryan Herta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 84,
+              "champion": false
+            },
+            {
+              "pos": 13,
+              "driver": "Patrick Carpentier",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 61,
+              "champion": false
+            },
+            {
+              "pos": 14,
+              "driver": "Roberto Moreno",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 58,
+              "champion": false
+            },
+            {
+              "pos": 15,
+              "driver": "Hélio Castroneves",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 48,
+              "champion": false
+            },
+            {
+              "pos": 16,
+              "driver": "Maurício Gugelmin",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 44,
+              "champion": false
+            },
+            {
+              "pos": 17,
+              "driver": "P. J. Jones",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 38,
+              "champion": false
+            },
+            {
+              "pos": 18,
+              "driver": "Cristiano da Matta",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 32,
+              "champion": false
+            },
+            {
+              "pos": 19,
+              "driver": "Scott Pruett",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 28,
+              "champion": false
+            },
+            {
+              "pos": 20,
+              "driver": "Robby Gordon",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 27,
+              "champion": false
+            },
+            {
+              "pos": 21,
+              "driver": "Al Unser Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 26,
+              "champion": false
+            },
+            {
+              "pos": 22,
+              "driver": "Richie Hearn",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 26,
+              "champion": false
+            },
+            {
+              "pos": 23,
+              "driver": "Mark Blundell",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 9,
+              "champion": false
+            },
+            {
+              "pos": 24,
+              "driver": "Jan Magnussen",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 8,
+              "champion": false
+            },
+            {
+              "pos": 25,
+              "driver": "Michel Jourdain Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 7,
+              "champion": false
+            },
+            {
+              "pos": 26,
+              "driver": "Gualter Salles",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 5,
+              "champion": false
+            },
+            {
+              "pos": 27,
+              "driver": "Alex Barron",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 4,
+              "champion": false
+            },
+            {
+              "pos": 28,
+              "driver": "Tarso Marques",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 4,
+              "champion": false
+            },
+            {
+              "pos": 29,
+              "driver": "Memo Gidley",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 4,
+              "champion": false
+            },
+            {
+              "pos": 30,
+              "driver": "Dennis Vitolo",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 2,
+              "champion": false
+            },
+            {
+              "pos": 31,
+              "driver": "Andrea Montermini",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 2,
+              "champion": false
+            },
+            {
+              "pos": 32,
+              "driver": "Raul Boesel",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 1,
+              "champion": false
+            },
+            {
+              "pos": 33,
+              "driver": "Gonzalo Rodríguez",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 1,
+              "champion": false
+            },
+            {
+              "pos": 34,
+              "driver": "Luiz Garcia Jr.",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 35,
+              "driver": "Naoki Hattori",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            },
+            {
+              "pos": 36,
+              "driver": "Shigeaki Hattori",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 0,
+              "champion": false
+            }
+          ]
+        }
+      }
     }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/1999_CART_FedEx_Championship_Series",
+    "https://en.wikipedia.org/wiki/1999_FedEx_Championship_Series"
   ]
 }

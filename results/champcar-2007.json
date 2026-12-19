@@ -8,98 +8,2787 @@
       "grand_prix": "Vegas Grand Prix",
       "date": "2007-04-08",
       "winner": "Will Power",
-      "team": "Team Australia"
+      "team": "Team Australia",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Robert Doornbos",
+              "number": 14,
+              "nationality": "NL",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Alex Tagliani",
+              "number": 8,
+              "nationality": "CA",
+              "team": "RSPORTS Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Tristan Gommendy",
+              "number": 22,
+              "nationality": "FR",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Katherine Legge",
+              "number": 11,
+              "nationality": "UK",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Bruno Junqueira",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Alex Figge",
+              "number": 29,
+              "nationality": "US",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Mario Domínguez",
+              "number": 7,
+              "nationality": "MX",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Neel Jani",
+              "number": 21,
+              "nationality": "CH",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 11,
+              "driver": "Ryan Dalziel",
+              "number": 28,
+              "nationality": "UK",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Simon Pagenaud",
+              "number": 15,
+              "nationality": "FR",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "GB",
+              "team": "RSPORTS RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Dan Clarke",
+              "number": 4,
+              "nationality": "UK",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Matt Halliday",
+              "number": null,
+              "nationality": "NZ",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Graham Rahal",
+              "number": 2,
+              "nationality": "US",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 2,
       "grand_prix": "Toyota Grand Prix of Long Beach",
       "date": "2007-04-15",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas/Lanigan Racing"
+      "team": "Newman/Haas/Lanigan Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Oriol Servià",
+              "number": 3,
+              "nationality": "ES",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "GB",
+              "team": "RSPORTS RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Alex Tagliani",
+              "number": 8,
+              "nationality": "CA",
+              "team": "RSPORTS Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Bruno Junqueira",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Neel Jani",
+              "number": 21,
+              "nationality": "CH",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Graham Rahal",
+              "number": 2,
+              "nationality": "US",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Ryan Dalziel",
+              "number": 28,
+              "nationality": "UK",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Katherine Legge",
+              "number": 11,
+              "nationality": "UK",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Tristan Gommendy",
+              "number": 22,
+              "nationality": "FR",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Dan Clarke",
+              "number": 4,
+              "nationality": "UK",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Robert Doornbos",
+              "number": 14,
+              "nationality": "NL",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Simon Pagenaud",
+              "number": 15,
+              "nationality": "FR",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Matt Halliday",
+              "number": null,
+              "nationality": "NZ",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Alex Figge",
+              "number": 29,
+              "nationality": "US",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Mario Domínguez",
+              "number": 7,
+              "nationality": "MX",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 3,
       "grand_prix": "Grand Prix of Houston",
       "date": "2007-04-22",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas/Lanigan Racing"
+      "team": "Newman/Haas/Lanigan Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Graham Rahal",
+              "number": 2,
+              "nationality": "US",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Robert Doornbos",
+              "number": 14,
+              "nationality": "NL",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Oriol Servià",
+              "number": 3,
+              "nationality": "ES",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Simon Pagenaud",
+              "number": 15,
+              "nationality": "FR",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Mario Domínguez",
+              "number": 7,
+              "nationality": "MX",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Bruno Junqueira",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Ryan Dalziel",
+              "number": 28,
+              "nationality": "UK",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Alex Tagliani",
+              "number": 8,
+              "nationality": "CA",
+              "team": "RSPORTS Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "GB",
+              "team": "RSPORTS RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Roberto Moreno",
+              "number": 29,
+              "nationality": "BR",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Tristan Gommendy",
+              "number": 22,
+              "nationality": "FR",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Matt Halliday",
+              "number": null,
+              "nationality": "NZ",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Neel Jani",
+              "number": 21,
+              "nationality": "CH",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Katherine Legge",
+              "number": 11,
+              "nationality": "UK",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Dan Clarke",
+              "number": 4,
+              "nationality": "UK",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 4,
       "grand_prix": "Mazda Champ Car Grand Prix of Portland",
       "date": "2007-06-10",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas/Lanigan Racing"
+      "team": "Newman/Haas/Lanigan Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "GB",
+              "team": "RSPORTS RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Robert Doornbos",
+              "number": 14,
+              "nationality": "NL",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Alex Tagliani",
+              "number": 8,
+              "nationality": "CA",
+              "team": "RSPORTS Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Dan Clarke",
+              "number": 4,
+              "nationality": "UK",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Tristan Gommendy",
+              "number": 22,
+              "nationality": "FR",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Simon Pagenaud",
+              "number": 15,
+              "nationality": "FR",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Graham Rahal",
+              "number": 2,
+              "nationality": "US",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Oriol Servià",
+              "number": 7,
+              "nationality": "ES",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Neel Jani",
+              "number": 21,
+              "nationality": "CH",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Bruno Junqueira",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Ryan Dalziel",
+              "number": 28,
+              "nationality": "UK",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Jan Heylen",
+              "number": null,
+              "nationality": "BE",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Alex Figge",
+              "number": 29,
+              "nationality": "US",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Katherine Legge",
+              "number": 11,
+              "nationality": "UK",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 5,
       "grand_prix": "Champ Car Grand Prix of Cleveland",
       "date": "2007-06-24",
       "winner": "Paul Tracy",
-      "team": "Forsythe Racing"
+      "team": "Forsythe Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Robert Doornbos",
+              "number": 14,
+              "nationality": "NL",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Neel Jani",
+              "number": 21,
+              "nationality": "CH",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "GB",
+              "team": "RSPORTS RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Simon Pagenaud",
+              "number": 15,
+              "nationality": "FR",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Alex Tagliani",
+              "number": 8,
+              "nationality": "CA",
+              "team": "RSPORTS Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Oriol Servià",
+              "number": 7,
+              "nationality": "ES",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Graham Rahal",
+              "number": 2,
+              "nationality": "US",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Ryan Dalziel",
+              "number": 28,
+              "nationality": "UK",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Dan Clarke",
+              "number": 4,
+              "nationality": "UK",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Tristan Gommendy",
+              "number": 22,
+              "nationality": "FR",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Jan Heylen",
+              "number": null,
+              "nationality": "BE",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Katherine Legge",
+              "number": 11,
+              "nationality": "UK",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Bruno Junqueira",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Alex Figge",
+              "number": 29,
+              "nationality": "US",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 6,
       "grand_prix": "Champ Car Mont-Tremblant",
       "date": "2007-07-01",
       "winner": "Robert Doornbos",
-      "team": "Minardi Team USA"
+      "team": "Minardi Team USA",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Robert Doornbos",
+              "number": 14,
+              "nationality": "NL",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Simon Pagenaud",
+              "number": 15,
+              "nationality": "FR",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "GB",
+              "team": "RSPORTS RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Neel Jani",
+              "number": 21,
+              "nationality": "CH",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Graham Rahal",
+              "number": 2,
+              "nationality": "US",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Alex Tagliani",
+              "number": 8,
+              "nationality": "CA",
+              "team": "RSPORTS Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Oriol Servià",
+              "number": 7,
+              "nationality": "ES",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Ryan Dalziel",
+              "number": 28,
+              "nationality": "UK",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Katherine Legge",
+              "number": 11,
+              "nationality": "UK",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Tristan Gommendy",
+              "number": 22,
+              "nationality": "FR",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Alex Figge",
+              "number": 29,
+              "nationality": "US",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Dan Clarke",
+              "number": 4,
+              "nationality": "UK",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Jan Heylen",
+              "number": null,
+              "nationality": "BE",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Bruno Junqueira",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 7,
       "grand_prix": "Steelback Grand Prix of Toronto",
       "date": "2007-07-08",
       "winner": "Will Power",
-      "team": "Team Australia"
+      "team": "Team Australia",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Neel Jani",
+              "number": 21,
+              "nationality": "CH",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "GB",
+              "team": "RSPORTS RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Simon Pagenaud",
+              "number": 15,
+              "nationality": "FR",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Bruno Junqueira",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Robert Doornbos",
+              "number": 14,
+              "nationality": "NL",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Ryan Dalziel",
+              "number": 28,
+              "nationality": "UK",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Alex Tagliani",
+              "number": 8,
+              "nationality": "CA",
+              "team": "RSPORTS Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 10,
+              "driver": "Oriol Servià",
+              "number": 7,
+              "nationality": "ES",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 11,
+              "driver": "Graham Rahal",
+              "number": 2,
+              "nationality": "US",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 12,
+              "driver": "Dan Clarke",
+              "number": 4,
+              "nationality": "UK",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Jan Heylen",
+              "number": null,
+              "nationality": "BE",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Tristan Gommendy",
+              "number": 22,
+              "nationality": "FR",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Katherine Legge",
+              "number": 11,
+              "nationality": "UK",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Alex Figge",
+              "number": 29,
+              "nationality": "US",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 8,
       "grand_prix": "Rexall Grand Prix of Edmonton",
       "date": "2007-07-22",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas/Lanigan Racing"
+      "team": "Newman/Haas/Lanigan Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "GB",
+              "team": "RSPORTS RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Graham Rahal",
+              "number": 2,
+              "nationality": "US",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Simon Pagenaud",
+              "number": 15,
+              "nationality": "FR",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Oriol Servià",
+              "number": 7,
+              "nationality": "ES",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Bruno Junqueira",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Dan Clarke",
+              "number": 4,
+              "nationality": "UK",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Neel Jani",
+              "number": 21,
+              "nationality": "CH",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Jan Heylen",
+              "number": null,
+              "nationality": "BE",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Robert Doornbos",
+              "number": 14,
+              "nationality": "NL",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Ryan Dalziel",
+              "number": 28,
+              "nationality": "UK",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Alex Figge",
+              "number": 29,
+              "nationality": "US",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Alex Tagliani",
+              "number": 8,
+              "nationality": "CA",
+              "team": "RSPORTS Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Katherine Legge",
+              "number": 11,
+              "nationality": "UK",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Mario Domínguez",
+              "number": 22,
+              "nationality": "MX",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 9,
       "grand_prix": "San Jose Grand Prix",
       "date": "2007-07-29",
       "winner": "Robert Doornbos",
-      "team": "Minardi Team USA"
+      "team": "Minardi Team USA",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Robert Doornbos",
+              "number": 14,
+              "nationality": "NL",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Neel Jani",
+              "number": 21,
+              "nationality": "CH",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Oriol Servià",
+              "number": 7,
+              "nationality": "ES",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Graham Rahal",
+              "number": 2,
+              "nationality": "US",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Bruno Junqueira",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Tristan Gommendy",
+              "number": 22,
+              "nationality": "FR",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Jan Heylen",
+              "number": null,
+              "nationality": "BE",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Simon Pagenaud",
+              "number": 15,
+              "nationality": "FR",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Mario Domínguez",
+              "number": 28,
+              "nationality": "MX",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "GB",
+              "team": "RSPORTS RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Alex Figge",
+              "number": 29,
+              "nationality": "US",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Alex Tagliani",
+              "number": 8,
+              "nationality": "CA",
+              "team": "RSPORTS Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Katherine Legge",
+              "number": 11,
+              "nationality": "UK",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Dan Clarke",
+              "number": 4,
+              "nationality": "UK",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 10,
       "grand_prix": "Generac Grand Prix",
       "date": "2007-08-12",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas/Lanigan Racing"
+      "team": "Newman/Haas/Lanigan Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Dan Clarke",
+              "number": 4,
+              "nationality": "UK",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Graham Rahal",
+              "number": 2,
+              "nationality": "US",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Oriol Servià",
+              "number": 7,
+              "nationality": "ES",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Alex Tagliani",
+              "number": 8,
+              "nationality": "CA",
+              "team": "RSPORTS Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Jan Heylen",
+              "number": null,
+              "nationality": "BE",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Tristan Gommendy",
+              "number": 22,
+              "nationality": "FR",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "GB",
+              "team": "RSPORTS RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Bruno Junqueira",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Neel Jani",
+              "number": 21,
+              "nationality": "CH",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Simon Pagenaud",
+              "number": 15,
+              "nationality": "FR",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Alex Figge",
+              "number": 29,
+              "nationality": "US",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Robert Doornbos",
+              "number": 14,
+              "nationality": "NL",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Katherine Legge",
+              "number": 11,
+              "nationality": "UK",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Ryan Dalziel",
+              "number": 28,
+              "nationality": "UK",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 11,
       "grand_prix": "Belgian Champ Car Grand Prix",
       "date": "2007-08-26",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas/Lanigan Racing"
+      "team": "Newman/Haas/Lanigan Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Bruno Junqueira",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Graham Rahal",
+              "number": 2,
+              "nationality": "US",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "GB",
+              "team": "RSPORTS RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Oriol Servià",
+              "number": 7,
+              "nationality": "ES",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Robert Doornbos",
+              "number": 14,
+              "nationality": "NL",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Neel Jani",
+              "number": 21,
+              "nationality": "CH",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Alex Tagliani",
+              "number": 8,
+              "nationality": "CA",
+              "team": "RSPORTS Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Katherine Legge",
+              "number": 11,
+              "nationality": "UK",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Simon Pagenaud",
+              "number": 15,
+              "nationality": "FR",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Jan Heylen",
+              "number": null,
+              "nationality": "BE",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Alex Figge",
+              "number": 29,
+              "nationality": "US",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Ryan Dalziel",
+              "number": 28,
+              "nationality": "UK",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Tristan Gommendy",
+              "number": 22,
+              "nationality": "FR",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Mario Domínguez",
+              "number": 4,
+              "nationality": "MX",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 12,
       "grand_prix": "Bavaria Champ Car Grand Prix",
       "date": "2007-09-02",
       "winner": "Justin Wilson",
-      "team": "RSPORTS"
+      "team": "RSPORTS",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "GB",
+              "team": "RSPORTS RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Jan Heylen",
+              "number": null,
+              "nationality": "BE",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Bruno Junqueira",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Tristan Gommendy",
+              "number": 22,
+              "nationality": "FR",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Neel Jani",
+              "number": 21,
+              "nationality": "CH",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Simon Pagenaud",
+              "number": 15,
+              "nationality": "FR",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Oriol Servià",
+              "number": 7,
+              "nationality": "ES",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Graham Rahal",
+              "number": 2,
+              "nationality": "US",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Ryan Dalziel",
+              "number": 28,
+              "nationality": "UK",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Dan Clarke",
+              "number": 4,
+              "nationality": "UK",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Katherine Legge",
+              "number": 11,
+              "nationality": "UK",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Robert Doornbos",
+              "number": 14,
+              "nationality": "NL",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Alex Tagliani",
+              "number": 8,
+              "nationality": "CA",
+              "team": "RSPORTS Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Alex Figge",
+              "number": 29,
+              "nationality": "US",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 13,
       "grand_prix": "Lexmark Indy 300",
       "date": "2007-10-21",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas/Lanigan Racing"
+      "team": "Newman/Haas/Lanigan Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "GB",
+              "team": "RSPORTS RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Bruno Junqueira",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Robert Doornbos",
+              "number": 14,
+              "nationality": "NL",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Simon Pagenaud",
+              "number": 15,
+              "nationality": "FR",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Nelson Philippe",
+              "number": null,
+              "nationality": "FR",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Alex Tagliani",
+              "number": 8,
+              "nationality": "CA",
+              "team": "RSPORTS Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Neel Jani",
+              "number": 21,
+              "nationality": "CH",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "David Martinez",
+              "number": 7,
+              "nationality": "MX",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Graham Rahal",
+              "number": 2,
+              "nationality": "US",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Mario Domínguez",
+              "number": 28,
+              "nationality": "MX",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Alex Figge",
+              "number": 29,
+              "nationality": "US",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Katherine Legge",
+              "number": 11,
+              "nationality": "UK",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Dan Clarke",
+              "number": 4,
+              "nationality": "UK",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 14,
       "grand_prix": "Gran Premio Tecate",
       "date": "2007-11-11",
       "winner": "Sébastien Bourdais",
-      "team": "Newman/Haas/Lanigan Racing"
+      "team": "Newman/Haas/Lanigan Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Graham Rahal",
+              "number": 2,
+              "nationality": "US",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Simon Pagenaud",
+              "number": 15,
+              "nationality": "FR",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Bruno Junqueira",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Mario Domínguez",
+              "number": 28,
+              "nationality": "MX",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Neel Jani",
+              "number": 21,
+              "nationality": "CH",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "GB",
+              "team": "RSPORTS RuSPORT",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Alex Figge",
+              "number": 29,
+              "nationality": "US",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Nelson Philippe",
+              "number": null,
+              "nationality": "FR",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Alex Tagliani",
+              "number": 8,
+              "nationality": "CA",
+              "team": "RSPORTS Rocketsports Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "David Martinez",
+              "number": 7,
+              "nationality": "MX",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Katherine Legge",
+              "number": 11,
+              "nationality": "UK",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Robert Doornbos",
+              "number": 14,
+              "nationality": "NL",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Dan Clarke",
+              "number": 4,
+              "nationality": "UK",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Sébastien Bourdais",
+              "number": 1,
+              "nationality": "FR",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": 364,
+              "champion": true
+            },
+            {
+              "pos": 2,
+              "driver": "Justin Wilson",
+              "number": 9,
+              "nationality": "GB",
+              "team": "RSPORTS RuSPORT",
+              "team_nationality": null,
+              "points": 281,
+              "champion": false
+            },
+            {
+              "pos": 3,
+              "driver": "Robert Doornbos",
+              "number": 14,
+              "nationality": "NL",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": 268,
+              "champion": false
+            },
+            {
+              "pos": 4,
+              "driver": "Will Power",
+              "number": 5,
+              "nationality": "AU",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": 262,
+              "champion": false
+            },
+            {
+              "pos": 5,
+              "driver": "Graham Rahal",
+              "number": 2,
+              "nationality": "US",
+              "team": "Newman/Haas/Lanigan Racing",
+              "team_nationality": null,
+              "points": 243,
+              "champion": false
+            },
+            {
+              "pos": 6,
+              "driver": "Oriol Servià",
+              "number": 22,
+              "nationality": "ES",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": 237,
+              "champion": false
+            },
+            {
+              "pos": 7,
+              "driver": "Bruno Junqueira",
+              "number": 19,
+              "nationality": "BR",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": 233,
+              "champion": false
+            },
+            {
+              "pos": 8,
+              "driver": "Simon Pagenaud",
+              "number": 15,
+              "nationality": "FR",
+              "team": "Team Australia",
+              "team_nationality": null,
+              "points": 232,
+              "champion": false
+            },
+            {
+              "pos": 9,
+              "driver": "Neel Jani",
+              "number": 21,
+              "nationality": "CH",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": 231,
+              "champion": false
+            },
+            {
+              "pos": 10,
+              "driver": "Alex Tagliani",
+              "number": 8,
+              "nationality": "CA",
+              "team": "RSPORTS Rocketsports Racing",
+              "team_nationality": null,
+              "points": 205,
+              "champion": false
+            },
+            {
+              "pos": 11,
+              "driver": "Paul Tracy",
+              "number": 3,
+              "nationality": "CA",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": 171,
+              "champion": false
+            },
+            {
+              "pos": 12,
+              "driver": "Tristan Gommendy",
+              "number": 22,
+              "nationality": "FR",
+              "team": "PKV Racing",
+              "team_nationality": null,
+              "points": 140,
+              "champion": false
+            },
+            {
+              "pos": 13,
+              "driver": "Dan Clarke",
+              "number": 4,
+              "nationality": "UK",
+              "team": "Minardi Team USA",
+              "team_nationality": null,
+              "points": 129,
+              "champion": false
+            },
+            {
+              "pos": 14,
+              "driver": "Ryan Dalziel",
+              "number": 28,
+              "nationality": "UK",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": 116,
+              "champion": false
+            },
+            {
+              "pos": 15,
+              "driver": "Katherine Legge",
+              "number": 11,
+              "nationality": "UK",
+              "team": "Dale Coyne Racing",
+              "team_nationality": null,
+              "points": 108,
+              "champion": false
+            },
+            {
+              "pos": 16,
+              "driver": "Jan Heylen",
+              "number": null,
+              "nationality": "BE",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": 104,
+              "champion": false
+            },
+            {
+              "pos": 17,
+              "driver": "Alex Figge",
+              "number": 29,
+              "nationality": "US",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": 95,
+              "champion": false
+            },
+            {
+              "pos": 18,
+              "driver": "Mario Domínguez",
+              "number": 28,
+              "nationality": "MX",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": 78,
+              "champion": false
+            },
+            {
+              "pos": 19,
+              "driver": "Nelson Philippe",
+              "number": null,
+              "nationality": "FR",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": 28,
+              "champion": false
+            },
+            {
+              "pos": 20,
+              "driver": "David Martínez",
+              "number": 7,
+              "nationality": "MX",
+              "team": "Forsythe Racing",
+              "team_nationality": null,
+              "points": 18,
+              "champion": false
+            },
+            {
+              "pos": 21,
+              "driver": "Matt Halliday",
+              "number": null,
+              "nationality": "NZ",
+              "team": "Conquest Racing",
+              "team_nationality": null,
+              "points": 18,
+              "champion": false
+            },
+            {
+              "pos": 22,
+              "driver": "Roberto Moreno",
+              "number": 29,
+              "nationality": "BR",
+              "team": "Pacific Coast Motorsports",
+              "team_nationality": null,
+              "points": 9,
+              "champion": false
+            }
+          ]
+        }
+      }
     }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/2007_Champ_Car_season"
   ]
 }

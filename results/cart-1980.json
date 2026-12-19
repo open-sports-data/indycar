@@ -8,70 +8,2870 @@
       "grand_prix": "Datsun Twin 200",
       "date": "1980-04-13",
       "winner": "Johnny Rutherford",
-      "team": "Chaparral Cars"
+      "team": "Chaparral Cars",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Johnny Rutherford",
+              "number": 4,
+              "nationality": "US",
+              "team": "Chaparral Cars",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Tom Sneva",
+              "number": 7,
+              "nationality": "US",
+              "team": "Jerry O'Connell Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Spike Gehlhausen",
+              "number": 55,
+              "nationality": "US",
+              "team": "Bob Fletcher Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Tom Bagley",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Gordon Smiley",
+              "number": 60,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Bill Alsup",
+              "number": 41,
+              "nationality": "US",
+              "team": "Alsup Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Dick Ferguson",
+              "number": 23,
+              "nationality": "US",
+              "team": "Sanett Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Roger Mears",
+              "number": 72,
+              "nationality": "US",
+              "team": "Hodgdon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Jan Sneva",
+              "number": 50,
+              "nationality": "US",
+              "team": "BFM Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Ron Shuman",
+              "number": 75,
+              "nationality": "US",
+              "team": "| Stanton Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 12,
+              "driver": "John Wood",
+              "number": 42,
+              "nationality": "US",
+              "team": "| Mergard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Sheldon Kinser",
+              "number": 24,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Herm Johnson",
+              "number": 28,
+              "nationality": "US",
+              "team": "Menard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Phil Caliva",
+              "number": 47,
+              "nationality": "US",
+              "team": "Alsup Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Al Unser",
+              "number": 5,
+              "nationality": "US",
+              "team": "Longhorn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Bill Tempero",
+              "number": 15,
+              "nationality": "US",
+              "team": "Tempero Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Pancho Carter",
+              "number": 10,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Mike Mosley",
+              "number": 48,
+              "nationality": "US",
+              "team": "All American Racers",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Pete Halsmer",
+              "number": 34,
+              "nationality": "US",
+              "team": "Wysard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Rick Mears",
+              "number": 1,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Ross Davis",
+              "number": 22,
+              "nationality": "US",
+              "team": "Davis Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Bobby Unser",
+              "number": 11,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Rick Muther",
+              "number": 38,
+              "nationality": "US",
+              "team": "Pacific Coast Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Joe Saldana",
+              "number": 69,
+              "nationality": "US",
+              "team": "Hoffman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 2,
       "grand_prix": "Indianapolis 500",
       "date": "1980-05-25",
       "winner": "Johnny Rutherford",
-      "team": "Chaparral Cars"
+      "team": "Chaparral Cars",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Johnny Rutherford",
+              "number": 4,
+              "nationality": "US",
+              "team": "Chaparral Cars",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Tom Sneva",
+              "number": 9,
+              "nationality": "US",
+              "team": "Jerry O'Connell Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Gary Bettenhausen",
+              "number": 46,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Rick Mears",
+              "number": 1,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Pancho Carter",
+              "number": 10,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Tom Bigelow",
+              "number": 43,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Tim Richmond",
+              "number": 21,
+              "nationality": "US",
+              "team": "Mach I Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Greg Leffler",
+              "number": 44,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Billy Engelhart",
+              "number": 29,
+              "nationality": "US",
+              "team": "Beaudoin Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Bill Vukovich II",
+              "number": 2,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Don Whittington",
+              "number": 96,
+              "nationality": "US",
+              "team": "Whittington Bros. Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "A. J. Foyt",
+              "number": 14,
+              "nationality": "US",
+              "team": "Gilmore Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "George Snider",
+              "number": 16,
+              "nationality": "US",
+              "team": "Gilmore Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Dennis Firestone",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Rhoades Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Jerry Sneva",
+              "number": 7,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Hurley Haywood",
+              "number": 99,
+              "nationality": "US",
+              "team": "Lindsey Hopkins Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Bobby Unser",
+              "number": 11,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Mario Andretti",
+              "number": 12,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Jerry Karl",
+              "number": 38,
+              "nationality": "US",
+              "team": "Karl Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Dick Simon",
+              "number": 8,
+              "nationality": "US",
+              "team": "Vollstedt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Roger Rager",
+              "number": 66,
+              "nationality": "US",
+              "team": "Rager Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Jim McElreath",
+              "number": 23,
+              "nationality": "US",
+              "team": "McElreath Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Gordon Smiley",
+              "number": 70,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Johnny Parsons",
+              "number": 15,
+              "nationality": "US",
+              "team": "Lindsey Hopkins Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Al Unser",
+              "number": 5,
+              "nationality": "US",
+              "team": "Longhorn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 28,
+              "driver": "Tom Bagley",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 29,
+              "driver": "Spike Gehlhausen",
+              "number": 35,
+              "nationality": "US",
+              "team": "Bob Fletcher Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 30,
+              "driver": "Bill Whittington",
+              "number": 94,
+              "nationality": "US",
+              "team": "Whittington Bros. Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 31,
+              "driver": "Dick Ferguson",
+              "number": 26,
+              "nationality": "US",
+              "team": "Sanett Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 32,
+              "driver": "Mike Mosley",
+              "number": 48,
+              "nationality": "US",
+              "team": "All American Racers",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 33,
+              "driver": "Larry Cannon",
+              "number": 95,
+              "nationality": "US",
+              "team": "Cannon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 3,
       "grand_prix": "Gould Rex Mays Classic",
       "date": "1980-06-08",
       "winner": "Bobby Unser",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bobby Unser",
+              "number": 11,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Johnny Rutherford",
+              "number": 4,
+              "nationality": "US",
+              "team": "Chaparral Cars",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Pancho Carter",
+              "number": 10,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Rick Mears",
+              "number": 1,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Tom Sneva",
+              "number": 9,
+              "nationality": "US",
+              "team": "Jerry O'Connell Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Cliff Hucul",
+              "number": 81,
+              "nationality": "CA",
+              "team": "O'Hanlon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Jerry Sneva",
+              "number": 7,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Bill Alsup",
+              "number": 41,
+              "nationality": "US",
+              "team": "Alsup Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Billy Engelhart",
+              "number": 29,
+              "nationality": "US",
+              "team": "Beaudoin Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Sheldon Kinser",
+              "number": 24,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Gary Bettenhausen",
+              "number": 46,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Dick Simon",
+              "number": 8,
+              "nationality": "US",
+              "team": "Vollstedt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Jerry Karl",
+              "number": 38,
+              "nationality": "US",
+              "team": "Karl Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Howdy Holmes",
+              "number": 43,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Bill Tempero",
+              "number": 65,
+              "nationality": "US",
+              "team": "Tempero Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Herm Johnson",
+              "number": 28,
+              "nationality": "US",
+              "team": "Menard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Rick Muther",
+              "number": 82,
+              "nationality": "US",
+              "team": "Pacific Coast Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Billie Harvey",
+              "number": 97,
+              "nationality": "US",
+              "team": "Grant King Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 20,
+              "driver": "Al Unser",
+              "number": 5,
+              "nationality": "US",
+              "team": "Longhorn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Bill Vukovich II",
+              "number": 2,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Phil Threshie",
+              "number": 30,
+              "nationality": "US",
+              "team": "Machinists Union Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Tom Bagley",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 4,
       "grand_prix": "True Value 500",
       "date": "1980-06-22",
       "winner": "Bobby Unser",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bobby Unser",
+              "number": 11,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Johnny Rutherford",
+              "number": 4,
+              "nationality": "US",
+              "team": "Chaparral Cars",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Tom Sneva",
+              "number": 9,
+              "nationality": "US",
+              "team": "Jerry O'Connell Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Bill Alsup",
+              "number": 41,
+              "nationality": "US",
+              "team": "Alsup Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Vern Schuppan",
+              "number": 34,
+              "nationality": "AU",
+              "team": "Wysard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Pancho Carter",
+              "number": 10,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Sheldon Kinser",
+              "number": 24,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Howdy Holmes",
+              "number": 43,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Larry Cannon",
+              "number": 95,
+              "nationality": "US",
+              "team": "Cannon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Lee Kunzman",
+              "number": 81,
+              "nationality": "US",
+              "team": "O'Hanlon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Herm Johnson",
+              "number": 28,
+              "nationality": "US",
+              "team": "Menard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Rick Mears",
+              "number": 1,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Billy Engelhart",
+              "number": 29,
+              "nationality": "US",
+              "team": "Beaudoin Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Jerry Sneva",
+              "number": 7,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Jerry Karl",
+              "number": 38,
+              "nationality": "US",
+              "team": "Karl Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Phil Caliva",
+              "number": 47,
+              "nationality": "US",
+              "team": "Alsup Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Mario Andretti",
+              "number": 12,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "A. J. Foyt",
+              "number": 14,
+              "nationality": "US",
+              "team": "Gilmore Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "John Martin",
+              "number": 37,
+              "nationality": "US",
+              "team": "J J Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Dick Simon",
+              "number": 8,
+              "nationality": "US",
+              "team": "Vollstedt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Joe Saldana",
+              "number": 59,
+              "nationality": "US",
+              "team": "Hoffman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Mike Mosley",
+              "number": 48,
+              "nationality": "US",
+              "team": "All American Racers",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Al Unser",
+              "number": 5,
+              "nationality": "US",
+              "team": "Longhorn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Phil Threshie",
+              "number": 30,
+              "nationality": "US",
+              "team": "Machinists Union Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Roger Rager",
+              "number": 66,
+              "nationality": "US",
+              "team": "Rager Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Jim McElreath",
+              "number": 97,
+              "nationality": "US",
+              "team": "Grant King Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 28,
+              "driver": "Bill Vukovich II",
+              "number": 2,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 29,
+              "driver": "Tom Bagley",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 30,
+              "driver": "Dennis Firestone",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Rhoades Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 31,
+              "driver": "Al Loquasto",
+              "number": 86,
+              "nationality": "US",
+              "team": "Pacific Coast Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 32,
+              "driver": "Tony Bettenhausen Jr.",
+              "number": 32,
+              "nationality": "US",
+              "team": "Medlin Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 33,
+              "driver": "Gary Bettenhausen",
+              "number": 46,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 5,
       "grand_prix": "Red Roof Inns 250",
       "date": "1980-07-13",
       "winner": "Johnny Rutherford",
-      "team": "Chaparral Cars"
+      "team": "Chaparral Cars",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Johnny Rutherford",
+              "number": 4,
+              "nationality": "US",
+              "team": "Chaparral Cars",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Bill Alsup",
+              "number": 41,
+              "nationality": "US",
+              "team": "Alsup Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Roger Mears",
+              "number": 86,
+              "nationality": "US",
+              "team": "Grant King Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Vern Schuppan",
+              "number": 34,
+              "nationality": "AU",
+              "team": "Wysard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Tom Gloy",
+              "number": 61,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Pancho Carter",
+              "number": 10,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Roger Rager",
+              "number": 66,
+              "nationality": "US",
+              "team": "Rager Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Rick Mears",
+              "number": 1,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Rick Muther",
+              "number": 82,
+              "nationality": "US",
+              "team": "Pacific Coast Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Tom Sneva",
+              "number": 9,
+              "nationality": "US",
+              "team": "Jerry O'Connell Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 12,
+              "driver": "Phil Caliva",
+              "number": 47,
+              "nationality": "US",
+              "team": "Alsup Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Al Unser",
+              "number": 5,
+              "nationality": "US",
+              "team": "Longhorn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Howdy Holmes",
+              "number": 43,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Bobby Unser",
+              "number": 11,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "John Martin",
+              "number": 36,
+              "nationality": "US",
+              "team": "J J Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Bill Tempero",
+              "number": 65,
+              "nationality": "US",
+              "team": "Tempero Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Jerry Karl",
+              "number": 38,
+              "nationality": "US",
+              "team": "Karl Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "John Mahler",
+              "number": 92,
+              "nationality": "US",
+              "team": "Intercomp",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Gary Bettenhausen",
+              "number": 46,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Tim Richmond",
+              "number": 21,
+              "nationality": "US",
+              "team": "Mach I Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "John Wood",
+              "number": 42,
+              "nationality": "US",
+              "team": "| Mergard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Sheldon Kinser",
+              "number": 24,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 6,
       "grand_prix": "Norton Twin 200",
       "date": "1980-07-20",
       "winner": "Johnny Rutherford",
-      "team": "Chaparral Cars"
+      "team": "Chaparral Cars",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Johnny Rutherford",
+              "number": 4,
+              "nationality": "US",
+              "team": "Chaparral Cars",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Bobby Unser",
+              "number": 11,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Pancho Carter",
+              "number": 10,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Rick Mears",
+              "number": 1,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Tom Sneva",
+              "number": 9,
+              "nationality": "US",
+              "team": "Jerry O'Connell Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Al Unser",
+              "number": 5,
+              "nationality": "US",
+              "team": "Longhorn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Tom Bagley",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Gary Bettenhausen",
+              "number": 46,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Bill Alsup",
+              "number": 41,
+              "nationality": "US",
+              "team": "Alsup Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Howdy Holmes",
+              "number": 43,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Spike Gehlhausen",
+              "number": 35,
+              "nationality": "US",
+              "team": "Bob Fletcher Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Dick Ferguson",
+              "number": 81,
+              "nationality": "US",
+              "team": "| Woodward Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Dennis Firestone",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Rhoades Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Jerry Karl",
+              "number": 38,
+              "nationality": "US",
+              "team": "Karl Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Sheldon Kinser",
+              "number": 24,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Bill Tempero",
+              "number": 65,
+              "nationality": "US",
+              "team": "Tempero Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Dick Simon",
+              "number": 8,
+              "nationality": "US",
+              "team": "Vollstedt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "John Martin",
+              "number": 37,
+              "nationality": "US",
+              "team": "J J Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Larry Cannon",
+              "number": 95,
+              "nationality": "US",
+              "team": "Cannon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Johnny Parsons",
+              "number": 51,
+              "nationality": "US",
+              "team": "Lindsey Hopkins Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Joe Saldana",
+              "number": 59,
+              "nationality": "US",
+              "team": "Hoffman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Roger Rager",
+              "number": 66,
+              "nationality": "US",
+              "team": "Rager Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Rick Muther",
+              "number": 82,
+              "nationality": "US",
+              "team": "Pacific Coast Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Tim Richmond",
+              "number": 21,
+              "nationality": "US",
+              "team": "Mach I Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 7,
       "grand_prix": "Kent Oil 150",
       "date": "1980-08-03",
       "winner": "Bobby Unser",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bobby Unser",
+              "number": 11,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Rick Mears",
+              "number": 1,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Tom Sneva",
+              "number": 9,
+              "nationality": "US",
+              "team": "Jerry O'Connell Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Johnny Rutherford",
+              "number": 4,
+              "nationality": "US",
+              "team": "Chaparral Cars",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Tom Bagley",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Pancho Carter",
+              "number": 10,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Bill Alsup",
+              "number": 41,
+              "nationality": "US",
+              "team": "Alsup Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Jerry Karl",
+              "number": 38,
+              "nationality": "US",
+              "team": "Karl Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Rick Muther",
+              "number": 82,
+              "nationality": "US",
+              "team": "Pacific Coast Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Gary Bettenhausen",
+              "number": 46,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Jim McElreath",
+              "number": 23,
+              "nationality": "US",
+              "team": "McElreath Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Howdy Holmes",
+              "number": 43,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "John Mahler",
+              "number": 92,
+              "nationality": "US",
+              "team": "Intercomp",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Bill Tempero",
+              "number": 65,
+              "nationality": "US",
+              "team": "Tempero Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Roger Mears",
+              "number": 97,
+              "nationality": "US",
+              "team": "Grant King Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Dick Simon",
+              "number": 8,
+              "nationality": "US",
+              "team": "Vollstedt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Vern Schuppan",
+              "number": 34,
+              "nationality": "AU",
+              "team": "Wysard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Al Unser",
+              "number": 5,
+              "nationality": "US",
+              "team": "Longhorn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Sheldon Kinser",
+              "number": 24,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 8,
       "grand_prix": "Tony Bettenhausen Classic",
       "date": "1980-08-10",
       "winner": "Johnny Rutherford",
-      "team": "Chaparral Cars"
+      "team": "Chaparral Cars",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Johnny Rutherford",
+              "number": 4,
+              "nationality": "US",
+              "team": "Chaparral Cars",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Rick Mears",
+              "number": 1,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Bobby Unser",
+              "number": 11,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Tom Bagley",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Spike Gehlhausen",
+              "number": 35,
+              "nationality": "US",
+              "team": "Bob Fletcher Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Bill Tempero",
+              "number": 65,
+              "nationality": "US",
+              "team": "Tempero Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Dick Simon",
+              "number": 8,
+              "nationality": "US",
+              "team": "Vollstedt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Roger Rager",
+              "number": 66,
+              "nationality": "US",
+              "team": "Rager Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Jim McElreath",
+              "number": 23,
+              "nationality": "US",
+              "team": "McElreath Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Billy Engelhart",
+              "number": 29,
+              "nationality": "US",
+              "team": "Beaudoin Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Herm Johnson",
+              "number": 28,
+              "nationality": "US",
+              "team": "Menard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Joe Saldana",
+              "number": 59,
+              "nationality": "US",
+              "team": "Hoffman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Al Unser",
+              "number": 5,
+              "nationality": "US",
+              "team": "Longhorn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Tom Bigelow",
+              "number": 43,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "John Martin",
+              "number": 37,
+              "nationality": "US",
+              "team": "J J Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Tom Sneva",
+              "number": 9,
+              "nationality": "US",
+              "team": "Jerry O'Connell Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Sheldon Kinser",
+              "number": 2,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "John Mahler",
+              "number": 92,
+              "nationality": "US",
+              "team": "Intercomp",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Bill Vukovich II",
+              "number": 24,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Mike Mosley",
+              "number": 21,
+              "nationality": "US",
+              "team": "Mach I Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Bill Alsup",
+              "number": 41,
+              "nationality": "US",
+              "team": "Alsup Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Pancho Carter",
+              "number": 10,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Jerry Karl",
+              "number": 38,
+              "nationality": "US",
+              "team": "Karl Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Jerry Sneva",
+              "number": 7,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Roger Mears",
+              "number": 97,
+              "nationality": "US",
+              "team": "Grant King Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 9,
       "grand_prix": "California 500",
       "date": "1980-08-31",
       "winner": "Bobby Unser",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Bobby Unser",
+              "number": 11,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Johnny Rutherford",
+              "number": 4,
+              "nationality": "US",
+              "team": "Chaparral Cars",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Rick Mears",
+              "number": 1,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Al Unser",
+              "number": 5,
+              "nationality": "US",
+              "team": "Longhorn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Tom Gloy",
+              "number": 61,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Dennis Firestone",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Rhoades Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Pancho Carter",
+              "number": 10,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Rick Muther",
+              "number": 82,
+              "nationality": "US",
+              "team": "Pacific Coast Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Dick Ferguson",
+              "number": 81,
+              "nationality": "US",
+              "team": "| Woodward Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Vern Schuppan",
+              "number": 34,
+              "nationality": "AU",
+              "team": "Wysard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Roger Rager",
+              "number": 66,
+              "nationality": "US",
+              "team": "Rager Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Sheldon Kinser",
+              "number": 24,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Herm Johnson",
+              "number": 28,
+              "nationality": "US",
+              "team": "Menard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Mike Chandler",
+              "number": 72,
+              "nationality": "US",
+              "team": "Hodgdon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Tom Bagley",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Bill Alsup",
+              "number": 41,
+              "nationality": "US",
+              "team": "Alsup Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Mike Mosley",
+              "number": 21,
+              "nationality": "US",
+              "team": "Mach I Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Bill Tempero",
+              "number": 65,
+              "nationality": "US",
+              "team": "Tempero Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Greg Leffler",
+              "number": 44,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Phil Caliva",
+              "number": 47,
+              "nationality": "US",
+              "team": "Alsup Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Johnny Parsons",
+              "number": 15,
+              "nationality": "US",
+              "team": "Lindsey Hopkins Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Larry Cannon",
+              "number": 95,
+              "nationality": "US",
+              "team": "Cannon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "John Martin",
+              "number": 37,
+              "nationality": "US",
+              "team": "J J Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 26,
+              "driver": "Tom Sneva",
+              "number": 9,
+              "nationality": "US",
+              "team": "Jerry O'Connell Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 27,
+              "driver": "Jerry Karl",
+              "number": 38,
+              "nationality": "US",
+              "team": "Karl Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 28,
+              "driver": "Billy Engelhart",
+              "number": 29,
+              "nationality": "US",
+              "team": "Beaudoin Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 29,
+              "driver": "Chip Mead",
+              "number": 91,
+              "nationality": "US",
+              "team": "Intercomp",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 30,
+              "driver": "John Mahler",
+              "number": 92,
+              "nationality": "US",
+              "team": "Intercomp",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 31,
+              "driver": "Gary Bettenhausen",
+              "number": 46,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 32,
+              "driver": "Jeff Heywood",
+              "number": 86,
+              "nationality": "US",
+              "team": "Pacific Coast Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 33,
+              "driver": "Spike Gehlhausen",
+              "number": 35,
+              "nationality": "US",
+              "team": "Bob Fletcher Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 34,
+              "driver": "Bill Vukovich II",
+              "number": 2,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 35,
+              "driver": "Larry Dickson",
+              "number": 30,
+              "nationality": "US",
+              "team": "Machinists Union Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 36,
+              "driver": "Jerry Sneva",
+              "number": 43,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 37,
+              "driver": "Dick Simon",
+              "number": 8,
+              "nationality": "US",
+              "team": "Vollstedt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 10,
       "grand_prix": "Gould Grand Prix",
       "date": "1980-09-20",
       "winner": "Mario Andretti",
-      "team": "Team Penske"
+      "team": "Team Penske",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mario Andretti",
+              "number": 12,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Bobby Unser",
+              "number": 11,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Rick Mears",
+              "number": 1,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Johnny Rutherford",
+              "number": 4,
+              "nationality": "US",
+              "team": "Chaparral Cars",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Al Unser",
+              "number": 5,
+              "nationality": "US",
+              "team": "Longhorn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Tom Sneva",
+              "number": 9,
+              "nationality": "US",
+              "team": "Jerry O'Connell Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Pancho Carter",
+              "number": 10,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Tom Bagley",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Tom Gloy",
+              "number": 61,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Bill Alsup",
+              "number": 41,
+              "nationality": "US",
+              "team": "Alsup Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Danny Ongais",
+              "number": 43,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 12,
+              "driver": "Jerry Sneva",
+              "number": 81,
+              "nationality": "US",
+              "team": "O'Hanlon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 13,
+              "driver": "Herm Johnson",
+              "number": 28,
+              "nationality": "US",
+              "team": "Menard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 14,
+              "driver": "Sheldon Kinser",
+              "number": 24,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 15,
+              "driver": "Greg Leffler",
+              "number": 44,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 16,
+              "driver": "Bill Tempero",
+              "number": 65,
+              "nationality": "US",
+              "team": "Tempero Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 17,
+              "driver": "Bob Frey",
+              "number": 69,
+              "nationality": "US",
+              "team": "Hoffman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 18,
+              "driver": "Salt Walther",
+              "number": 81,
+              "nationality": "US",
+              "team": "Walmotor",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 19,
+              "driver": "Gary Bettenhausen",
+              "number": 46,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Gordon Smiley",
+              "number": 35,
+              "nationality": "US",
+              "team": "Bob Fletcher Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Joe Saldana",
+              "number": 59,
+              "nationality": "US",
+              "team": "Hoffman Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Larry Cannon",
+              "number": 95,
+              "nationality": "US",
+              "team": "Cannon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Johnny Parsons",
+              "number": 15,
+              "nationality": "US",
+              "team": "Lindsey Hopkins Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Bill Vukovich II",
+              "number": 2,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ]
+        }
+      }
     },
     {
       "round": 11,
@@ -85,7 +2885,938 @@
       "grand_prix": "Miller High Life 150 in Memory of Bobby Ball",
       "date": "1980-11-08",
       "winner": "Tom Sneva",
-      "team": "Jerry O'Connell Racing"
+      "team": "Jerry O'Connell Racing",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tom Sneva",
+              "number": 9,
+              "nationality": "US",
+              "team": "Jerry O'Connell Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 2,
+              "driver": "Mario Andretti",
+              "number": 12,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 3,
+              "driver": "Gary Bettenhausen",
+              "number": 46,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 4,
+              "driver": "Sheldon Kinser",
+              "number": 24,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 5,
+              "driver": "Dennis Firestone",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Rhoades Competition",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 6,
+              "driver": "Pete Halsmer",
+              "number": 34,
+              "nationality": "US",
+              "team": "Wysard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 7,
+              "driver": "Rick Mears",
+              "number": 1,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 8,
+              "driver": "Herm Johnson",
+              "number": 28,
+              "nationality": "US",
+              "team": "Menard Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 9,
+              "driver": "Jerry Karl",
+              "number": 38,
+              "nationality": "US",
+              "team": "Karl Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 10,
+              "driver": "Roger Rager",
+              "number": 66,
+              "nationality": "US",
+              "team": "Rager Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "finished"
+            },
+            {
+              "pos": 11,
+              "driver": "Bill Tempero",
+              "number": 65,
+              "nationality": "US",
+              "team": "Tempero Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 12,
+              "driver": "Bill Vukovich II",
+              "number": 2,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 13,
+              "driver": "Johnny Rutherford",
+              "number": 4,
+              "nationality": "US",
+              "team": "Chaparral Cars",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 14,
+              "driver": "Jerry Miller",
+              "number": 97,
+              "nationality": "US",
+              "team": "Grant King Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 15,
+              "driver": "Al Unser",
+              "number": 5,
+              "nationality": "US",
+              "team": "Longhorn Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 16,
+              "driver": "Tom Bagley",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 17,
+              "driver": "Billy Engelhart",
+              "number": 29,
+              "nationality": "US",
+              "team": "Beaudoin Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 18,
+              "driver": "Larry Cannon",
+              "number": 95,
+              "nationality": "US",
+              "team": "Cannon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 19,
+              "driver": "Pancho Carter",
+              "number": 10,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 20,
+              "driver": "Greg Leffler",
+              "number": 43,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 21,
+              "driver": "Bill Alsup",
+              "number": 41,
+              "nationality": "US",
+              "team": "Alsup Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 22,
+              "driver": "Larry Dickson",
+              "number": 30,
+              "nationality": "US",
+              "team": "Machinists Union Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 23,
+              "driver": "Jerry Sneva",
+              "number": 81,
+              "nationality": "US",
+              "team": "O'Hanlon Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 24,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            },
+            {
+              "pos": 25,
+              "driver": "Dick Simon",
+              "number": 8,
+              "nationality": "US",
+              "team": "Vollstedt Enterprises",
+              "team_nationality": null,
+              "points": null,
+              "status": "DNF"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Johnny Rutherford",
+              "number": 4,
+              "nationality": "US",
+              "team": "Chaparral Cars",
+              "team_nationality": null,
+              "points": 4723,
+              "champion": true
+            },
+            {
+              "pos": 2,
+              "driver": "Bobby Unser",
+              "number": 11,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": 3714,
+              "champion": false
+            },
+            {
+              "pos": 3,
+              "driver": "Tom Sneva",
+              "number": 9,
+              "nationality": "US",
+              "team": "Jerry O'Connell Racing",
+              "team_nationality": null,
+              "points": 2930,
+              "champion": false
+            },
+            {
+              "pos": 4,
+              "driver": "Rick Mears",
+              "number": 1,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": 2866,
+              "champion": false
+            },
+            {
+              "pos": 5,
+              "driver": "Pancho Carter",
+              "number": 10,
+              "nationality": "US",
+              "team": "Alex Morales Motorsports",
+              "team_nationality": null,
+              "points": 1855,
+              "champion": false
+            },
+            {
+              "pos": 6,
+              "driver": "Gordon Johncock",
+              "number": 20,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": 1572,
+              "champion": false
+            },
+            {
+              "pos": 7,
+              "driver": "Bill Alsup",
+              "number": 41,
+              "nationality": "US",
+              "team": "Alsup Racing",
+              "team_nationality": null,
+              "points": 1214,
+              "champion": false
+            },
+            {
+              "pos": 8,
+              "driver": "Al Unser",
+              "number": 5,
+              "nationality": "US",
+              "team": "Longhorn Racing",
+              "team_nationality": null,
+              "points": 1153,
+              "champion": false
+            },
+            {
+              "pos": 9,
+              "driver": "Gary Bettenhausen",
+              "number": 46,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": 1057,
+              "champion": false
+            },
+            {
+              "pos": 10,
+              "driver": "Vern Schuppan",
+              "number": 89,
+              "nationality": "AU",
+              "team": "Jerry O'Connell Racing",
+              "team_nationality": null,
+              "points": 806,
+              "champion": false
+            },
+            {
+              "pos": 11,
+              "driver": "Tom Bagley",
+              "number": 40,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": 794,
+              "champion": false
+            },
+            {
+              "pos": 12,
+              "driver": "Dennis Firestone",
+              "number": 18,
+              "nationality": "AU",
+              "team": "Rhoades Competition",
+              "team_nationality": null,
+              "points": 743,
+              "champion": false
+            },
+            {
+              "pos": 13,
+              "driver": "Sheldon Kinser",
+              "number": 24,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": 697,
+              "champion": false
+            },
+            {
+              "pos": 14,
+              "driver": "Tom Gloy",
+              "number": 61,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": 680,
+              "champion": false
+            },
+            {
+              "pos": 15,
+              "driver": "Danny Ongais",
+              "number": 25,
+              "nationality": "US",
+              "team": "Interscope Racing",
+              "team_nationality": null,
+              "points": 601,
+              "champion": false
+            },
+            {
+              "pos": 16,
+              "driver": "Mario Andretti",
+              "number": 12,
+              "nationality": "US",
+              "team": "Team Penske",
+              "team_nationality": null,
+              "points": 580,
+              "champion": false
+            },
+            {
+              "pos": 17,
+              "driver": "Spike Gehlhausen",
+              "number": 35,
+              "nationality": "US",
+              "team": "Bob Fletcher Racing",
+              "team_nationality": null,
+              "points": 473,
+              "champion": false
+            },
+            {
+              "pos": 18,
+              "driver": "Roger Rager",
+              "number": 66,
+              "nationality": "US",
+              "team": "Rager Racing",
+              "team_nationality": null,
+              "points": 381,
+              "champion": false
+            },
+            {
+              "pos": 19,
+              "driver": "Rick Muther",
+              "number": 38,
+              "nationality": "US",
+              "team": "Pacific Coast Racing",
+              "team_nationality": null,
+              "points": 356,
+              "champion": false
+            },
+            {
+              "pos": 20,
+              "driver": "Bill Tempero",
+              "number": 65,
+              "nationality": "US",
+              "team": "Tempero Racing",
+              "team_nationality": null,
+              "points": 331,
+              "champion": false
+            },
+            {
+              "pos": 21,
+              "driver": "Dick Ferguson",
+              "number": 23,
+              "nationality": "US",
+              "team": "Sanett Racing",
+              "team_nationality": null,
+              "points": 315,
+              "champion": false
+            },
+            {
+              "pos": 22,
+              "driver": "Howdy Holmes",
+              "number": 43,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": 314,
+              "champion": false
+            },
+            {
+              "pos": 23,
+              "driver": "Larry Cannon",
+              "number": 95,
+              "nationality": "US",
+              "team": "Cannon Racing",
+              "team_nationality": null,
+              "points": 299,
+              "champion": false
+            },
+            {
+              "pos": 24,
+              "driver": "Roger Mears",
+              "number": 72,
+              "nationality": "US",
+              "team": "Hodgdon Racing",
+              "team_nationality": null,
+              "points": 272,
+              "champion": false
+            },
+            {
+              "pos": 24,
+              "driver": "Herm Johnson",
+              "number": 28,
+              "nationality": "US",
+              "team": "Menard Racing",
+              "team_nationality": null,
+              "points": 272,
+              "champion": false
+            },
+            {
+              "pos": 26,
+              "driver": "Tom Bigelow",
+              "number": 43,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": 260,
+              "champion": false
+            },
+            {
+              "pos": 27,
+              "driver": "Billy Engelhart",
+              "number": 29,
+              "nationality": "US",
+              "team": "Beaudoin Racing",
+              "team_nationality": null,
+              "points": 246,
+              "champion": false
+            },
+            {
+              "pos": 28,
+              "driver": "Jim McElreath",
+              "number": 16,
+              "nationality": "US",
+              "team": "McElreath Racing",
+              "team_nationality": null,
+              "points": 240,
+              "champion": false
+            },
+            {
+              "pos": 29,
+              "driver": "Jerry Karl",
+              "number": 38,
+              "nationality": "US",
+              "team": "Karl Racing",
+              "team_nationality": null,
+              "points": 215,
+              "champion": false
+            },
+            {
+              "pos": 30,
+              "driver": "Tim Richmond",
+              "number": 21,
+              "nationality": "US",
+              "team": "Mach I Racing",
+              "team_nationality": null,
+              "points": 209,
+              "champion": false
+            },
+            {
+              "pos": 31,
+              "driver": "Dick Simon",
+              "number": 8,
+              "nationality": "US",
+              "team": "Vollstedt Enterprises",
+              "team_nationality": null,
+              "points": 185,
+              "champion": false
+            },
+            {
+              "pos": 32,
+              "driver": "Greg Leffler",
+              "number": 43,
+              "nationality": "US",
+              "team": "AMI Racing",
+              "team_nationality": null,
+              "points": 184,
+              "champion": false
+            },
+            {
+              "pos": 33,
+              "driver": "Gordon Smiley",
+              "number": 60,
+              "nationality": "US",
+              "team": "Patrick Racing",
+              "team_nationality": null,
+              "points": 176,
+              "champion": false
+            },
+            {
+              "pos": 34,
+              "driver": "Lee Kunzman",
+              "number": 59,
+              "nationality": "US",
+              "team": "Hoffman Racing",
+              "team_nationality": null,
+              "points": 150,
+              "champion": false
+            },
+            {
+              "pos": 35,
+              "driver": "Jerry Sneva",
+              "number": 81,
+              "nationality": "US",
+              "team": "O'Hanlon Racing",
+              "team_nationality": null,
+              "points": 149,
+              "champion": false
+            },
+            {
+              "pos": 36,
+              "driver": "Pete Halsmer",
+              "number": 34,
+              "nationality": "US",
+              "team": "Wysard Racing",
+              "team_nationality": null,
+              "points": 128,
+              "champion": false
+            },
+            {
+              "pos": 37,
+              "driver": "Bill Vukovich II",
+              "number": 2,
+              "nationality": "US",
+              "team": "Leader Card Racing",
+              "team_nationality": null,
+              "points": 96,
+              "champion": false
+            },
+            {
+              "pos": 38,
+              "driver": "Cliff Hucul",
+              "number": 81,
+              "nationality": "CA",
+              "team": "O'Hanlon Racing",
+              "team_nationality": null,
+              "points": 90,
+              "champion": false
+            },
+            {
+              "pos": 39,
+              "driver": "Phil Caliva",
+              "number": 47,
+              "nationality": "US",
+              "team": "Alsup Racing",
+              "team_nationality": null,
+              "points": 70,
+              "champion": false
+            },
+            {
+              "pos": 40,
+              "driver": "Jan Sneva",
+              "number": 50,
+              "nationality": "US",
+              "team": "BFM Enterprises",
+              "team_nationality": null,
+              "points": 60,
+              "champion": false
+            },
+            {
+              "pos": 41,
+              "driver": "John Martin",
+              "number": 36,
+              "nationality": "US",
+              "team": "J J Enterprises",
+              "team_nationality": null,
+              "points": 56,
+              "champion": false
+            },
+            {
+              "pos": 41,
+              "driver": "Mike Mosley",
+              "number": 21,
+              "nationality": "US",
+              "team": "Mach I Racing",
+              "team_nationality": null,
+              "points": 56,
+              "champion": false
+            },
+            {
+              "pos": 43,
+              "driver": "Joe Saldana",
+              "number": 59,
+              "nationality": "US",
+              "team": "Hoffman Racing",
+              "team_nationality": null,
+              "points": 50,
+              "champion": false
+            },
+            {
+              "pos": 44,
+              "driver": "A. J. Foyt",
+              "number": 14,
+              "nationality": "US",
+              "team": "Gilmore Racing",
+              "team_nationality": null,
+              "points": 45,
+              "champion": false
+            },
+            {
+              "pos": 45,
+              "driver": "Ron Shuman",
+              "number": 75,
+              "nationality": "US",
+              "team": "| Stanton Racing",
+              "team_nationality": null,
+              "points": 40,
+              "champion": false
+            },
+            {
+              "pos": 46,
+              "driver": "Johnny Parsons",
+              "number": 15,
+              "nationality": "US",
+              "team": "Lindsey Hopkins Racing",
+              "team_nationality": null,
+              "points": 36,
+              "champion": false
+            },
+            {
+              "pos": 47,
+              "driver": "John Mahler",
+              "number": 91,
+              "nationality": "US",
+              "team": "Intercomp",
+              "team_nationality": null,
+              "points": 35,
+              "champion": false
+            },
+            {
+              "pos": 48,
+              "driver": "John Wood",
+              "number": 42,
+              "nationality": "US",
+              "team": "| Mergard Racing",
+              "team_nationality": null,
+              "points": 25,
+              "champion": false
+            },
+            {
+              "pos": 48,
+              "driver": "Don Whittington",
+              "number": 96,
+              "nationality": "US",
+              "team": "Whittington Bros. Racing",
+              "team_nationality": null,
+              "points": 25,
+              "champion": false
+            },
+            {
+              "pos": 48,
+              "driver": "Mike Chandler",
+              "number": 72,
+              "nationality": "US",
+              "team": "Hodgdon Racing",
+              "team_nationality": null,
+              "points": 25,
+              "champion": false
+            },
+            {
+              "pos": 48,
+              "driver": "George Snider",
+              "number": 16,
+              "nationality": "US",
+              "team": "Gilmore Racing",
+              "team_nationality": null,
+              "points": 25,
+              "champion": false
+            },
+            {
+              "pos": 52,
+              "driver": "Hurley Haywood",
+              "number": 99,
+              "nationality": "US",
+              "team": "Lindsey Hopkins Racing",
+              "team_nationality": null,
+              "points": 20,
+              "champion": false
+            },
+            {
+              "pos": 53,
+              "driver": "Phil Threshie",
+              "number": 30,
+              "nationality": "US",
+              "team": "Machinists Union Racing",
+              "team_nationality": null,
+              "points": 15,
+              "champion": false
+            },
+            {
+              "pos": 54,
+              "driver": "Larry Dickson",
+              "number": 30,
+              "nationality": "US",
+              "team": "Machinists Union Racing",
+              "team_nationality": null,
+              "points": 10,
+              "champion": false
+            },
+            {
+              "pos": 55,
+              "driver": "Jerry Miller",
+              "number": 97,
+              "nationality": "US",
+              "team": "Grant King Racing",
+              "team_nationality": null,
+              "points": 8,
+              "champion": false
+            },
+            {
+              "pos": 55,
+              "driver": "Daniel Muñiz",
+              "number": 88,
+              "nationality": "MX",
+              "team": "Pronosticos Deportivos",
+              "team_nationality": null,
+              "points": 8,
+              "champion": false
+            },
+            {
+              "pos": 57,
+              "driver": "Bob Frey",
+              "number": 69,
+              "nationality": "US",
+              "team": "Hoffman Racing",
+              "team_nationality": null,
+              "points": 6,
+              "champion": false
+            },
+            {
+              "pos": 57,
+              "driver": "Juan Carlos Bolaños",
+              "number": 91,
+              "nationality": "MX",
+              "team": "Ovaciones",
+              "team_nationality": null,
+              "points": 6,
+              "champion": false
+            },
+            {
+              "pos": 57,
+              "driver": "Salt Walther",
+              "number": 81,
+              "nationality": "US",
+              "team": "Walmotor",
+              "team_nationality": null,
+              "points": 6,
+              "champion": false
+            },
+            {
+              "pos": 57,
+              "driver": "Michel Jourdain",
+              "number": null,
+              "nationality": null,
+              "team": "",
+              "team_nationality": null,
+              "points": 6,
+              "champion": false
+            },
+            {
+              "pos": 57,
+              "driver": "Billie Harvey",
+              "number": 97,
+              "nationality": "US",
+              "team": "Grant King Racing",
+              "team_nationality": null,
+              "points": 6,
+              "champion": false
+            },
+            {
+              "pos": 57,
+              "driver": "Ross Davis",
+              "number": 22,
+              "nationality": "US",
+              "team": "Davis Racing",
+              "team_nationality": null,
+              "points": 6,
+              "champion": false
+            },
+            {
+              "pos": 63,
+              "driver": "Chip Mead",
+              "number": 91,
+              "nationality": "US",
+              "team": "Intercomp",
+              "team_nationality": null,
+              "points": 5,
+              "champion": false
+            },
+            {
+              "pos": 63,
+              "driver": "Bill Whittington",
+              "number": 94,
+              "nationality": "US",
+              "team": "Whittington Bros. Racing",
+              "team_nationality": null,
+              "points": 5,
+              "champion": false
+            },
+            {
+              "pos": 63,
+              "driver": "Al Loquasto",
+              "number": 86,
+              "nationality": "US",
+              "team": "Pacific Coast Racing",
+              "team_nationality": null,
+              "points": 5,
+              "champion": false
+            },
+            {
+              "pos": 63,
+              "driver": "Tony Bettenhausen Jr.",
+              "number": 32,
+              "nationality": "US",
+              "team": "Medlin Racing",
+              "team_nationality": null,
+              "points": 5,
+              "champion": false
+            },
+            {
+              "pos": 63,
+              "driver": "Jeff Heywood",
+              "number": 86,
+              "nationality": "US",
+              "team": "Pacific Coast Racing",
+              "team_nationality": null,
+              "points": 5,
+              "champion": false
+            }
+          ]
+        }
+      }
     }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/1980_CART_PPG_Indy_Car_World_Series"
   ]
 }

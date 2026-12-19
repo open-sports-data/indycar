@@ -1,321 +1,321 @@
 {
-  "competition": "CART",
-  "season": "cart-1989",
-  "license": "CC0-1.0",
-  "rounds": [
+ "competition": "CART",
+ "season": "cart-1989",
+ "license": "CC0-1.0",
+ "rounds": [
+  {
+   "round": 1,
+   "grand_prix": "Checker Autoworks 200",
+   "circuit": "Phoenix International Raceway",
+   "location": "Phoenix",
+   "country": "US",
+   "official_name": "Checker Autoworks 200",
+   "sessions": [
     {
-      "round": 1,
-      "grand_prix": "Checker Autoworks 200",
-      "circuit": "Phoenix International Raceway",
-      "location": "Phoenix",
-      "country": "US",
-      "official_name": "Checker Autoworks 200",
-      "sessions": [
-        {
-          "session": "RACE",
-          "display": "Race",
-          "date": "1989-04-09",
-          "time": "20:00",
-          "approx": true
-        }
-      ],
-      "result": {
-        "winner": "Rick Mears",
-        "team": "Team Penske"
-      }
-    },
-    {
-      "round": 2,
-      "grand_prix": "Toyota Grand Prix of Long Beach",
-      "circuit": "Long Beach Street Circuit",
-      "location": "Long Beach",
-      "country": "US",
-      "official_name": "Toyota Grand Prix of Long Beach",
-      "sessions": [
-        {
-          "session": "RACE",
-          "display": "Race",
-          "date": "1989-04-16",
-          "time": "20:00",
-          "approx": true
-        }
-      ],
-      "result": {
-        "winner": "Al Unser Jr.",
-        "team": "Galles Racing"
-      }
-    },
-    {
-      "round": 3,
-      "grand_prix": "Indianapolis 500",
-      "circuit": "Indianapolis Motor Speedway",
-      "location": "Speedway",
-      "country": "US",
-      "official_name": "Indianapolis 500",
-      "sessions": [
-        {
-          "session": "RACE",
-          "display": "Race",
-          "date": "1989-05-28",
-          "time": "16:00"
-        }
-      ],
-      "result": {
-        "winner": "Emerson Fittipaldi",
-        "team": "Patrick Racing"
-      }
-    },
-    {
-      "round": 4,
-      "grand_prix": "Miller High Life 200",
-      "circuit": "Milwaukee Mile",
-      "location": "West Allis",
-      "country": "US",
-      "official_name": "Miller High Life 200",
-      "sessions": [
-        {
-          "session": "RACE",
-          "display": "Race",
-          "date": "1989-06-04",
-          "time": "18:00",
-          "approx": true
-        }
-      ],
-      "result": {
-        "winner": "Rick Mears",
-        "team": "Team Penske"
-      }
-    },
-    {
-      "round": 5,
-      "grand_prix": "Valvoline Detroit Grand Prix",
-      "circuit": "Detroit Street Circuit",
-      "location": "Detroit",
-      "country": "US",
-      "official_name": "Valvoline Detroit Grand Prix",
-      "sessions": [
-        {
-          "session": "RACE",
-          "display": "Race",
-          "date": "1989-06-18",
-          "time": "17:00",
-          "approx": true
-        }
-      ],
-      "result": {
-        "winner": "Emerson Fittipaldi",
-        "team": "Patrick Racing"
-      }
-    },
-    {
-      "round": 6,
-      "grand_prix": "Budweiser/G.I. Joe's 200",
-      "circuit": "Portland International Raceway",
-      "location": "Portland",
-      "country": "US",
-      "official_name": "Budweiser/G.I. Joe's 200",
-      "sessions": [
-        {
-          "session": "RACE",
-          "display": "Race",
-          "date": "1989-06-25",
-          "time": "20:00",
-          "approx": true
-        }
-      ],
-      "result": {
-        "winner": "Emerson Fittipaldi",
-        "team": "Patrick Racing"
-      }
-    },
-    {
-      "round": 7,
-      "grand_prix": "Budweiser Cleveland Grand Prix",
-      "circuit": "Burke Lakefront Airport",
-      "location": "Cleveland",
-      "country": "US",
-      "official_name": "Budweiser Cleveland Grand Prix",
-      "sessions": [
-        {
-          "session": "RACE",
-          "display": "Race",
-          "date": "1989-07-02",
-          "time": "17:00",
-          "approx": true
-        }
-      ],
-      "result": {
-        "winner": "Emerson Fittipaldi",
-        "team": "Patrick Racing"
-      }
-    },
-    {
-      "round": 8,
-      "grand_prix": "Marlboro Grand Prix",
-      "circuit": "Meadowlands Street Circuit",
-      "location": "East Rutherford",
-      "country": "US",
-      "official_name": "Marlboro Grand Prix",
-      "sessions": [
-        {
-          "session": "RACE",
-          "display": "Race",
-          "date": "1989-07-16",
-          "time": "17:00",
-          "approx": true
-        }
-      ],
-      "result": {
-        "winner": "Bobby Rahal",
-        "team": "Kraco Racing"
-      }
-    },
-    {
-      "round": 9,
-      "grand_prix": "Molson Indy Toronto",
-      "circuit": "Exhibition Place",
-      "location": "Toronto",
-      "country": "CA",
-      "official_name": "Molson Indy Toronto",
-      "sessions": [
-        {
-          "session": "RACE",
-          "display": "Race",
-          "date": "1989-07-23",
-          "time": "17:00",
-          "approx": true
-        }
-      ],
-      "result": {
-        "winner": "Michael Andretti",
-        "team": "Newman/Haas Racing"
-      }
-    },
-    {
-      "round": 10,
-      "grand_prix": "Marlboro 500",
-      "circuit": "Michigan International Speedway",
-      "location": "Brooklyn",
-      "country": "US",
-      "official_name": "Marlboro 500",
-      "sessions": [
-        {
-          "session": "RACE",
-          "display": "Race",
-          "date": "1989-08-06",
-          "time": "17:00",
-          "approx": true
-        }
-      ],
-      "result": {
-        "winner": "Michael Andretti",
-        "team": "Newman/Haas Racing"
-      }
-    },
-    {
-      "round": 11,
-      "grand_prix": "Quaker State 500",
-      "circuit": "Pocono International Raceway",
-      "location": "Long Pond",
-      "country": "US",
-      "official_name": "Quaker State 500",
-      "sessions": [
-        {
-          "session": "RACE",
-          "display": "Race",
-          "date": "1989-08-20",
-          "time": "17:00",
-          "approx": true
-        }
-      ],
-      "result": {
-        "winner": "Danny Sullivan",
-        "team": "Team Penske"
-      }
-    },
-    {
-      "round": 12,
-      "grand_prix": "Red Roof Inns 200",
-      "circuit": "Mid-Ohio Sports Car Course",
-      "location": "Lexington",
-      "country": "US",
-      "official_name": "Red Roof Inns 200",
-      "sessions": [
-        {
-          "session": "RACE",
-          "display": "Race",
-          "date": "1989-09-03",
-          "time": "17:00",
-          "approx": true
-        }
-      ],
-      "result": {
-        "winner": "Teo Fabi",
-        "team": "Porsche North America"
-      }
-    },
-    {
-      "round": 13,
-      "grand_prix": "Texaco/Havoline 200",
-      "circuit": "Road America",
-      "location": "Elkhart Lake",
-      "country": "US",
-      "official_name": "Texaco/Havoline 200",
-      "sessions": [
-        {
-          "session": "RACE",
-          "display": "Race",
-          "date": "1989-09-10",
-          "time": "18:00",
-          "approx": true
-        }
-      ],
-      "result": {
-        "winner": "Danny Sullivan",
-        "team": "Team Penske"
-      }
-    },
-    {
-      "round": 14,
-      "grand_prix": "Bosch Spark Plug Grand Prix",
-      "circuit": "Pennsylvania International Raceway",
-      "location": "Lehigh Valley",
-      "country": "US",
-      "official_name": "Bosch Spark Plug Grand Prix",
-      "sessions": [
-        {
-          "session": "RACE",
-          "display": "Race",
-          "date": "1989-09-24",
-          "time": "17:00",
-          "approx": true
-        }
-      ],
-      "result": {
-        "winner": "Emerson Fittipaldi",
-        "team": "Patrick Racing"
-      }
-    },
-    {
-      "round": 15,
-      "grand_prix": "Toyota Monterey Grand Prix",
-      "circuit": "Laguna Seca Raceway",
-      "location": "Monterey",
-      "country": "US",
-      "official_name": "Toyota Monterey Grand Prix",
-      "sessions": [
-        {
-          "session": "RACE",
-          "display": "Race",
-          "date": "1989-10-15",
-          "time": "20:00",
-          "approx": true
-        }
-      ],
-      "result": {
-        "winner": "Al Unser Jr.",
-        "team": "Galles Racing"
-      }
+     "session": "RACE",
+     "display": "Race",
+     "date": "1989-04-09",
+     "time": "20:00",
+     "approx": true
     }
-  ]
+   ],
+   "result": {
+    "winner": "Rick Mears",
+    "team": "Team Penske"
+   }
+  },
+  {
+   "round": 2,
+   "grand_prix": "Toyota Grand Prix of Long Beach",
+   "circuit": "Long Beach Street Circuit",
+   "location": "Long Beach",
+   "country": "US",
+   "official_name": "Toyota Grand Prix of Long Beach",
+   "sessions": [
+    {
+     "session": "RACE",
+     "display": "Race",
+     "date": "1989-04-16",
+     "time": "20:00",
+     "approx": true
+    }
+   ],
+   "result": {
+    "winner": "Al Unser Jr.",
+    "team": "Galles Racing"
+   }
+  },
+  {
+   "round": 3,
+   "grand_prix": "Indianapolis 500",
+   "circuit": "Indianapolis Motor Speedway",
+   "location": "Speedway",
+   "country": "US",
+   "official_name": "Indianapolis 500",
+   "sessions": [
+    {
+     "session": "RACE",
+     "display": "Race",
+     "date": "1989-05-28",
+     "time": "16:00"
+    }
+   ],
+   "result": {
+    "winner": "Emerson Fittipaldi",
+    "team": "Patrick Racing"
+   }
+  },
+  {
+   "round": 4,
+   "grand_prix": "Miller High Life 200",
+   "circuit": "Milwaukee Mile",
+   "location": "West Allis",
+   "country": "US",
+   "official_name": "Miller High Life 200",
+   "sessions": [
+    {
+     "session": "RACE",
+     "display": "Race",
+     "date": "1989-06-04",
+     "time": "18:00",
+     "approx": true
+    }
+   ],
+   "result": {
+    "winner": "Rick Mears",
+    "team": "Team Penske"
+   }
+  },
+  {
+   "round": 5,
+   "grand_prix": "Valvoline Detroit Grand Prix",
+   "circuit": "Detroit Street Circuit",
+   "location": "Detroit",
+   "country": "US",
+   "official_name": "Valvoline Detroit Grand Prix",
+   "sessions": [
+    {
+     "session": "RACE",
+     "display": "Race",
+     "date": "1989-06-18",
+     "time": "17:00",
+     "approx": true
+    }
+   ],
+   "result": {
+    "winner": "Emerson Fittipaldi",
+    "team": "Patrick Racing"
+   }
+  },
+  {
+   "round": 6,
+   "grand_prix": "Budweiser/G.I. Joe's 200",
+   "circuit": "Portland International Raceway",
+   "location": "Portland",
+   "country": "US",
+   "official_name": "Budweiser/G.I. Joe's 200",
+   "sessions": [
+    {
+     "session": "RACE",
+     "display": "Race",
+     "date": "1989-06-25",
+     "time": "20:00",
+     "approx": true
+    }
+   ],
+   "result": {
+    "winner": "Emerson Fittipaldi",
+    "team": "Patrick Racing"
+   }
+  },
+  {
+   "round": 7,
+   "grand_prix": "Budweiser Cleveland Grand Prix",
+   "circuit": "Burke Lakefront Airport",
+   "location": "Cleveland",
+   "country": "US",
+   "official_name": "Budweiser Cleveland Grand Prix",
+   "sessions": [
+    {
+     "session": "RACE",
+     "display": "Race",
+     "date": "1989-07-02",
+     "time": "17:00",
+     "approx": true
+    }
+   ],
+   "result": {
+    "winner": "Emerson Fittipaldi",
+    "team": "Patrick Racing"
+   }
+  },
+  {
+   "round": 8,
+   "grand_prix": "Marlboro Grand Prix",
+   "circuit": "Meadowlands Street Circuit",
+   "location": "East Rutherford",
+   "country": "US",
+   "official_name": "Marlboro Grand Prix",
+   "sessions": [
+    {
+     "session": "RACE",
+     "display": "Race",
+     "date": "1989-07-16",
+     "time": "17:00",
+     "approx": true
+    }
+   ],
+   "result": {
+    "winner": "Bobby Rahal",
+    "team": "Kraco Racing"
+   }
+  },
+  {
+   "round": 9,
+   "grand_prix": "Molson Indy Toronto",
+   "circuit": "Exhibition Place",
+   "location": "Toronto",
+   "country": "CA",
+   "official_name": "Molson Indy Toronto",
+   "sessions": [
+    {
+     "session": "RACE",
+     "display": "Race",
+     "date": "1989-07-23",
+     "time": "17:00",
+     "approx": true
+    }
+   ],
+   "result": {
+    "winner": "Michael Andretti",
+    "team": "Newman/Haas Racing"
+   }
+  },
+  {
+   "round": 10,
+   "grand_prix": "Marlboro 500",
+   "circuit": "Michigan International Speedway",
+   "location": "Brooklyn",
+   "country": "US",
+   "official_name": "Marlboro 500",
+   "sessions": [
+    {
+     "session": "RACE",
+     "display": "Race",
+     "date": "1989-08-06",
+     "time": "17:00",
+     "approx": true
+    }
+   ],
+   "result": {
+    "winner": "Michael Andretti",
+    "team": "Newman/Haas Racing"
+   }
+  },
+  {
+   "round": 11,
+   "grand_prix": "Quaker State 500",
+   "circuit": "Pocono International Raceway",
+   "location": "Long Pond",
+   "country": "US",
+   "official_name": "Quaker State 500",
+   "sessions": [
+    {
+     "session": "RACE",
+     "display": "Race",
+     "date": "1989-08-20",
+     "time": "17:00",
+     "approx": true
+    }
+   ],
+   "result": {
+    "winner": "Danny Sullivan",
+    "team": "Team Penske"
+   }
+  },
+  {
+   "round": 12,
+   "grand_prix": "Red Roof Inns 200",
+   "circuit": "Mid-Ohio Sports Car Course",
+   "location": "Lexington",
+   "country": "US",
+   "official_name": "Red Roof Inns 200",
+   "sessions": [
+    {
+     "session": "RACE",
+     "display": "Race",
+     "date": "1989-09-03",
+     "time": "17:00",
+     "approx": true
+    }
+   ],
+   "result": {
+    "winner": "Teo Fabi",
+    "team": "Porsche North America"
+   }
+  },
+  {
+   "round": 13,
+   "grand_prix": "Texaco/Havoline 200",
+   "circuit": "Road America",
+   "location": "Elkhart Lake",
+   "country": "US",
+   "official_name": "Texaco/Havoline 200",
+   "sessions": [
+    {
+     "session": "RACE",
+     "display": "Race",
+     "date": "1989-09-10",
+     "time": "18:00",
+     "approx": true
+    }
+   ],
+   "result": {
+    "winner": "Danny Sullivan",
+    "team": "Team Penske"
+   }
+  },
+  {
+   "round": 14,
+   "grand_prix": "Bosch Spark Plug Grand Prix",
+   "circuit": "Pennsylvania International Raceway",
+   "location": "Lehigh Valley",
+   "country": "US",
+   "official_name": "Bosch Spark Plug Grand Prix",
+   "sessions": [
+    {
+     "session": "RACE",
+     "display": "Race",
+     "date": "1989-09-24",
+     "time": "17:00",
+     "approx": true
+    }
+   ],
+   "result": {
+    "winner": "Emerson Fittipaldi",
+    "team": "Patrick Racing"
+   }
+  },
+  {
+   "round": 15,
+   "grand_prix": "Toyota Monterey Grand Prix",
+   "circuit": "Laguna Seca Raceway",
+   "location": "Monterey",
+   "country": "US",
+   "official_name": "Toyota Monterey Grand Prix",
+   "sessions": [
+    {
+     "session": "RACE",
+     "display": "Race",
+     "date": "1989-10-15",
+     "time": "20:00",
+     "approx": true
+    }
+   ],
+   "result": {
+    "winner": "Rick Mears",
+    "team": "Galles Racing"
+   }
+  }
+ ]
 }
